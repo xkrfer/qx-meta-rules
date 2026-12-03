@@ -158,6 +158,7 @@ IP-CIDR6,2a0a:6044:6aa4::/47,no-resolve
 IP-CIDR6,2a0a:6044:6aa6::/48,no-resolve
 IP-CIDR6,2a0b:4e07:3:4780::/60,no-resolve
 IP-CIDR6,2a10:9007:2:f::/64,no-resolve
+IP-CIDR6,2a13:9500:1e4:f9::/64,no-resolve
 IP-CIDR6,2c0f:fa0::/32,no-resolve
 IP-CIDR6,2c0f:2240::/32,no-resolve
 IP-CIDR6,2c0f:2540::/32,no-resolve

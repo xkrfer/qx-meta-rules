@@ -325,6 +325,7 @@ IP-CIDR6,2001:470:7e44::/48,no-resolve
 IP-CIDR6,2001:470:7ed7::/48,no-resolve
 IP-CIDR6,2001:470:e011::/48,no-resolve
 IP-CIDR6,2001:678:5fc::/48,no-resolve
+IP-CIDR6,2001:678:141c::/48,no-resolve
 IP-CIDR6,2001:67c:87c::/48,no-resolve
 IP-CIDR6,2001:67c:12e0::/48,no-resolve
 IP-CIDR6,2001:67c:2264::/48,no-resolve
@@ -446,6 +447,7 @@ IP-CIDR6,2a11:2cc2::/31,no-resolve
 IP-CIDR6,2a11:2cc4::/30,no-resolve
 IP-CIDR6,2a11:a380::/29,no-resolve
 IP-CIDR6,2a12:db40::/29,no-resolve
+IP-CIDR6,2a13:9500:1e4:176::/64,no-resolve
 IP-CIDR6,2a13:9940::/29,no-resolve
 IP-CIDR6,2a14:d00::/29,no-resolve
 IP-CIDR6,2a14:b200::/29,no-resolve
