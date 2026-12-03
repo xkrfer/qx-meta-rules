@@ -1,10 +1,11 @@
 host, edu.tinkoff.ru, proxy
 host, education.tbank.ru, proxy
-host-suffix, novikom.ru, proxy
-host-suffix, tinkoffjournal.ru, proxy
+host-suffix, norvikbank.ru, proxy
+host-suffix, jfn.su, proxy
 host-suffix, alfabank.st, proxy
-host-suffix, alfa.me, proxy
+host-suffix, alfadirect.ru, proxy
 host-suffix, myapelsin.ru, proxy
+host-suffix, payzonaecom.com, proxy
 host-suffix, bank131.com, proxy
 host-suffix, bank131.ru, proxy
 host-suffix, isnbank.ru, proxy
@@ -91,7 +92,7 @@ host-suffix, asia-pay.ru, proxy
 host-suffix, best2pay.net, proxy
 host-suffix, koronapay.com, proxy
 host-suffix, moneta.ru, proxy
-host-suffix, nspk.ru, proxy
+host-suffix, novobank.ru, proxy
 host-suffix, rbsgate.com, proxy
 host-suffix, rbsuat.com, proxy
 host-suffix, rncoluminis.ru, proxy
@@ -115,7 +116,7 @@ host-suffix, autofinancebank.ru, proxy
 host-suffix, autokreditbank.ru, proxy
 host-suffix, avangard.ru, proxy
 host-suffix, aversbank.ru, proxy
-host-suffix, ns-bank.ru, proxy
+host-suffix, bancaintesa.ru, proxy
 host-suffix, bank-arzamas.ru, proxy
 host-suffix, bank-hlynov.ru, proxy
 host-suffix, bankermak.ru, proxy
@@ -175,10 +176,10 @@ host-suffix, mvs-bank.ru, proxy
 host-suffix, nico-bank.ru, proxy
 host-suffix, nipbank.ru, proxy
 host-suffix, noosferabank.ru, proxy
-host-suffix, norvikbank.ru, proxy
-host-suffix, alfadirect.ru, proxy
+host-suffix, rosbank-capital.ru, proxy
 host-suffix, alfabank.ru, proxy
-host-suffix, bancaintesa.ru, proxy
+host-suffix, nspk.ru, proxy
+host-suffix, ns-bank.ru, proxy
 host-suffix, nskbl.ru, proxy
 host-suffix, okbank.ru, proxy
 host-suffix, orbank.ru, proxy
@@ -273,7 +274,7 @@ host-suffix, gosdolgi.ru, proxy
 host-suffix, it-katok.ru, proxy
 host-suffix, it-picnic.ru, proxy
 host-suffix, it-piknik.ru, proxy
-host-suffix, jfn.su, proxy
+host-suffix, novikom.ru, proxy
 host-suffix, jira-tcsbank.ru, proxy
 host-suffix, jump.taxi, proxy
 host-suffix, jumpwork.ru, proxy
@@ -291,7 +292,7 @@ host-suffix, rbcollect.ru, proxy
 host-suffix, rbcredit.ru, proxy
 host-suffix, rf-sim-mobile.ru, proxy
 host-suffix, rosbank-auto.ru, proxy
-host-suffix, rosbank-capital.ru, proxy
+host-suffix, alfa.me, proxy
 host-suffix, rosbank-credit.com, proxy
 host-suffix, rosbank-dom.ru, proxy
 host-suffix, rosbank-leasing.ru, proxy
@@ -337,7 +338,7 @@ host-suffix, tinkoff.ru, proxy
 host-suffix, tinkoffcapital.ru, proxy
 host-suffix, tinkoffinsurance.ru, proxy
 host-suffix, tinkoffinsurancefuture.ru, proxy
-host-suffix, novobank.ru, proxy
+host-suffix, tinkoffjournal.ru, proxy
 host-suffix, tinkoffmobile.com, proxy
 host-suffix, tinsurance.ru, proxy
 host-suffix, tinsurancefuture.ru, proxy

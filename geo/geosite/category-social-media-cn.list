@@ -31,6 +31,9 @@ host-suffix, hupu.com, proxy
 host-suffix, hupucdn.com, proxy
 host-suffix, shihuo.cn, proxy
 host-suffix, shihuocdn.cn, proxy
+host-suffix, ivwen.com, proxy
+host-suffix, meipian.cn, proxy
+host-suffix, meipian.me, proxy
 host-suffix, jike.city, proxy
 host-suffix, jikecdn.com, proxy
 host-suffix, okjike.com, proxy
@@ -48,9 +51,6 @@ host-suffix, douban.fm, proxy
 host-suffix, doubanio.com, proxy
 host-suffix, gracg.com, proxy
 host-suffix, procg.cn, proxy
-host-suffix, ivwen.com, proxy
-host-suffix, meipian.cn, proxy
-host-suffix, meipian.me, proxy
 host-suffix, tieba.baidu.com, proxy
 host-suffix, hoopchina.com.cn, proxy
 host-suffix, crash2.zhihu.com, proxy

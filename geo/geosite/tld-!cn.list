@@ -264,14 +264,11 @@ host-suffix, calvinklein, proxy
 host-suffix, gap, proxy
 host-suffix, gucci, proxy
 host-suffix, hermes, proxy
-host-suffix, lancaster, proxy
-host-suffix, lipsy, proxy
 host-suffix, mango, proxy
 host-suffix, nextdirect, proxy
 host-suffix, next, proxy
 host-suffix, nike, proxy
 host-suffix, omega, proxy
-host-suffix, redstone, proxy
 host-suffix, swatch, proxy
 host-suffix, africa, proxy
 host-suffix, capetown, proxy
@@ -306,7 +303,6 @@ host-suffix, frl, proxy
 host-suffix, gal, proxy
 host-suffix, gent, proxy
 host-suffix, hamburg, proxy
-host-suffix, helsinki, proxy
 host-suffix, irish, proxy
 host-suffix, ist, proxy
 host-suffix, istanbul, proxy
@@ -341,7 +337,6 @@ host-suffix, abbvie, proxy
 host-suffix, aetna, proxy
 host-suffix, bms, proxy
 host-suffix, boehringer, proxy
-host-suffix, dabur, proxy
 host-suffix, fresenius, proxy
 host-suffix, jnj, proxy
 host-suffix, sanofi, proxy
@@ -503,12 +498,10 @@ host-suffix, xn--mgbaam7a8h, proxy
 host-suffix, xn--mgb2ddes, proxy
 host-suffix, aaa, proxy
 host-suffix, audi, proxy
-host-suffix, bentley, proxy
 host-suffix, bmw, proxy
 host-suffix, bridgestone, proxy
 host-suffix, case, proxy
 host-suffix, datsun, proxy
-host-suffix, dunlop, proxy
 host-suffix, ferrari, proxy
 host-suffix, firestone, proxy
 host-suffix, ford, proxy
@@ -591,7 +584,6 @@ host-suffix, open, proxy
 host-suffix, pictet, proxy
 host-suffix, pnc, proxy
 host-suffix, pohl, proxy
-host-suffix, pramerica, proxy
 host-suffix, prudential, proxy
 host-suffix, pru, proxy
 host-suffix, pwc, proxy
@@ -604,7 +596,6 @@ host-suffix, ubank, proxy
 host-suffix, ubs, proxy
 host-suffix, vanguard, proxy
 host-suffix, visa, proxy
-host-suffix, wolterskluwer, proxy
 host-suffix, aquarelle, proxy
 host-suffix, diy, proxy
 host-suffix, homedepot, proxy
@@ -689,7 +680,6 @@ host-suffix, intuit, proxy
 host-suffix, java, proxy
 host-suffix, jmp, proxy
 host-suffix, jprs, proxy
-host-suffix, juniper, proxy
 host-suffix, kddi, proxy
 host-suffix, kindle, proxy
 host-suffix, kpn, proxy
@@ -716,7 +706,6 @@ host-suffix, ricoh, proxy
 host-suffix, rogers, proxy
 host-suffix, sakura, proxy
 host-suffix, sfr, proxy
-host-suffix, shaw, proxy
 host-suffix, skype, proxy
 host-suffix, sling, proxy
 host-suffix, smart, proxy
@@ -737,7 +726,6 @@ host-suffix, zappos, proxy
 host-suffix, chanel, proxy
 host-suffix, clinique, proxy
 host-suffix, lamer, proxy
-host-suffix, natura, proxy
 host-suffix, origins, proxy
 host-suffix, barefoot, proxy
 host-suffix, cuisinella, proxy

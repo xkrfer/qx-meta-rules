@@ -22,6 +22,9 @@ ip-cidr, 38.54.116.0/24, proxy, no-resolve
 ip-cidr, 38.60.243.0/24, proxy, no-resolve
 ip-cidr, 38.199.32.0/19, proxy, no-resolve
 ip-cidr, 38.253.192.0/19, proxy, no-resolve
+ip-cidr, 40.27.112.0/24, proxy, no-resolve
+ip-cidr, 40.27.124.0/24, proxy, no-resolve
+ip-cidr, 40.27.126.0/24, proxy, no-resolve
 ip-cidr, 43.109.17.0/24, proxy, no-resolve
 ip-cidr, 45.11.83.0/24, proxy, no-resolve
 ip-cidr, 45.13.56.0/23, proxy, no-resolve
@@ -44,6 +47,7 @@ ip-cidr, 46.243.148.192/27, proxy, no-resolve
 ip-cidr, 46.243.148.224/28, proxy, no-resolve
 ip-cidr, 46.255.56.0/21, proxy, no-resolve
 ip-cidr, 47.246.28.0/24, proxy, no-resolve
+ip-cidr, 51.146.151.0/24, proxy, no-resolve
 ip-cidr, 51.170.4.0/22, proxy, no-resolve
 ip-cidr, 52.46.8.0/25, proxy, no-resolve
 ip-cidr, 57.83.104.0/21, proxy, no-resolve
@@ -59,6 +63,7 @@ ip-cidr, 78.111.32.0/20, proxy, no-resolve
 ip-cidr, 79.72.36.0/23, proxy, no-resolve
 ip-cidr, 79.76.22.0/23, proxy, no-resolve
 ip-cidr, 79.135.105.104/29, proxy, no-resolve
+ip-cidr, 79.176.244.0/24, proxy, no-resolve
 ip-cidr, 80.43.140.0/22, proxy, no-resolve
 ip-cidr, 80.65.209.0/24, proxy, no-resolve
 ip-cidr, 81.161.80.0/20, proxy, no-resolve
@@ -93,6 +98,7 @@ ip-cidr, 85.154.0.0/16, proxy, no-resolve
 ip-cidr, 87.81.255.122/31, proxy, no-resolve
 ip-cidr, 87.121.168.0/21, proxy, no-resolve
 ip-cidr, 88.218.201.0/24, proxy, no-resolve
+ip-cidr, 89.106.28.0/24, proxy, no-resolve
 ip-cidr, 89.147.128.0/18, proxy, no-resolve
 ip-cidr, 90.96.179.28/32, proxy, no-resolve
 ip-cidr, 90.96.182.101/32, proxy, no-resolve
@@ -155,6 +161,10 @@ ip-cidr, 134.0.192.0/20, proxy, no-resolve
 ip-cidr, 134.0.208.0/21, proxy, no-resolve
 ip-cidr, 134.0.224.0/19, proxy, no-resolve
 ip-cidr, 134.82.74.184/29, proxy, no-resolve
+ip-cidr, 134.202.200.0/24, proxy, no-resolve
+ip-cidr, 134.202.208.0/24, proxy, no-resolve
+ip-cidr, 134.202.212.0/24, proxy, no-resolve
+ip-cidr, 134.202.214.0/24, proxy, no-resolve
 ip-cidr, 138.113.186.0/24, proxy, no-resolve
 ip-cidr, 138.199.80.0/20, proxy, no-resolve
 ip-cidr, 140.248.57.171/32, proxy, no-resolve
@@ -166,6 +176,11 @@ ip-cidr, 140.248.62.171/32, proxy, no-resolve
 ip-cidr, 140.248.63.171/32, proxy, no-resolve
 ip-cidr, 141.105.168.0/21, proxy, no-resolve
 ip-cidr, 142.4.160.168/29, proxy, no-resolve
+ip-cidr, 143.20.39.0/24, proxy, no-resolve
+ip-cidr, 143.20.41.0/24, proxy, no-resolve
+ip-cidr, 143.20.117.0/24, proxy, no-resolve
+ip-cidr, 143.20.192.0/24, proxy, no-resolve
+ip-cidr, 143.20.226.0/24, proxy, no-resolve
 ip-cidr, 143.246.176.174/32, proxy, no-resolve
 ip-cidr, 145.14.128.0/23, proxy, no-resolve
 ip-cidr, 145.224.120.0/23, proxy, no-resolve
@@ -178,6 +193,7 @@ ip-cidr, 146.75.162.68/31, proxy, no-resolve
 ip-cidr, 146.75.166.118/31, proxy, no-resolve
 ip-cidr, 146.75.166.120/31, proxy, no-resolve
 ip-cidr, 146.92.39.0/24, proxy, no-resolve
+ip-cidr, 147.90.106.0/24, proxy, no-resolve
 ip-cidr, 148.64.22.128/27, proxy, no-resolve
 ip-cidr, 148.151.0.0/16, proxy, no-resolve
 ip-cidr, 149.88.128.0/19, proxy, no-resolve
@@ -190,6 +206,9 @@ ip-cidr, 151.186.136.143/32, proxy, no-resolve
 ip-cidr, 151.186.136.144/32, proxy, no-resolve
 ip-cidr, 151.186.151.129/32, proxy, no-resolve
 ip-cidr, 151.186.151.131/32, proxy, no-resolve
+ip-cidr, 151.245.177.0/24, proxy, no-resolve
+ip-cidr, 151.247.97.0/24, proxy, no-resolve
+ip-cidr, 151.247.106.0/24, proxy, no-resolve
 ip-cidr, 154.41.96.0/19, proxy, no-resolve
 ip-cidr, 154.58.160.0/19, proxy, no-resolve
 ip-cidr, 154.93.70.0/24, proxy, no-resolve
@@ -236,6 +255,7 @@ ip-cidr, 159.26.127.128/30, proxy, no-resolve
 ip-cidr, 159.48.4.0/22, proxy, no-resolve
 ip-cidr, 159.48.8.0/22, proxy, no-resolve
 ip-cidr, 159.112.165.0/24, proxy, no-resolve
+ip-cidr, 160.187.28.0/23, proxy, no-resolve
 ip-cidr, 160.238.38.0/24, proxy, no-resolve
 ip-cidr, 161.8.64.0/18, proxy, no-resolve
 ip-cidr, 161.123.69.0/24, proxy, no-resolve
@@ -264,6 +284,7 @@ ip-cidr, 163.116.167.129/32, proxy, no-resolve
 ip-cidr, 163.116.191.51/32, proxy, no-resolve
 ip-cidr, 163.116.191.56/32, proxy, no-resolve
 ip-cidr, 163.171.179.0/24, proxy, no-resolve
+ip-cidr, 164.37.231.0/24, proxy, no-resolve
 ip-cidr, 164.137.67.0/24, proxy, no-resolve
 ip-cidr, 164.137.107.0/24, proxy, no-resolve
 ip-cidr, 168.113.52.0/24, proxy, no-resolve
@@ -273,12 +294,14 @@ ip-cidr, 172.225.77.64/27, proxy, no-resolve
 ip-cidr, 172.225.180.144/28, proxy, no-resolve
 ip-cidr, 172.225.221.112/28, proxy, no-resolve
 ip-cidr, 172.226.44.192/26, proxy, no-resolve
+ip-cidr, 173.44.242.0/24, proxy, no-resolve
 ip-cidr, 173.82.8.0/24, proxy, no-resolve
 ip-cidr, 176.23.133.0/24, proxy, no-resolve
 ip-cidr, 176.23.134.157/32, proxy, no-resolve
 ip-cidr, 176.116.19.0/24, proxy, no-resolve
 ip-cidr, 176.119.195.0/24, proxy, no-resolve
 ip-cidr, 178.20.16.0/21, proxy, no-resolve
+ip-cidr, 178.94.205.0/24, proxy, no-resolve
 ip-cidr, 185.1.191.0/24, proxy, no-resolve
 ip-cidr, 185.6.220.0/22, proxy, no-resolve
 ip-cidr, 185.27.88.0/22, proxy, no-resolve
@@ -313,9 +336,11 @@ ip-cidr, 188.65.24.0/21, proxy, no-resolve
 ip-cidr, 188.66.128.0/17, proxy, no-resolve
 ip-cidr, 188.135.0.0/17, proxy, no-resolve
 ip-cidr, 188.140.128.0/17, proxy, no-resolve
+ip-cidr, 188.221.187.0/24, proxy, no-resolve
 ip-cidr, 189.25.70.0/24, proxy, no-resolve
 ip-cidr, 189.25.101.12/32, proxy, no-resolve
 ip-cidr, 189.25.101.36/32, proxy, no-resolve
+ip-cidr, 192.25.204.0/24, proxy, no-resolve
 ip-cidr, 192.109.41.176/29, proxy, no-resolve
 ip-cidr, 193.3.37.0/24, proxy, no-resolve
 ip-cidr, 193.22.144.0/23, proxy, no-resolve
@@ -352,6 +377,7 @@ ip-cidr, 212.146.160.0/19, proxy, no-resolve
 ip-cidr, 212.212.126.0/24, proxy, no-resolve
 ip-cidr, 213.202.8.0/21, proxy, no-resolve
 ip-cidr, 213.202.16.0/20, proxy, no-resolve
+ip-cidr, 216.183.243.0/24, proxy, no-resolve
 ip6-cidr, 2001:470:1d:36e::/64, proxy, no-resolve
 ip6-cidr, 2001:470:26:291::/64, proxy, no-resolve
 ip6-cidr, 2001:470:26:2fb::/64, proxy, no-resolve
@@ -632,3 +658,5 @@ ip6-cidr, 2a10:e800::/32, proxy, no-resolve
 ip6-cidr, 2a11:96c0::/29, proxy, no-resolve
 ip6-cidr, 2a11:b400::/29, proxy, no-resolve
 ip6-cidr, 2a12:5ac0::/32, proxy, no-resolve
+ip6-cidr, 2a13:9500:1e4:c9::/64, proxy, no-resolve
+ip6-cidr, 2a13:9500:1e4:1b6::/64, proxy, no-resolve
