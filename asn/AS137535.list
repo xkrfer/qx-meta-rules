@@ -15,4 +15,7 @@ ip-cidr, 177.4.80.0/21, proxy, no-resolve
 ip-cidr, 177.4.88.0/22, proxy, no-resolve
 ip-cidr, 177.4.93.0/24, proxy, no-resolve
 ip-cidr, 177.4.94.0/23, proxy, no-resolve
-ip-cidr, 177.5.64.0/20, proxy, no-resolve
+ip-cidr, 177.5.64.0/21, proxy, no-resolve
+ip-cidr, 177.5.72.0/22, proxy, no-resolve
+ip-cidr, 177.5.77.0/24, proxy, no-resolve
+ip-cidr, 177.5.78.0/23, proxy, no-resolve

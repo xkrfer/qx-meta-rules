@@ -58,7 +58,14 @@ ip6-cidr, 2803:cd60:5218::/45, proxy, no-resolve
 ip6-cidr, 2803:cd60:5220::/43, proxy, no-resolve
 ip6-cidr, 2803:cd60:5240::/42, proxy, no-resolve
 ip6-cidr, 2803:cd60:5280::/41, proxy, no-resolve
-ip6-cidr, 2803:cd60:5300::/40, proxy, no-resolve
+ip6-cidr, 2803:cd60:5300::/48, proxy, no-resolve
+ip6-cidr, 2803:cd60:5302::/47, proxy, no-resolve
+ip6-cidr, 2803:cd60:5304::/46, proxy, no-resolve
+ip6-cidr, 2803:cd60:5308::/45, proxy, no-resolve
+ip6-cidr, 2803:cd60:5310::/44, proxy, no-resolve
+ip6-cidr, 2803:cd60:5320::/43, proxy, no-resolve
+ip6-cidr, 2803:cd60:5340::/42, proxy, no-resolve
+ip6-cidr, 2803:cd60:5380::/41, proxy, no-resolve
 ip6-cidr, 2803:cd60:5400::/38, proxy, no-resolve
 ip6-cidr, 2803:cd60:5800::/38, proxy, no-resolve
 ip6-cidr, 2803:cd60:5c00::/39, proxy, no-resolve

@@ -3,4 +3,5 @@ ip-cidr, 103.31.98.0/24, proxy, no-resolve
 ip-cidr, 185.252.252.0/22, proxy, no-resolve
 ip6-cidr, 2402:9880:100::/40, proxy, no-resolve
 ip6-cidr, 2402:9880:200::/39, proxy, no-resolve
-ip6-cidr, 2402:9880:400::/38, proxy, no-resolve
+ip6-cidr, 2402:9880:500::/40, proxy, no-resolve
+ip6-cidr, 2402:9880:600::/39, proxy, no-resolve

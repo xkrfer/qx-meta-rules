@@ -14,5 +14,4 @@ ip6-cidr, 2803:f080:22e0::/43, proxy, no-resolve
 ip6-cidr, 2803:f080:2300::/41, proxy, no-resolve
 ip6-cidr, 2803:f080:23c0::/43, proxy, no-resolve
 ip6-cidr, 2803:f080:2e40::/43, proxy, no-resolve
-ip6-cidr, 2803:f080:2e80::/43, proxy, no-resolve
 ip6-cidr, 2803:f080:c000::/35, proxy, no-resolve

@@ -4,7 +4,6 @@ ip-cidr, 31.77.61.0/24, proxy, no-resolve
 ip-cidr, 37.235.217.0/24, proxy, no-resolve
 ip-cidr, 46.20.105.0/24, proxy, no-resolve
 ip-cidr, 48.103.122.0/24, proxy, no-resolve
-ip-cidr, 91.190.187.0/24, proxy, no-resolve
 ip-cidr, 104.164.82.0/24, proxy, no-resolve
 ip-cidr, 104.164.93.0/24, proxy, no-resolve
 ip-cidr, 104.224.47.0/24, proxy, no-resolve

@@ -22,4 +22,3 @@ ip6-cidr, 2400:7be0:54::/47, proxy, no-resolve
 ip6-cidr, 2400:7be0:60::/48, proxy, no-resolve
 ip6-cidr, 2400:7be0:70::/46, proxy, no-resolve
 ip6-cidr, 2400:7be0:74::/48, proxy, no-resolve
-ip6-cidr, 2400:7be0:100::/48, proxy, no-resolve

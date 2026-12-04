@@ -1,1 +1,2 @@
 ip-cidr, 137.45.0.0/16, proxy, no-resolve
+ip6-cidr, 2620:10c:d000::/44, proxy, no-resolve

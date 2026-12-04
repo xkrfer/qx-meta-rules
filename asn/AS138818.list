@@ -1,2 +1,7 @@
 ip-cidr, 103.103.136.0/23, proxy, no-resolve
 ip-cidr, 103.103.138.0/24, proxy, no-resolve
+ip6-cidr, 2406:be40:b15a::/48, proxy, no-resolve
+ip6-cidr, 2406:be40:babe::/48, proxy, no-resolve
+ip6-cidr, 2406:be40:cafe::/48, proxy, no-resolve
+ip6-cidr, 2406:be40:dead::/48, proxy, no-resolve
+ip6-cidr, 2406:be40:ebe5::/48, proxy, no-resolve

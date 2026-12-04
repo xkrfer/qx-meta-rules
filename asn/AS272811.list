@@ -1,1 +1,2 @@
 ip6-cidr, 2803:7890:100::/40, proxy, no-resolve
+ip6-cidr, 2803:7890:200::/40, proxy, no-resolve

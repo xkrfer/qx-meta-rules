@@ -1,0 +1,2 @@
+ip6-cidr, 2a03:5840:175::/48, proxy, no-resolve
+ip6-cidr, 2a06:1281:11::/48, proxy, no-resolve

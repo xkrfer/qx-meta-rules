@@ -1,3 +1,4 @@
 ip-cidr, 94.229.20.0/22, proxy, no-resolve
 ip-cidr, 185.66.218.0/23, proxy, no-resolve
 ip-cidr, 195.20.196.0/23, proxy, no-resolve
+ip6-cidr, 2a03:9400::/48, proxy, no-resolve

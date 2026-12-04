@@ -28,6 +28,7 @@ ip6-cidr, 2a13:5940:8000::/33, proxy, no-resolve
 ip6-cidr, 2a13:5942:c20::/44, proxy, no-resolve
 ip6-cidr, 2a13:5942:1420::/44, proxy, no-resolve
 ip6-cidr, 2a13:5942:1c20::/44, proxy, no-resolve
+ip6-cidr, 2a13:5942:2421::/48, proxy, no-resolve
 ip6-cidr, 2a13:5945:7::/48, proxy, no-resolve
 ip6-cidr, 2a13:5945:c::/48, proxy, no-resolve
 ip6-cidr, 2a13:5945:22::/48, proxy, no-resolve

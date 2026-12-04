@@ -1,1 +1,2 @@
 ip-cidr, 190.14.101.0/24, proxy, no-resolve
+ip-cidr, 190.14.115.0/24, proxy, no-resolve

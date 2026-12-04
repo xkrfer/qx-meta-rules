@@ -23,6 +23,7 @@ ip6-cidr, 2607:4d40::/32, proxy, no-resolve
 ip6-cidr, 2607:b580::/46, proxy, no-resolve
 ip6-cidr, 2607:b580:4::/48, proxy, no-resolve
 ip6-cidr, 2607:b580:7::/48, proxy, no-resolve
+ip6-cidr, 2607:b580:8::/48, proxy, no-resolve
 ip6-cidr, 2607:b580:11::/48, proxy, no-resolve
 ip6-cidr, 2607:b580:12::/48, proxy, no-resolve
 ip6-cidr, 2607:b580:15::/48, proxy, no-resolve

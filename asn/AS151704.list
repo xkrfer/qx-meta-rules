@@ -10,12 +10,12 @@ ip-cidr, 91.236.119.0/24, proxy, no-resolve
 ip-cidr, 95.134.165.0/24, proxy, no-resolve
 ip-cidr, 95.135.161.0/24, proxy, no-resolve
 ip-cidr, 103.72.102.0/24, proxy, no-resolve
+ip-cidr, 103.104.199.0/24, proxy, no-resolve
 ip-cidr, 103.144.36.0/24, proxy, no-resolve
 ip-cidr, 103.190.92.0/23, proxy, no-resolve
 ip-cidr, 103.204.22.0/24, proxy, no-resolve
 ip-cidr, 103.243.119.0/24, proxy, no-resolve
 ip-cidr, 109.122.56.0/24, proxy, no-resolve
-ip-cidr, 151.242.178.0/24, proxy, no-resolve
 ip-cidr, 151.242.184.0/24, proxy, no-resolve
 ip-cidr, 151.242.187.0/24, proxy, no-resolve
 ip-cidr, 157.10.98.0/23, proxy, no-resolve

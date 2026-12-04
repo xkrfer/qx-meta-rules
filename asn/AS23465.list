@@ -46,7 +46,15 @@ ip-cidr, 66.44.166.128/25, proxy, no-resolve
 ip-cidr, 66.44.167.0/24, proxy, no-resolve
 ip-cidr, 66.44.168.0/21, proxy, no-resolve
 ip-cidr, 66.44.176.0/21, proxy, no-resolve
-ip-cidr, 66.44.184.0/23, proxy, no-resolve
+ip-cidr, 66.44.184.0/24, proxy, no-resolve
+ip-cidr, 66.44.185.0/26, proxy, no-resolve
+ip-cidr, 66.44.185.64/29, proxy, no-resolve
+ip-cidr, 66.44.185.72/30, proxy, no-resolve
+ip-cidr, 66.44.185.76/32, proxy, no-resolve
+ip-cidr, 66.44.185.78/31, proxy, no-resolve
+ip-cidr, 66.44.185.80/28, proxy, no-resolve
+ip-cidr, 66.44.185.96/27, proxy, no-resolve
+ip-cidr, 66.44.185.128/25, proxy, no-resolve
 ip-cidr, 66.44.186.0/25, proxy, no-resolve
 ip-cidr, 66.44.186.128/29, proxy, no-resolve
 ip-cidr, 66.44.186.136/31, proxy, no-resolve

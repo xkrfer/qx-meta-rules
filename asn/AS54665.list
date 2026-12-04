@@ -12,4 +12,3 @@ ip-cidr, 199.59.112.0/22, proxy, no-resolve
 ip-cidr, 204.52.238.0/24, proxy, no-resolve
 ip6-cidr, 2604:4a80::/32, proxy, no-resolve
 ip6-cidr, 2605:4680::/32, proxy, no-resolve
-ip6-cidr, 2605:9dc0::/32, proxy, no-resolve

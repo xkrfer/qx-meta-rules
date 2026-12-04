@@ -26,5 +26,3 @@ ip6-cidr, 2806:320:346::/47, proxy, no-resolve
 ip6-cidr, 2806:320:348::/45, proxy, no-resolve
 ip6-cidr, 2806:320:350::/44, proxy, no-resolve
 ip6-cidr, 2806:320:360::/43, proxy, no-resolve
-ip6-cidr, 2806:320:1000::/36, proxy, no-resolve
-ip6-cidr, 2806:320:4000::/36, proxy, no-resolve

@@ -159,7 +159,6 @@ ip-cidr, 103.135.164.0/23, proxy, no-resolve
 ip-cidr, 103.141.10.0/23, proxy, no-resolve
 ip-cidr, 103.142.234.0/23, proxy, no-resolve
 ip-cidr, 103.146.126.0/23, proxy, no-resolve
-ip-cidr, 103.151.148.0/23, proxy, no-resolve
 ip-cidr, 103.162.10.0/24, proxy, no-resolve
 ip-cidr, 103.192.132.0/24, proxy, no-resolve
 ip-cidr, 103.196.88.0/21, proxy, no-resolve
@@ -462,7 +461,6 @@ ip-cidr, 125.208.24.0/24, proxy, no-resolve
 ip-cidr, 125.208.26.0/24, proxy, no-resolve
 ip-cidr, 125.254.168.0/21, proxy, no-resolve
 ip-cidr, 139.159.166.0/23, proxy, no-resolve
-ip-cidr, 139.198.255.0/24, proxy, no-resolve
 ip-cidr, 139.220.192.0/22, proxy, no-resolve
 ip-cidr, 139.220.240.0/22, proxy, no-resolve
 ip-cidr, 140.210.32.0/22, proxy, no-resolve
@@ -631,7 +629,7 @@ ip-cidr, 210.74.108.0/23, proxy, no-resolve
 ip-cidr, 210.74.160.0/19, proxy, no-resolve
 ip-cidr, 210.75.96.0/19, proxy, no-resolve
 ip-cidr, 210.77.32.0/19, proxy, no-resolve
-ip-cidr, 210.77.192.0/18, proxy, no-resolve
+ip-cidr, 210.77.224.0/19, proxy, no-resolve
 ip-cidr, 210.82.0.0/17, proxy, no-resolve
 ip-cidr, 210.192.96.0/21, proxy, no-resolve
 ip-cidr, 210.192.120.0/21, proxy, no-resolve
@@ -648,8 +646,7 @@ ip-cidr, 211.103.192.0/18, proxy, no-resolve
 ip-cidr, 211.144.9.0/24, proxy, no-resolve
 ip-cidr, 211.144.10.0/24, proxy, no-resolve
 ip-cidr, 211.144.12.0/22, proxy, no-resolve
-ip-cidr, 211.144.16.0/24, proxy, no-resolve
-ip-cidr, 211.144.18.0/23, proxy, no-resolve
+ip-cidr, 211.144.16.0/22, proxy, no-resolve
 ip-cidr, 211.144.20.0/24, proxy, no-resolve
 ip-cidr, 211.144.22.0/24, proxy, no-resolve
 ip-cidr, 211.144.24.0/24, proxy, no-resolve
@@ -775,7 +772,6 @@ ip-cidr, 223.203.96.0/24, proxy, no-resolve
 ip-cidr, 223.203.100.0/24, proxy, no-resolve
 ip-cidr, 223.223.176.0/21, proxy, no-resolve
 ip6-cidr, 2400:5280:f803::/48, proxy, no-resolve
-ip6-cidr, 2400:89c0:1010::/44, proxy, no-resolve
 ip6-cidr, 2400:a860:2::/48, proxy, no-resolve
 ip6-cidr, 2400:b700::/48, proxy, no-resolve
 ip6-cidr, 2400:cb80:e2e::/47, proxy, no-resolve

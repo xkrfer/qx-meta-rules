@@ -104,7 +104,6 @@ ip-cidr, 202.14.107.0/24, proxy, no-resolve
 ip-cidr, 202.36.133.0/24, proxy, no-resolve
 ip-cidr, 202.37.78.0/24, proxy, no-resolve
 ip-cidr, 202.49.34.0/23, proxy, no-resolve
-ip-cidr, 202.50.137.0/24, proxy, no-resolve
 ip-cidr, 202.50.164.0/24, proxy, no-resolve
 ip-cidr, 202.50.170.0/24, proxy, no-resolve
 ip-cidr, 202.50.247.0/24, proxy, no-resolve

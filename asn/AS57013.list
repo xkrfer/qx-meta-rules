@@ -13,6 +13,7 @@ ip-cidr, 92.63.181.0/24, proxy, no-resolve
 ip-cidr, 93.92.115.0/24, proxy, no-resolve
 ip-cidr, 109.196.105.0/24, proxy, no-resolve
 ip-cidr, 138.249.9.0/24, proxy, no-resolve
+ip-cidr, 138.249.168.0/24, proxy, no-resolve
 ip-cidr, 170.168.0.0/24, proxy, no-resolve
 ip-cidr, 170.168.40.0/24, proxy, no-resolve
 ip-cidr, 170.168.62.0/24, proxy, no-resolve

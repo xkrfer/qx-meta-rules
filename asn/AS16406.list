@@ -1,4 +1,6 @@
-ip-cidr, 64.78.0.0/21, proxy, no-resolve
+ip-cidr, 64.78.0.0/23, proxy, no-resolve
+ip-cidr, 64.78.3.0/24, proxy, no-resolve
+ip-cidr, 64.78.4.0/22, proxy, no-resolve
 ip-cidr, 64.78.16.0/20, proxy, no-resolve
 ip-cidr, 64.78.32.0/19, proxy, no-resolve
 ip-cidr, 162.216.192.0/22, proxy, no-resolve

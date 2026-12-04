@@ -1,4 +1,7 @@
+ip-cidr, 216.30.168.0/24, proxy, no-resolve
 ip6-cidr, 2a05:dfc1:c501::/48, proxy, no-resolve
 ip6-cidr, 2a05:dfc1:c502::/48, proxy, no-resolve
+ip6-cidr, 2a05:dfc1:c600::/44, proxy, no-resolve
+ip6-cidr, 2a05:dfc1:c69c::/48, proxy, no-resolve
 ip6-cidr, 2a06:a005:81::/48, proxy, no-resolve
 ip6-cidr, 2a06:a005:83::/48, proxy, no-resolve

@@ -11,7 +11,6 @@ ip-cidr, 209.146.57.0/24, proxy, no-resolve
 ip6-cidr, 2406:c140::/37, proxy, no-resolve
 ip6-cidr, 2406:c140:800::/41, proxy, no-resolve
 ip6-cidr, 2406:c140:880::/45, proxy, no-resolve
-ip6-cidr, 2406:c140:889::/48, proxy, no-resolve
 ip6-cidr, 2406:c140:88a::/47, proxy, no-resolve
 ip6-cidr, 2406:c140:88c::/46, proxy, no-resolve
 ip6-cidr, 2406:c140:890::/44, proxy, no-resolve

@@ -1,3 +1,4 @@
+ip-cidr, 38.56.116.0/24, proxy, no-resolve
 ip-cidr, 38.56.120.0/24, proxy, no-resolve
 ip-cidr, 38.56.122.0/24, proxy, no-resolve
 ip-cidr, 38.199.80.0/23, proxy, no-resolve
@@ -16,3 +17,4 @@ ip6-cidr, 2803:cd60:5106::/48, proxy, no-resolve
 ip6-cidr, 2803:cd60:5201::/48, proxy, no-resolve
 ip6-cidr, 2803:cd60:5202::/48, proxy, no-resolve
 ip6-cidr, 2803:cd60:5210::/48, proxy, no-resolve
+ip6-cidr, 2803:cd60:5301::/48, proxy, no-resolve
