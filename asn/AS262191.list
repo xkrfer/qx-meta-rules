@@ -1,4 +1,7 @@
 IP-CIDR,2.152.8.0/21,no-resolve
+IP-CIDR,2.152.224.0/20,no-resolve
+IP-CIDR,2.152.240.0/22,no-resolve
+IP-CIDR,2.152.244.0/23,no-resolve
 IP-CIDR,8.243.170.0/24,no-resolve
 IP-CIDR,37.10.70.0/24,no-resolve
 IP-CIDR,37.10.108.0/24,no-resolve
@@ -89,8 +92,7 @@ IP-CIDR,200.112.192.0/21,no-resolve
 IP-CIDR,200.112.200.0/22,no-resolve
 IP-CIDR,200.112.206.0/23,no-resolve
 IP-CIDR,201.150.96.0/22,no-resolve
-IP-CIDR6,2800:b70::/48,no-resolve
-IP-CIDR6,2800:b70:2::/47,no-resolve
+IP-CIDR6,2800:b70::/46,no-resolve
 IP-CIDR6,2800:b70:4::/47,no-resolve
 IP-CIDR6,2800:b70:7::/48,no-resolve
 IP-CIDR6,2800:b70:c::/46,no-resolve
@@ -103,6 +105,7 @@ IP-CIDR6,2800:b70:1e::/48,no-resolve
 IP-CIDR6,2800:b70:20::/46,no-resolve
 IP-CIDR6,2800:b70:24::/47,no-resolve
 IP-CIDR6,2800:b70:2a::/48,no-resolve
+IP-CIDR6,2800:b70:2c::/48,no-resolve
 IP-CIDR6,2800:b70:2e::/48,no-resolve
 IP-CIDR6,2800:b70:32::/48,no-resolve
 IP-CIDR6,2800:b70:34::/46,no-resolve

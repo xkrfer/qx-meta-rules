@@ -18,5 +18,4 @@ IP-CIDR,195.252.90.0/23,no-resolve
 IP-CIDR,195.252.96.0/19,no-resolve
 IP-CIDR,213.244.232.0/21,no-resolve
 IP-CIDR,217.26.64.0/20,no-resolve
-IP-CIDR6,2001:8c8::/32,no-resolve
 IP-CIDR6,2a02:e40::/32,no-resolve

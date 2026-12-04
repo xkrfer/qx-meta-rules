@@ -67,7 +67,7 @@ IP-CIDR6,2001:503:f3da::/48,no-resolve
 IP-CIDR6,2001:503:ff39::/48,no-resolve
 IP-CIDR6,2402:79c0::/47,no-resolve
 IP-CIDR6,2402:79c0:3::/48,no-resolve
-IP-CIDR6,2402:79c0:100::/45,no-resolve
+IP-CIDR6,2402:79c0:104::/46,no-resolve
 IP-CIDR6,2402:79c0:108::/46,no-resolve
 IP-CIDR6,2402:79c0:1144::/48,no-resolve
 IP-CIDR6,2402:79c0:1148::/48,no-resolve
@@ -75,9 +75,7 @@ IP-CIDR6,2402:79c0:1178::/48,no-resolve
 IP-CIDR6,2620:74:24::/47,no-resolve
 IP-CIDR6,2620:74:2f::/48,no-resolve
 IP-CIDR6,2620:74:31::/48,no-resolve
-IP-CIDR6,2620:74:32::/47,no-resolve
-IP-CIDR6,2620:74:34::/48,no-resolve
-IP-CIDR6,2620:74:37::/48,no-resolve
+IP-CIDR6,2620:74:32::/48,no-resolve
 IP-CIDR6,2620:74:38::/46,no-resolve
 IP-CIDR6,2620:74:3f::/48,no-resolve
 IP-CIDR6,2620:74:40::/47,no-resolve
@@ -95,7 +93,10 @@ IP-CIDR6,2620:74:5c::/46,no-resolve
 IP-CIDR6,2620:74:60::/48,no-resolve
 IP-CIDR6,2620:74:62::/47,no-resolve
 IP-CIDR6,2620:74:64::/48,no-resolve
-IP-CIDR6,2620:74:68::/45,no-resolve
+IP-CIDR6,2620:74:68::/47,no-resolve
+IP-CIDR6,2620:74:6a::/48,no-resolve
+IP-CIDR6,2620:74:6d::/48,no-resolve
+IP-CIDR6,2620:74:6e::/47,no-resolve
 IP-CIDR6,2620:74:70::/46,no-resolve
 IP-CIDR6,2620:74:74::/47,no-resolve
 IP-CIDR6,2620:74:7b::/48,no-resolve

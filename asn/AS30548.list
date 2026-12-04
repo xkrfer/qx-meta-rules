@@ -8,3 +8,4 @@ IP-CIDR6,2620:11d:6000::/42,no-resolve
 IP-CIDR6,2620:11d:60a0::/45,no-resolve
 IP-CIDR6,2620:11d:60a8::/47,no-resolve
 IP-CIDR6,2620:11d:60d0::/44,no-resolve
+IP-CIDR6,2620:11d:60f0::/44,no-resolve

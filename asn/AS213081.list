@@ -15,7 +15,6 @@ IP-CIDR6,2a0a:e5c0:72::/47,no-resolve
 IP-CIDR6,2a0a:e5c0:77::/48,no-resolve
 IP-CIDR6,2a0a:e5c0:303::/48,no-resolve
 IP-CIDR6,2a0a:e5c0:304::/47,no-resolve
-IP-CIDR6,2a0a:e5c1:200::/48,no-resolve
 IP-CIDR6,2a0a:e5c1:300::/40,no-resolve
 IP-CIDR6,2a0a:e5c1:500::/44,no-resolve
 IP-CIDR6,2a0a:e5c1:510::/46,no-resolve

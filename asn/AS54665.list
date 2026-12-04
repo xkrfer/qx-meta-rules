@@ -12,4 +12,3 @@ IP-CIDR,199.59.112.0/22,no-resolve
 IP-CIDR,204.52.238.0/24,no-resolve
 IP-CIDR6,2604:4a80::/32,no-resolve
 IP-CIDR6,2605:4680::/32,no-resolve
-IP-CIDR6,2605:9dc0::/32,no-resolve

@@ -16,3 +16,4 @@ IP-CIDR,185.10.104.0/24,no-resolve
 IP-CIDR,202.46.48.0/20,no-resolve
 IP-CIDR6,2402:2b40:7000::/36,no-resolve
 IP-CIDR6,2402:2b40:8000::/36,no-resolve
+IP-CIDR6,2402:2b40:a000::/36,no-resolve

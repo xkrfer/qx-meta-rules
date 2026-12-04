@@ -1,7 +1,9 @@
-IP-CIDR,89.124.4.0/24,no-resolve
+IP-CIDR,87.232.74.0/24,no-resolve
+IP-CIDR,89.124.4.0/23,no-resolve
 IP-CIDR,144.31.38.0/24,no-resolve
 IP-CIDR,187.7.203.0/24,no-resolve
 IP-CIDR,187.54.0.0/24,no-resolve
 IP-CIDR,187.55.163.0/24,no-resolve
 IP-CIDR,222.167.230.0/24,no-resolve
 IP-CIDR6,2a01:ecc0:a::/48,no-resolve
+IP-CIDR6,2a05:dfc3:100::/40,no-resolve

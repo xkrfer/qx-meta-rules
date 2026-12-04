@@ -3,7 +3,8 @@ IP-CIDR,37.9.224.0/20,no-resolve
 IP-CIDR,45.143.157.0/24,no-resolve
 IP-CIDR,46.16.168.0/21,no-resolve
 IP-CIDR,77.83.64.0/23,no-resolve
-IP-CIDR,80.241.140.0/22,no-resolve
+IP-CIDR,80.241.141.0/24,no-resolve
+IP-CIDR,80.241.142.0/23,no-resolve
 IP-CIDR,85.94.192.0/19,no-resolve
 IP-CIDR,95.174.0.0/19,no-resolve
 IP-CIDR,185.24.104.0/22,no-resolve

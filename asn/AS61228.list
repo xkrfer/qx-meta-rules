@@ -1,8 +1,6 @@
 IP-CIDR,23.141.88.0/24,no-resolve
 IP-CIDR6,2602:fb0d::/44,no-resolve
 IP-CIDR6,2602:fb0d:22::/48,no-resolve
-IP-CIDR6,2602:fb0d:33::/48,no-resolve
-IP-CIDR6,2602:fb0d:44::/48,no-resolve
 IP-CIDR6,2602:fb0d:77::/48,no-resolve
 IP-CIDR6,2602:fb0d:99::/48,no-resolve
 IP-CIDR6,2602:fb0d:aa::/48,no-resolve

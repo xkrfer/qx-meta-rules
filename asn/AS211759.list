@@ -5,7 +5,7 @@ IP-CIDR,143.246.48.0/23,no-resolve
 IP-CIDR,151.243.38.0/24,no-resolve
 IP-CIDR6,2401:b60:200::/44,no-resolve
 IP-CIDR6,2401:b60:3150::/44,no-resolve
-IP-CIDR6,2401:b60:3200::/40,no-resolve
+IP-CIDR6,2401:b60:3200::/39,no-resolve
 IP-CIDR6,2a12:3fc2:ab41::/48,no-resolve
 IP-CIDR6,2a12:3fc2:ab42::/47,no-resolve
 IP-CIDR6,2a12:3fc2:ab44::/46,no-resolve

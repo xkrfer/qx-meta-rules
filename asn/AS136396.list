@@ -10,3 +10,4 @@ IP-CIDR,163.223.220.0/23,no-resolve
 IP-CIDR,163.227.50.0/23,no-resolve
 IP-CIDR6,2001:df4:8a40::/48,no-resolve
 IP-CIDR6,2001:df4:adc0::/47,no-resolve
+IP-CIDR6,2401:fda0::/33,no-resolve

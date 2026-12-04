@@ -28,6 +28,7 @@ IP-CIDR6,2a13:5940:8000::/33,no-resolve
 IP-CIDR6,2a13:5942:c20::/44,no-resolve
 IP-CIDR6,2a13:5942:1420::/44,no-resolve
 IP-CIDR6,2a13:5942:1c20::/44,no-resolve
+IP-CIDR6,2a13:5942:2421::/48,no-resolve
 IP-CIDR6,2a13:5945:7::/48,no-resolve
 IP-CIDR6,2a13:5945:c::/48,no-resolve
 IP-CIDR6,2a13:5945:22::/48,no-resolve

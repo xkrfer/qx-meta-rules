@@ -23,6 +23,7 @@ IP-CIDR6,2607:4d40::/32,no-resolve
 IP-CIDR6,2607:b580::/46,no-resolve
 IP-CIDR6,2607:b580:4::/48,no-resolve
 IP-CIDR6,2607:b580:7::/48,no-resolve
+IP-CIDR6,2607:b580:8::/48,no-resolve
 IP-CIDR6,2607:b580:11::/48,no-resolve
 IP-CIDR6,2607:b580:12::/48,no-resolve
 IP-CIDR6,2607:b580:15::/48,no-resolve

@@ -1,5 +1,5 @@
-IP-CIDR,5.175.215.0/24,no-resolve
 IP-CIDR,23.176.184.0/24,no-resolve
+IP-CIDR,31.57.37.0/24,no-resolve
 IP-CIDR,31.57.185.0/24,no-resolve
 IP-CIDR,45.135.193.0/24,no-resolve
 IP-CIDR,45.135.194.0/24,no-resolve
@@ -7,6 +7,8 @@ IP-CIDR,45.144.212.0/24,no-resolve
 IP-CIDR,88.214.50.0/24,no-resolve
 IP-CIDR,94.183.174.0/24,no-resolve
 IP-CIDR,138.249.125.0/24,no-resolve
+IP-CIDR,149.245.194.0/23,no-resolve
+IP-CIDR,149.245.196.0/24,no-resolve
 IP-CIDR,176.65.134.0/24,no-resolve
 IP-CIDR,176.65.148.0/22,no-resolve
 IP-CIDR,185.197.182.0/24,no-resolve

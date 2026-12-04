@@ -9,6 +9,7 @@ IP-CIDR,37.156.144.0/22,no-resolve
 IP-CIDR,45.87.6.0/23,no-resolve
 IP-CIDR,46.143.0.0/17,no-resolve
 IP-CIDR,46.245.64.0/18,no-resolve
+IP-CIDR,62.220.109.0/24,no-resolve
 IP-CIDR,77.238.104.0/21,no-resolve
 IP-CIDR,77.238.120.0/22,no-resolve
 IP-CIDR,78.110.124.0/22,no-resolve

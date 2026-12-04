@@ -5,3 +5,4 @@ IP-CIDR,151.242.65.0/24,no-resolve
 IP-CIDR,169.40.128.0/24,no-resolve
 IP-CIDR6,2a14:67c4:11::/48,no-resolve
 IP-CIDR6,2a14:67c4:12::/47,no-resolve
+IP-CIDR6,2a14:67c4:100::/48,no-resolve

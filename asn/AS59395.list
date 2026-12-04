@@ -23,5 +23,3 @@ IP-CIDR,217.119.128.0/24,no-resolve
 IP-CIDR,217.119.137.0/24,no-resolve
 IP-CIDR6,2a00:11f0::/32,no-resolve
 IP-CIDR6,2a02:73c0::/32,no-resolve
-IP-CIDR6,2a05:4b80::/29,no-resolve
-IP-CIDR6,2a05:4bc0::/29,no-resolve

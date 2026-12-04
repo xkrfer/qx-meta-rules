@@ -183,7 +183,13 @@ IP-CIDR,166.70.241.200/29,no-resolve
 IP-CIDR,166.70.241.208/28,no-resolve
 IP-CIDR,166.70.241.224/27,no-resolve
 IP-CIDR,166.70.242.0/23,no-resolve
-IP-CIDR,166.70.244.0/25,no-resolve
+IP-CIDR,166.70.244.0/26,no-resolve
+IP-CIDR,166.70.244.64/28,no-resolve
+IP-CIDR,166.70.244.80/29,no-resolve
+IP-CIDR,166.70.244.88/30,no-resolve
+IP-CIDR,166.70.244.92/31,no-resolve
+IP-CIDR,166.70.244.95/32,no-resolve
+IP-CIDR,166.70.244.96/27,no-resolve
 IP-CIDR,166.70.244.128/26,no-resolve
 IP-CIDR,166.70.244.192/27,no-resolve
 IP-CIDR,166.70.244.224/30,no-resolve
