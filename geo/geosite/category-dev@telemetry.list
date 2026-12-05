@@ -6,9 +6,9 @@ host, update.crashlytics.com, proxy
 host-suffix, analytics.cloud.unity3d.com, proxy
 host-suffix, perf.cloud.unity3d.com, proxy
 host-suffix, perf-events.cloud.unity3d.com, proxy
+host, dc.services.visualstudio.com, proxy
+host, rt.services.visualstudio.com, proxy
 host-suffix, cafe.github.com, proxy
 host-suffix, collector.github.com, proxy
 host, copilot-telemetry-service.githubusercontent.com, proxy
 host, copilot-telemetry.githubusercontent.com, proxy
-host, dc.services.visualstudio.com, proxy
-host, rt.services.visualstudio.com, proxy

@@ -1,4 +1,5 @@
 host-suffix, dbankcloud.ru, proxy
+host-suffix, dt.dbankcloud.ru, proxy
 host-suffix, huaweicloud-dns.net, proxy
 host-suffix, huaweicloud-dns.org, proxy
 host-suffix, ae-ad-1.myhuaweicloud.com, proxy
