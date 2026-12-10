@@ -99,7 +99,6 @@ ip-cidr, 146.75.185.168/31, proxy, no-resolve
 ip-cidr, 153.67.74.0/23, proxy, no-resolve
 ip-cidr, 153.67.76.0/22, proxy, no-resolve
 ip-cidr, 153.67.80.0/23, proxy, no-resolve
-ip-cidr, 154.30.27.0/26, proxy, no-resolve
 ip-cidr, 154.96.0.0/13, proxy, no-resolve
 ip-cidr, 155.196.0.0/16, proxy, no-resolve
 ip-cidr, 159.26.127.140/30, proxy, no-resolve
