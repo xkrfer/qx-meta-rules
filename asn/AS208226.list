@@ -21,4 +21,5 @@ IP-CIDR6,2a0a:79c0:e00::/44,no-resolve
 IP-CIDR6,2a0a:79c0:1000::/44,no-resolve
 IP-CIDR6,2a0a:79c0:1400::/44,no-resolve
 IP-CIDR6,2a0e:4002:a1e0::/44,no-resolve
+IP-CIDR6,2a0e:4005:4660::/44,no-resolve
 IP-CIDR6,2a0e:4007:fffe::/48,no-resolve

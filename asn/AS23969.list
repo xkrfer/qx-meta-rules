@@ -193,8 +193,6 @@ IP-CIDR6,2001:ec0:880::/43,no-resolve
 IP-CIDR6,2001:ec0:8a0::/46,no-resolve
 IP-CIDR6,2001:ec0:8a4::/48,no-resolve
 IP-CIDR6,2001:ec0:8a6::/47,no-resolve
-IP-CIDR6,2001:ec0:8a8::/47,no-resolve
-IP-CIDR6,2001:ec0:8aa::/48,no-resolve
-IP-CIDR6,2001:ec0:8ac::/46,no-resolve
+IP-CIDR6,2001:ec0:8a8::/45,no-resolve
 IP-CIDR6,2001:ec0:8b0::/44,no-resolve
 IP-CIDR6,2001:ec0:8c0::/42,no-resolve

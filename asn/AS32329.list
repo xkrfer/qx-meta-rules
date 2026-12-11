@@ -149,15 +149,7 @@ IP-CIDR,199.241.203.204/30,no-resolve
 IP-CIDR,199.241.203.208/28,no-resolve
 IP-CIDR,199.241.203.224/27,no-resolve
 IP-CIDR,207.53.252.0/22,no-resolve
-IP-CIDR,208.69.40.0/24,no-resolve
-IP-CIDR,208.69.41.0/25,no-resolve
-IP-CIDR,208.69.41.128/28,no-resolve
-IP-CIDR,208.69.41.144/29,no-resolve
-IP-CIDR,208.69.41.152/30,no-resolve
-IP-CIDR,208.69.41.157/32,no-resolve
-IP-CIDR,208.69.41.158/31,no-resolve
-IP-CIDR,208.69.41.160/27,no-resolve
-IP-CIDR,208.69.41.192/26,no-resolve
+IP-CIDR,208.69.40.0/23,no-resolve
 IP-CIDR,208.69.42.0/30,no-resolve
 IP-CIDR,208.69.42.4/32,no-resolve
 IP-CIDR,208.69.42.6/31,no-resolve

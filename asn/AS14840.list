@@ -36,7 +36,8 @@ IP-CIDR6,2804:b::/34,no-resolve
 IP-CIDR6,2804:b:8000::/40,no-resolve
 IP-CIDR6,2804:b:8200::/40,no-resolve
 IP-CIDR6,2804:b:8400::/40,no-resolve
-IP-CIDR6,2804:b:c000::/46,no-resolve
+IP-CIDR6,2804:b:c000::/47,no-resolve
+IP-CIDR6,2804:b:c002::/48,no-resolve
 IP-CIDR6,2804:b:c004::/47,no-resolve
 IP-CIDR6,2804:b:c009::/48,no-resolve
 IP-CIDR6,2804:b:c00a::/48,no-resolve

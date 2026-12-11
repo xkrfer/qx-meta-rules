@@ -25,6 +25,7 @@ IP-CIDR6,2a02:e00:ffc0::/43,no-resolve
 IP-CIDR6,2a02:e00:ffe0::/46,no-resolve
 IP-CIDR6,2a02:e00:ffe4::/47,no-resolve
 IP-CIDR6,2a02:e00:ffe6::/48,no-resolve
+IP-CIDR6,2a02:e00:ffe8::/48,no-resolve
 IP-CIDR6,2a02:e00:ffea::/47,no-resolve
 IP-CIDR6,2a02:e00:ffec::/46,no-resolve
 IP-CIDR6,2a02:e00:fff0::/44,no-resolve

@@ -16,7 +16,9 @@ IP-CIDR6,2a00:4bc0:2110::/48,no-resolve
 IP-CIDR6,2a00:4bc0:2114::/47,no-resolve
 IP-CIDR6,2a00:4bc0:2116::/48,no-resolve
 IP-CIDR6,2a00:4bc0:211a::/48,no-resolve
+IP-CIDR6,2a00:4bc0:211d::/48,no-resolve
 IP-CIDR6,2a00:4bc0:2121::/48,no-resolve
+IP-CIDR6,2a00:4bc0:2123::/48,no-resolve
 IP-CIDR6,2a00:4bc0:2129::/48,no-resolve
 IP-CIDR6,2a00:4bc0:212f::/48,no-resolve
 IP-CIDR6,2a00:4bc0:2138::/48,no-resolve

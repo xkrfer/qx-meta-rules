@@ -22,3 +22,4 @@ IP-CIDR6,2400:7be0:54::/47,no-resolve
 IP-CIDR6,2400:7be0:60::/48,no-resolve
 IP-CIDR6,2400:7be0:70::/46,no-resolve
 IP-CIDR6,2400:7be0:74::/48,no-resolve
+IP-CIDR6,2400:7be0:100::/48,no-resolve

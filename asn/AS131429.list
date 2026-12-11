@@ -36,7 +36,7 @@ IP-CIDR,137.59.41.0/24,no-resolve
 IP-CIDR,137.59.42.0/23,no-resolve
 IP-CIDR,137.59.44.0/22,no-resolve
 IP-CIDR,203.160.132.0/22,no-resolve
-IP-CIDR6,2402:9d80:4::/48,no-resolve
+IP-CIDR6,2402:9d80:4::/47,no-resolve
 IP-CIDR6,2402:9d80:10::/48,no-resolve
 IP-CIDR6,2402:9d80:100::/47,no-resolve
 IP-CIDR6,2402:9d80:103::/48,no-resolve

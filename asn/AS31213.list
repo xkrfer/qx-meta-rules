@@ -24,4 +24,5 @@ IP-CIDR6,2a03:d000::/39,no-resolve
 IP-CIDR6,2a03:d000:200::/40,no-resolve
 IP-CIDR6,2a03:d000:301::/48,no-resolve
 IP-CIDR6,2a03:d000:302::/48,no-resolve
+IP-CIDR6,2a03:d000:380::/42,no-resolve
 IP-CIDR6,2a03:d000:400::/40,no-resolve

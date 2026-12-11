@@ -210,7 +210,13 @@ IP-CIDR,70.98.221.0/24,no-resolve
 IP-CIDR,70.98.222.0/24,no-resolve
 IP-CIDR,70.99.72.0/22,no-resolve
 IP-CIDR,70.99.76.0/23,no-resolve
-IP-CIDR,70.99.78.0/25,no-resolve
+IP-CIDR,70.99.78.0/26,no-resolve
+IP-CIDR,70.99.78.64/27,no-resolve
+IP-CIDR,70.99.78.97/32,no-resolve
+IP-CIDR,70.99.78.98/31,no-resolve
+IP-CIDR,70.99.78.100/30,no-resolve
+IP-CIDR,70.99.78.104/29,no-resolve
+IP-CIDR,70.99.78.112/28,no-resolve
 IP-CIDR,70.99.78.128/27,no-resolve
 IP-CIDR,70.99.78.160/29,no-resolve
 IP-CIDR,70.99.78.168/31,no-resolve

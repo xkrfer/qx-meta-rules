@@ -75,3 +75,4 @@ IP-CIDR6,2806:310:440::/42,no-resolve
 IP-CIDR6,2806:310:480::/41,no-resolve
 IP-CIDR6,2806:310:500::/40,no-resolve
 IP-CIDR6,2806:310:600::/48,no-resolve
+IP-CIDR6,2806:310:c00::/40,no-resolve

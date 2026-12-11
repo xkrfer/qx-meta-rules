@@ -13,3 +13,4 @@ IP-CIDR6,2a0c:b641:10::/48,no-resolve
 IP-CIDR6,2a0c:b641:50::/44,no-resolve
 IP-CIDR6,2a0c:b641:6d0::/44,no-resolve
 IP-CIDR6,2a0c:b641:730::/48,no-resolve
+IP-CIDR6,2a10:fa81:2f02::/48,no-resolve

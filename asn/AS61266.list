@@ -27,6 +27,5 @@ IP-CIDR6,2c0f:eb00:300::/40,no-resolve
 IP-CIDR6,2c0f:eb00:500::/40,no-resolve
 IP-CIDR6,2c0f:eb00:600::/40,no-resolve
 IP-CIDR6,2c0f:eb00:900::/40,no-resolve
-IP-CIDR6,2c0f:eb00:c00::/40,no-resolve
 IP-CIDR6,2c0f:eb00:1100::/40,no-resolve
 IP-CIDR6,2c0f:eb00:1400::/39,no-resolve

@@ -17,3 +17,4 @@ IP-CIDR,204.194.191.102/32,no-resolve
 IP-CIDR,204.194.191.104/29,no-resolve
 IP-CIDR,204.194.191.112/28,no-resolve
 IP-CIDR,204.194.191.128/25,no-resolve
+IP-CIDR6,2606:2240::/32,no-resolve

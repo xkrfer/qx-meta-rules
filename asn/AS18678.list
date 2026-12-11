@@ -96,12 +96,9 @@ IP-CIDR6,2800:310:800::/38,no-resolve
 IP-CIDR6,2800:310:c00::/39,no-resolve
 IP-CIDR6,2800:310:e00::/40,no-resolve
 IP-CIDR6,2800:310:f00::/42,no-resolve
-IP-CIDR6,2800:310:f40::/44,no-resolve
-IP-CIDR6,2800:310:f50::/47,no-resolve
-IP-CIDR6,2800:310:f53::/48,no-resolve
-IP-CIDR6,2800:310:f54::/46,no-resolve
-IP-CIDR6,2800:310:f58::/45,no-resolve
-IP-CIDR6,2800:310:f60::/46,no-resolve
+IP-CIDR6,2800:310:f40::/43,no-resolve
+IP-CIDR6,2800:310:f60::/48,no-resolve
+IP-CIDR6,2800:310:f62::/47,no-resolve
 IP-CIDR6,2800:310:f65::/48,no-resolve
 IP-CIDR6,2800:310:f66::/47,no-resolve
 IP-CIDR6,2800:310:f68::/45,no-resolve

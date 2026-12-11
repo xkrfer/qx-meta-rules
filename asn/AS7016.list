@@ -210,7 +210,6 @@ IP-CIDR6,2001:559:c27e::/47,no-resolve
 IP-CIDR6,2001:559:c29e::/48,no-resolve
 IP-CIDR6,2001:559:c2c4::/48,no-resolve
 IP-CIDR6,2001:559:c2e0::/48,no-resolve
-IP-CIDR6,2001:559:c2ef::/48,no-resolve
 IP-CIDR6,2001:559:c314::/48,no-resolve
 IP-CIDR6,2001:559:c31b::/48,no-resolve
 IP-CIDR6,2001:559:c323::/48,no-resolve

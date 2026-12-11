@@ -217,15 +217,7 @@ IP-CIDR6,2001:320:20::/43,no-resolve
 IP-CIDR6,2001:320:40::/42,no-resolve
 IP-CIDR6,2001:320:80::/41,no-resolve
 IP-CIDR6,2001:320:100::/40,no-resolve
-IP-CIDR6,2001:320:200::/43,no-resolve
-IP-CIDR6,2001:320:220::/44,no-resolve
-IP-CIDR6,2001:320:230::/46,no-resolve
-IP-CIDR6,2001:320:234::/47,no-resolve
-IP-CIDR6,2001:320:236::/48,no-resolve
-IP-CIDR6,2001:320:238::/45,no-resolve
-IP-CIDR6,2001:320:240::/42,no-resolve
-IP-CIDR6,2001:320:280::/41,no-resolve
-IP-CIDR6,2001:320:300::/40,no-resolve
+IP-CIDR6,2001:320:200::/39,no-resolve
 IP-CIDR6,2001:320:400::/38,no-resolve
 IP-CIDR6,2001:320:800::/37,no-resolve
 IP-CIDR6,2001:320:1000::/36,no-resolve

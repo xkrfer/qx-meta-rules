@@ -11,3 +11,4 @@ IP-CIDR6,2804:45d4:fe00::/40,no-resolve
 IP-CIDR6,2804:45d4:ff00::/41,no-resolve
 IP-CIDR6,2804:45d4:ff80::/42,no-resolve
 IP-CIDR6,2804:45d4:ffc0::/43,no-resolve
+IP-CIDR6,2804:45d4:fff0::/44,no-resolve

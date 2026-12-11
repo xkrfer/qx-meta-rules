@@ -285,16 +285,7 @@ IP-CIDR,64.130.88.64/26,no-resolve
 IP-CIDR,64.130.88.128/25,no-resolve
 IP-CIDR,64.130.89.0/24,no-resolve
 IP-CIDR,64.130.90.0/23,no-resolve
-IP-CIDR,64.130.92.0/24,no-resolve
-IP-CIDR,64.130.93.0/28,no-resolve
-IP-CIDR,64.130.93.16/30,no-resolve
-IP-CIDR,64.130.93.20/32,no-resolve
-IP-CIDR,64.130.93.22/31,no-resolve
-IP-CIDR,64.130.93.24/29,no-resolve
-IP-CIDR,64.130.93.32/27,no-resolve
-IP-CIDR,64.130.93.64/26,no-resolve
-IP-CIDR,64.130.93.128/25,no-resolve
-IP-CIDR,64.130.94.0/23,no-resolve
+IP-CIDR,64.130.92.0/22,no-resolve
 IP-CIDR,64.185.0.0/20,no-resolve
 IP-CIDR,64.185.16.0/23,no-resolve
 IP-CIDR,64.185.18.0/26,no-resolve

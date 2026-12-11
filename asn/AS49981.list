@@ -126,6 +126,5 @@ IP-CIDR6,2a0e:fd45:2f50::/48,no-resolve
 IP-CIDR6,2a0f:3045::/32,no-resolve
 IP-CIDR6,2a0f:8442::/32,no-resolve
 IP-CIDR6,2a0f:9a80::/29,no-resolve
-IP-CIDR6,2a10:3c82::/32,no-resolve
 IP-CIDR6,2a12:e341::/32,no-resolve
 IP-CIDR6,2a13:9500:ac::/48,no-resolve

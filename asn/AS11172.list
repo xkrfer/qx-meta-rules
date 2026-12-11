@@ -124,7 +124,7 @@ IP-CIDR6,2001:1248:2400::/40,no-resolve
 IP-CIDR6,2001:1248:2600::/41,no-resolve
 IP-CIDR6,2001:1248:2680::/42,no-resolve
 IP-CIDR6,2001:1248:2800::/40,no-resolve
-IP-CIDR6,2001:1248:2a00::/42,no-resolve
+IP-CIDR6,2001:1248:2a00::/41,no-resolve
 IP-CIDR6,2001:1248:3000::/38,no-resolve
 IP-CIDR6,2001:1248:3600::/39,no-resolve
 IP-CIDR6,2001:1248:3900::/40,no-resolve
@@ -274,10 +274,7 @@ IP-CIDR6,2001:1248:9e30::/45,no-resolve
 IP-CIDR6,2001:1248:9e38::/46,no-resolve
 IP-CIDR6,2001:1248:9e3c::/47,no-resolve
 IP-CIDR6,2001:1248:9e3e::/48,no-resolve
-IP-CIDR6,2001:1248:9e41::/48,no-resolve
-IP-CIDR6,2001:1248:9e42::/47,no-resolve
-IP-CIDR6,2001:1248:9e44::/46,no-resolve
-IP-CIDR6,2001:1248:9e48::/45,no-resolve
+IP-CIDR6,2001:1248:9e40::/44,no-resolve
 IP-CIDR6,2001:1248:9e51::/48,no-resolve
 IP-CIDR6,2001:1248:9e52::/47,no-resolve
 IP-CIDR6,2001:1248:9e54::/46,no-resolve
@@ -291,7 +288,7 @@ IP-CIDR6,2001:1248:9e78::/46,no-resolve
 IP-CIDR6,2001:1248:9e7c::/47,no-resolve
 IP-CIDR6,2001:1248:9e7e::/48,no-resolve
 IP-CIDR6,2001:1248:9e80::/45,no-resolve
-IP-CIDR6,2001:1248:9e88::/48,no-resolve
+IP-CIDR6,2001:1248:9e88::/46,no-resolve
 IP-CIDR6,2001:1248:9f00::/40,no-resolve
 IP-CIDR6,2001:1248:a002::/48,no-resolve
 IP-CIDR6,2001:1248:a006::/47,no-resolve
