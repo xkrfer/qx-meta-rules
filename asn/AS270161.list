@@ -75,3 +75,4 @@ ip6-cidr, 2806:310:440::/42, proxy, no-resolve
 ip6-cidr, 2806:310:480::/41, proxy, no-resolve
 ip6-cidr, 2806:310:500::/40, proxy, no-resolve
 ip6-cidr, 2806:310:600::/48, proxy, no-resolve
+ip6-cidr, 2806:310:c00::/40, proxy, no-resolve

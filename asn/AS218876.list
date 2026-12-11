@@ -6,6 +6,7 @@ ip6-cidr, 2a0e:4007:300::/40, proxy, no-resolve
 ip6-cidr, 2a0e:4007:500::/40, proxy, no-resolve
 ip6-cidr, 2a0e:4007:600::/39, proxy, no-resolve
 ip6-cidr, 2a0e:4007:800::/39, proxy, no-resolve
+ip6-cidr, 2a0e:4007:a00::/40, proxy, no-resolve
 ip6-cidr, 2a0e:4007:1f00::/40, proxy, no-resolve
 ip6-cidr, 2a0e:4007:f500::/40, proxy, no-resolve
 ip6-cidr, 2a10:fa81:1600::/39, proxy, no-resolve

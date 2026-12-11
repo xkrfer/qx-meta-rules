@@ -62,9 +62,9 @@ ip-cidr, 163.53.84.0/22, proxy, no-resolve
 ip-cidr, 180.149.225.0/24, proxy, no-resolve
 ip6-cidr, 2405:e100::/47, proxy, no-resolve
 ip6-cidr, 2405:e100:2::/48, proxy, no-resolve
-ip6-cidr, 2405:e100:4::/47, proxy, no-resolve
 ip6-cidr, 2405:e100:b::/48, proxy, no-resolve
-ip6-cidr, 2405:e100:c::/46, proxy, no-resolve
+ip6-cidr, 2405:e100:c::/48, proxy, no-resolve
+ip6-cidr, 2405:e100:f::/48, proxy, no-resolve
 ip6-cidr, 2405:e100:10::/47, proxy, no-resolve
 ip6-cidr, 2405:e100:12::/48, proxy, no-resolve
 ip6-cidr, 2405:e100:14::/46, proxy, no-resolve

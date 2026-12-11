@@ -36,7 +36,8 @@ ip6-cidr, 2804:b::/34, proxy, no-resolve
 ip6-cidr, 2804:b:8000::/40, proxy, no-resolve
 ip6-cidr, 2804:b:8200::/40, proxy, no-resolve
 ip6-cidr, 2804:b:8400::/40, proxy, no-resolve
-ip6-cidr, 2804:b:c000::/46, proxy, no-resolve
+ip6-cidr, 2804:b:c000::/47, proxy, no-resolve
+ip6-cidr, 2804:b:c002::/48, proxy, no-resolve
 ip6-cidr, 2804:b:c004::/47, proxy, no-resolve
 ip6-cidr, 2804:b:c009::/48, proxy, no-resolve
 ip6-cidr, 2804:b:c00a::/48, proxy, no-resolve

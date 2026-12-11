@@ -96,12 +96,9 @@ ip6-cidr, 2800:310:800::/38, proxy, no-resolve
 ip6-cidr, 2800:310:c00::/39, proxy, no-resolve
 ip6-cidr, 2800:310:e00::/40, proxy, no-resolve
 ip6-cidr, 2800:310:f00::/42, proxy, no-resolve
-ip6-cidr, 2800:310:f40::/44, proxy, no-resolve
-ip6-cidr, 2800:310:f50::/47, proxy, no-resolve
-ip6-cidr, 2800:310:f53::/48, proxy, no-resolve
-ip6-cidr, 2800:310:f54::/46, proxy, no-resolve
-ip6-cidr, 2800:310:f58::/45, proxy, no-resolve
-ip6-cidr, 2800:310:f60::/46, proxy, no-resolve
+ip6-cidr, 2800:310:f40::/43, proxy, no-resolve
+ip6-cidr, 2800:310:f60::/48, proxy, no-resolve
+ip6-cidr, 2800:310:f62::/47, proxy, no-resolve
 ip6-cidr, 2800:310:f65::/48, proxy, no-resolve
 ip6-cidr, 2800:310:f66::/47, proxy, no-resolve
 ip6-cidr, 2800:310:f68::/45, proxy, no-resolve

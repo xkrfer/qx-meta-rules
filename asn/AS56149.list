@@ -1,2 +1,3 @@
 ip-cidr, 45.121.160.0/22, proxy, no-resolve
 ip-cidr, 103.3.252.0/22, proxy, no-resolve
+ip6-cidr, 2001:df5:8a00::/48, proxy, no-resolve

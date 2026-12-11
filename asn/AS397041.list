@@ -10,7 +10,15 @@ ip-cidr, 130.12.153.91/32, proxy, no-resolve
 ip-cidr, 130.12.153.92/30, proxy, no-resolve
 ip-cidr, 130.12.153.96/27, proxy, no-resolve
 ip-cidr, 130.12.153.128/25, proxy, no-resolve
-ip-cidr, 130.12.154.0/23, proxy, no-resolve
+ip-cidr, 130.12.154.0/24, proxy, no-resolve
+ip-cidr, 130.12.155.0/25, proxy, no-resolve
+ip-cidr, 130.12.155.128/27, proxy, no-resolve
+ip-cidr, 130.12.155.160/29, proxy, no-resolve
+ip-cidr, 130.12.155.168/31, proxy, no-resolve
+ip-cidr, 130.12.155.170/32, proxy, no-resolve
+ip-cidr, 130.12.155.172/30, proxy, no-resolve
+ip-cidr, 130.12.155.176/28, proxy, no-resolve
+ip-cidr, 130.12.155.192/26, proxy, no-resolve
 ip-cidr, 130.12.164.0/26, proxy, no-resolve
 ip-cidr, 130.12.164.64/27, proxy, no-resolve
 ip-cidr, 130.12.164.96/29, proxy, no-resolve

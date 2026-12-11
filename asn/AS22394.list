@@ -506,8 +506,7 @@ ip6-cidr, 2600:1001:b800::/37, proxy, no-resolve
 ip6-cidr, 2600:1001:c000::/36, proxy, no-resolve
 ip6-cidr, 2600:1001:d000::/43, proxy, no-resolve
 ip6-cidr, 2600:1001:d060::/43, proxy, no-resolve
-ip6-cidr, 2600:1001:d090::/44, proxy, no-resolve
-ip6-cidr, 2600:1001:d0a0::/43, proxy, no-resolve
+ip6-cidr, 2600:1001:d080::/42, proxy, no-resolve
 ip6-cidr, 2600:1001:d0d0::/44, proxy, no-resolve
 ip6-cidr, 2600:1001:d0e0::/43, proxy, no-resolve
 ip6-cidr, 2600:1001:d100::/40, proxy, no-resolve
@@ -589,7 +588,7 @@ ip6-cidr, 2600:1002:c000::/36, proxy, no-resolve
 ip6-cidr, 2600:1002:d000::/43, proxy, no-resolve
 ip6-cidr, 2600:1002:d020::/44, proxy, no-resolve
 ip6-cidr, 2600:1002:d050::/44, proxy, no-resolve
-ip6-cidr, 2600:1002:d060::/44, proxy, no-resolve
+ip6-cidr, 2600:1002:d060::/43, proxy, no-resolve
 ip6-cidr, 2600:1002:d080::/41, proxy, no-resolve
 ip6-cidr, 2600:1002:d100::/40, proxy, no-resolve
 ip6-cidr, 2600:1002:d200::/39, proxy, no-resolve
@@ -1069,7 +1068,7 @@ ip6-cidr, 2600:1008:b380::/41, proxy, no-resolve
 ip6-cidr, 2600:1008:b400::/38, proxy, no-resolve
 ip6-cidr, 2600:1008:b800::/37, proxy, no-resolve
 ip6-cidr, 2600:1008:c000::/36, proxy, no-resolve
-ip6-cidr, 2600:1008:d010::/44, proxy, no-resolve
+ip6-cidr, 2600:1008:d000::/43, proxy, no-resolve
 ip6-cidr, 2600:1008:d040::/42, proxy, no-resolve
 ip6-cidr, 2600:1008:d080::/41, proxy, no-resolve
 ip6-cidr, 2600:1008:d100::/40, proxy, no-resolve
@@ -1726,8 +1725,7 @@ ip6-cidr, 2600:1010:b800::/37, proxy, no-resolve
 ip6-cidr, 2600:1010:c000::/36, proxy, no-resolve
 ip6-cidr, 2600:1010:d000::/40, proxy, no-resolve
 ip6-cidr, 2600:1010:d100::/43, proxy, no-resolve
-ip6-cidr, 2600:1010:d140::/43, proxy, no-resolve
-ip6-cidr, 2600:1010:d160::/44, proxy, no-resolve
+ip6-cidr, 2600:1010:d140::/42, proxy, no-resolve
 ip6-cidr, 2600:1010:d180::/43, proxy, no-resolve
 ip6-cidr, 2600:1010:d1d0::/44, proxy, no-resolve
 ip6-cidr, 2600:1010:d1e0::/43, proxy, no-resolve
@@ -2240,7 +2238,6 @@ ip6-cidr, 2600:1017:fa00::/39, proxy, no-resolve
 ip6-cidr, 2600:1017:fc00::/38, proxy, no-resolve
 ip6-cidr, 2607:f160:25::/48, proxy, no-resolve
 ip6-cidr, 2607:f160:2e::/48, proxy, no-resolve
-ip6-cidr, 2607:f160:37::/48, proxy, no-resolve
 ip6-cidr, 2607:f160:3e::/48, proxy, no-resolve
 ip6-cidr, 2607:f160:8800::/40, proxy, no-resolve
 ip6-cidr, 2607:f160:ff00::/40, proxy, no-resolve

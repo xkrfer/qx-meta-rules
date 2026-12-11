@@ -18,6 +18,9 @@ ip-cidr, 95.111.192.0/20, proxy, no-resolve
 ip-cidr, 95.111.208.0/22, proxy, no-resolve
 ip-cidr, 95.111.216.0/21, proxy, no-resolve
 ip-cidr, 109.71.54.0/23, proxy, no-resolve
+ip-cidr, 145.225.64.0/20, proxy, no-resolve
+ip-cidr, 145.225.88.0/21, proxy, no-resolve
+ip-cidr, 145.225.96.0/19, proxy, no-resolve
 ip-cidr, 185.20.136.0/22, proxy, no-resolve
 ip-cidr, 185.26.48.0/22, proxy, no-resolve
 ip-cidr, 185.70.196.0/22, proxy, no-resolve

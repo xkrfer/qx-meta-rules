@@ -68,11 +68,6 @@ ip-cidr, 155.19.14.0/23, proxy, no-resolve
 ip-cidr, 155.19.36.0/22, proxy, no-resolve
 ip-cidr, 155.29.152.0/21, proxy, no-resolve
 ip-cidr, 155.141.0.0/16, proxy, no-resolve
-ip-cidr, 155.148.0.0/17, proxy, no-resolve
-ip-cidr, 155.148.128.0/18, proxy, no-resolve
-ip-cidr, 155.148.192.0/19, proxy, no-resolve
-ip-cidr, 155.148.224.0/20, proxy, no-resolve
-ip-cidr, 155.148.240.0/21, proxy, no-resolve
 ip-cidr, 155.154.0.0/16, proxy, no-resolve
 ip-cidr, 155.213.22.0/23, proxy, no-resolve
 ip-cidr, 157.187.0.0/16, proxy, no-resolve
@@ -209,12 +204,7 @@ ip6-cidr, 2001:480:122::/47, proxy, no-resolve
 ip6-cidr, 2001:480:124::/46, proxy, no-resolve
 ip6-cidr, 2001:480:128::/45, proxy, no-resolve
 ip6-cidr, 2001:480:130::/44, proxy, no-resolve
-ip6-cidr, 2001:480:140::/43, proxy, no-resolve
-ip6-cidr, 2001:480:160::/48, proxy, no-resolve
-ip6-cidr, 2001:480:162::/47, proxy, no-resolve
-ip6-cidr, 2001:480:164::/46, proxy, no-resolve
-ip6-cidr, 2001:480:168::/45, proxy, no-resolve
-ip6-cidr, 2001:480:170::/44, proxy, no-resolve
+ip6-cidr, 2001:480:140::/42, proxy, no-resolve
 ip6-cidr, 2001:480:180::/41, proxy, no-resolve
 ip6-cidr, 2001:480:200::/41, proxy, no-resolve
 ip6-cidr, 2001:480:281::/48, proxy, no-resolve

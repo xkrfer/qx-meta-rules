@@ -122,16 +122,7 @@ ip-cidr, 184.164.34.92/30, proxy, no-resolve
 ip-cidr, 184.164.34.96/27, proxy, no-resolve
 ip-cidr, 184.164.34.128/25, proxy, no-resolve
 ip-cidr, 184.164.35.0/24, proxy, no-resolve
-ip-cidr, 184.164.36.0/28, proxy, no-resolve
-ip-cidr, 184.164.36.16/31, proxy, no-resolve
-ip-cidr, 184.164.36.18/32, proxy, no-resolve
-ip-cidr, 184.164.36.20/30, proxy, no-resolve
-ip-cidr, 184.164.36.24/29, proxy, no-resolve
-ip-cidr, 184.164.36.32/27, proxy, no-resolve
-ip-cidr, 184.164.36.64/26, proxy, no-resolve
-ip-cidr, 184.164.36.128/25, proxy, no-resolve
-ip-cidr, 184.164.37.0/24, proxy, no-resolve
-ip-cidr, 184.164.38.0/23, proxy, no-resolve
+ip-cidr, 184.164.36.0/22, proxy, no-resolve
 ip-cidr, 184.164.40.0/22, proxy, no-resolve
 ip-cidr, 184.164.44.0/23, proxy, no-resolve
 ip-cidr, 184.164.46.0/24, proxy, no-resolve

@@ -217,15 +217,7 @@ ip6-cidr, 2001:320:20::/43, proxy, no-resolve
 ip6-cidr, 2001:320:40::/42, proxy, no-resolve
 ip6-cidr, 2001:320:80::/41, proxy, no-resolve
 ip6-cidr, 2001:320:100::/40, proxy, no-resolve
-ip6-cidr, 2001:320:200::/43, proxy, no-resolve
-ip6-cidr, 2001:320:220::/44, proxy, no-resolve
-ip6-cidr, 2001:320:230::/46, proxy, no-resolve
-ip6-cidr, 2001:320:234::/47, proxy, no-resolve
-ip6-cidr, 2001:320:236::/48, proxy, no-resolve
-ip6-cidr, 2001:320:238::/45, proxy, no-resolve
-ip6-cidr, 2001:320:240::/42, proxy, no-resolve
-ip6-cidr, 2001:320:280::/41, proxy, no-resolve
-ip6-cidr, 2001:320:300::/40, proxy, no-resolve
+ip6-cidr, 2001:320:200::/39, proxy, no-resolve
 ip6-cidr, 2001:320:400::/38, proxy, no-resolve
 ip6-cidr, 2001:320:800::/37, proxy, no-resolve
 ip6-cidr, 2001:320:1000::/36, proxy, no-resolve

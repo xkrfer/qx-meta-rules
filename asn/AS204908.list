@@ -1,1 +1,2 @@
 ip-cidr, 185.124.12.0/24, proxy, no-resolve
+ip6-cidr, 2a03:9000:500::/40, proxy, no-resolve

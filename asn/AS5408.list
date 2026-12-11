@@ -144,10 +144,7 @@ ip6-cidr, 2001:648:2968::/45, proxy, no-resolve
 ip6-cidr, 2001:648:2970::/44, proxy, no-resolve
 ip6-cidr, 2001:648:2980::/41, proxy, no-resolve
 ip6-cidr, 2001:648:2a00::/39, proxy, no-resolve
-ip6-cidr, 2001:648:2c01::/48, proxy, no-resolve
-ip6-cidr, 2001:648:2c02::/47, proxy, no-resolve
-ip6-cidr, 2001:648:2c04::/46, proxy, no-resolve
-ip6-cidr, 2001:648:2c08::/45, proxy, no-resolve
+ip6-cidr, 2001:648:2c00::/44, proxy, no-resolve
 ip6-cidr, 2001:648:2c11::/48, proxy, no-resolve
 ip6-cidr, 2001:648:2c12::/47, proxy, no-resolve
 ip6-cidr, 2001:648:2c14::/46, proxy, no-resolve

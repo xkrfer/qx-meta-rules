@@ -144,6 +144,7 @@ ip-cidr, 212.119.11.0/24, proxy, no-resolve
 ip6-cidr, 2602:fc4e::/48, proxy, no-resolve
 ip6-cidr, 2602:fc4e:2::/48, proxy, no-resolve
 ip6-cidr, 2602:fc4e:43::/48, proxy, no-resolve
+ip6-cidr, 2602:fc4e:300::/48, proxy, no-resolve
 ip6-cidr, 2602:fc4e:f10::/48, proxy, no-resolve
 ip6-cidr, 2620:101:9000::/48, proxy, no-resolve
 ip6-cidr, 2620:101:9004::/47, proxy, no-resolve

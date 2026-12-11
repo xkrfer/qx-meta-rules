@@ -210,7 +210,13 @@ ip-cidr, 70.98.221.0/24, proxy, no-resolve
 ip-cidr, 70.98.222.0/24, proxy, no-resolve
 ip-cidr, 70.99.72.0/22, proxy, no-resolve
 ip-cidr, 70.99.76.0/23, proxy, no-resolve
-ip-cidr, 70.99.78.0/25, proxy, no-resolve
+ip-cidr, 70.99.78.0/26, proxy, no-resolve
+ip-cidr, 70.99.78.64/27, proxy, no-resolve
+ip-cidr, 70.99.78.97/32, proxy, no-resolve
+ip-cidr, 70.99.78.98/31, proxy, no-resolve
+ip-cidr, 70.99.78.100/30, proxy, no-resolve
+ip-cidr, 70.99.78.104/29, proxy, no-resolve
+ip-cidr, 70.99.78.112/28, proxy, no-resolve
 ip-cidr, 70.99.78.128/27, proxy, no-resolve
 ip-cidr, 70.99.78.160/29, proxy, no-resolve
 ip-cidr, 70.99.78.168/31, proxy, no-resolve
