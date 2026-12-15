@@ -22,6 +22,7 @@ host-suffix, doubleclick-cn.net, proxy
 host-suffix, doubleclick.cn, proxy
 host-suffix, doubleclick.com, proxy
 host-suffix, doubleclick.net, proxy
+host-suffix, doubleclick.ne.jp, proxy
 host-suffix, fcmatch.google.com, proxy
 host-suffix, google-analytics-cn.com, proxy
 host-suffix, google-analytics.com, proxy

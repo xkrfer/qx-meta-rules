@@ -1,10 +1,11 @@
 host, yt3.googleusercontent.com, proxy
 host-suffix, youtube, proxy
-host-suffix, youtube.ru, proxy
-host-suffix, youtube.iq, proxy
+host-suffix, youtube.sa, proxy
+host-suffix, youtube.by, proxy
 host-suffix, ytimg.com, proxy
 host-suffix, withyoutube.com, proxy
 host-suffix, youtu.be, proxy
+host-suffix, youtube-3rd-party.com, proxy
 host-suffix, youtube-nocookie.com, proxy
 host-suffix, yt.be, proxy
 host-suffix, youtube.ae, proxy
@@ -17,7 +18,7 @@ host-suffix, youtube.be, proxy
 host-suffix, youtube.bg, proxy
 host-suffix, youtube.bh, proxy
 host-suffix, youtube.bo, proxy
-host-suffix, youtube.by, proxy
+host-suffix, youtube.rs, proxy
 host-suffix, youtube.ca, proxy
 host-suffix, youtube.cat, proxy
 host-suffix, youtube.ch, proxy
@@ -33,7 +34,7 @@ host-suffix, youtubefanfest.com, proxy
 host-suffix, youtubeeducation.com, proxy
 host-suffix, youtube.vn, proxy
 host-suffix, youtube.uy, proxy
-host-suffix, youtube.ug, proxy
+host-suffix, youtube.ru, proxy
 host-suffix, youtube.ua, proxy
 host-suffix, youtube.tv, proxy
 host-suffix, youtube.tn, proxy
@@ -46,11 +47,11 @@ host-suffix, youtube.com, proxy
 host-suffix, youtube.si, proxy
 host-suffix, youtube.sg, proxy
 host-suffix, youtube.se, proxy
-host-suffix, youtube.sa, proxy
 host-suffix, youtube.ee, proxy
+host-suffix, youtube.ug, proxy
 host-suffix, googlevideo.com, proxy
+host-suffix, youtube.lk, proxy
 host-suffix, youtube.qa, proxy
-host-suffix, youtube.rs, proxy
 host-suffix, youtube.pt, proxy
 host-suffix, youtube.pr, proxy
 host-suffix, youtube.pl, proxy
@@ -73,7 +74,7 @@ host-suffix, youtube.ly, proxy
 host-suffix, youtube.lv, proxy
 host-suffix, youtube.lu, proxy
 host-suffix, youtube.lt, proxy
-host-suffix, youtube.lk, proxy
+host-suffix, youtube.ro, proxy
 host-suffix, youtube.la, proxy
 host-suffix, youtube.kz, proxy
 host-suffix, youtube.kr, proxy
@@ -81,7 +82,7 @@ host-suffix, youtube.jp, proxy
 host-suffix, youtube.jo, proxy
 host-suffix, youtube.it, proxy
 host-suffix, youtube.is, proxy
-host-suffix, youtube.ro, proxy
+host-suffix, youtube.iq, proxy
 host-suffix, youtube.in, proxy
 host-suffix, youtube.ie, proxy
 host-suffix, youtube.hu, proxy
