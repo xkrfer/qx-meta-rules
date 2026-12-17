@@ -135,6 +135,7 @@ IP-CIDR,147.90.180.0/24,no-resolve
 IP-CIDR,148.227.104.0/23,no-resolve
 IP-CIDR,148.230.60.126/32,no-resolve
 IP-CIDR,149.126.9.184/29,no-resolve
+IP-CIDR,151.244.58.192/26,no-resolve
 IP-CIDR,152.156.0.0/16,no-resolve
 IP-CIDR,153.72.24.192/26,no-resolve
 IP-CIDR,154.9.112.0/23,no-resolve

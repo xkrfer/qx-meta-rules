@@ -1,10 +1,10 @@
 IP-CIDR,5.62.60.165/32,no-resolve
 IP-CIDR,5.62.60.166/31,no-resolve
-IP-CIDR,8.3.120.0/21,no-resolve
+IP-CIDR,8.3.120.0/22,no-resolve
+IP-CIDR,8.3.127.0/24,no-resolve
 IP-CIDR,14.137.39.0/24,no-resolve
 IP-CIDR,38.121.24.0/21,no-resolve
 IP-CIDR,43.240.88.0/22,no-resolve
-IP-CIDR,43.241.42.28/31,no-resolve
 IP-CIDR,45.117.196.0/22,no-resolve
 IP-CIDR,45.138.10.160/30,no-resolve
 IP-CIDR,49.128.107.0/24,no-resolve
