@@ -4,3 +4,6 @@ IP-CIDR6,2602:f310:7000::/36,no-resolve
 IP-CIDR6,2602:f919:a00::/39,no-resolve
 IP-CIDR6,2602:f919:d00::/40,no-resolve
 IP-CIDR6,2602:f919:fee::/48,no-resolve
+IP-CIDR6,2a0a:37c3::/32,no-resolve
+IP-CIDR6,2a14:4380::/32,no-resolve
+IP-CIDR6,2a14:6783::/32,no-resolve

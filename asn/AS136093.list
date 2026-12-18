@@ -9,4 +9,8 @@ IP-CIDR,103.220.216.0/23,no-resolve
 IP-CIDR,154.38.28.0/22,no-resolve
 IP-CIDR,154.47.148.0/22,no-resolve
 IP-CIDR,157.66.240.0/22,no-resolve
+IP-CIDR6,2400:e4c0::/64,no-resolve
+IP-CIDR6,2400:e4c0:1::/64,no-resolve
+IP-CIDR6,2400:e4c0:3::/64,no-resolve
 IP-CIDR6,2400:e4c0:4::/48,no-resolve
+IP-CIDR6,2400:e4c0:5::/64,no-resolve

@@ -91,7 +91,12 @@ IP-CIDR6,2001:1a68:20::/45,no-resolve
 IP-CIDR6,2001:1a68:28::/47,no-resolve
 IP-CIDR6,2001:1a68:2d::/48,no-resolve
 IP-CIDR6,2001:1a68:2e::/47,no-resolve
-IP-CIDR6,2001:1a68:30::/46,no-resolve
+IP-CIDR6,2001:1a68:30:1000::/52,no-resolve
+IP-CIDR6,2001:1a68:30:2000::/51,no-resolve
+IP-CIDR6,2001:1a68:30:4000::/50,no-resolve
+IP-CIDR6,2001:1a68:30:8000::/49,no-resolve
+IP-CIDR6,2001:1a68:31::/48,no-resolve
+IP-CIDR6,2001:1a68:32::/47,no-resolve
 IP-CIDR6,2001:1a68:34::/47,no-resolve
 IP-CIDR6,2001:1a68:36::/48,no-resolve
 IP-CIDR6,2001:1a68:38::/45,no-resolve

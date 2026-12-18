@@ -1,4 +1,6 @@
+IP-CIDR,85.8.225.0/24,no-resolve
 IP-CIDR,168.151.54.0/24,no-resolve
+IP-CIDR,194.116.227.0/24,no-resolve
 IP-CIDR,208.88.66.0/24,no-resolve
 IP-CIDR6,2a06:40::/32,no-resolve
 IP-CIDR6,2a06:41:30::/44,no-resolve

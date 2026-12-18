@@ -560,7 +560,7 @@ IP-CIDR6,2401:4900:56e0::/43,no-resolve
 IP-CIDR6,2401:4900:5700::/44,no-resolve
 IP-CIDR6,2401:4900:5760::/43,no-resolve
 IP-CIDR6,2401:4900:57a0::/43,no-resolve
-IP-CIDR6,2401:4900:57c0::/42,no-resolve
+IP-CIDR6,2401:4900:57c0::/44,no-resolve
 IP-CIDR6,2401:4900:5810::/44,no-resolve
 IP-CIDR6,2401:4900:5820::/44,no-resolve
 IP-CIDR6,2401:4900:5850::/44,no-resolve
@@ -819,7 +819,8 @@ IP-CIDR6,2401:4900:a150::/44,no-resolve
 IP-CIDR6,2401:4900:a161::/48,no-resolve
 IP-CIDR6,2401:4900:a162::/47,no-resolve
 IP-CIDR6,2401:4900:a164::/46,no-resolve
-IP-CIDR6,2401:4900:a16c::/46,no-resolve
+IP-CIDR6,2401:4900:a16c::/47,no-resolve
+IP-CIDR6,2401:4900:a16f::/48,no-resolve
 IP-CIDR6,2401:4900:a170::/44,no-resolve
 IP-CIDR6,2401:4900:a180::/44,no-resolve
 IP-CIDR6,2401:4900:a1b0::/44,no-resolve

@@ -1,4 +1,5 @@
 IP-CIDR6,2602:f34c::/44,no-resolve
 IP-CIDR6,2602:f34c:30::/44,no-resolve
-IP-CIDR6,2602:f34c:40::/42,no-resolve
+IP-CIDR6,2602:f34c:50::/44,no-resolve
+IP-CIDR6,2602:f34c:60::/43,no-resolve
 IP-CIDR6,2602:f34c:80::/41,no-resolve

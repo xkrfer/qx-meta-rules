@@ -18,11 +18,13 @@ IP-CIDR6,2604:c20:401c::/46,no-resolve
 IP-CIDR6,2604:c20:4020::/47,no-resolve
 IP-CIDR6,2604:c20:4026::/47,no-resolve
 IP-CIDR6,2604:c20:4028::/47,no-resolve
+IP-CIDR6,2604:c20:402c::/46,no-resolve
 IP-CIDR6,2604:c20:4030::/47,no-resolve
 IP-CIDR6,2604:c20:4034::/47,no-resolve
 IP-CIDR6,2604:c20:4038::/47,no-resolve
 IP-CIDR6,2604:c20:4044::/47,no-resolve
 IP-CIDR6,2604:c20:404a::/47,no-resolve
+IP-CIDR6,2604:c20:405a::/47,no-resolve
 IP-CIDR6,2604:c20:8012::/47,no-resolve
 IP-CIDR6,2604:c20:8014::/47,no-resolve
 IP-CIDR6,2604:c20:8030::/45,no-resolve
@@ -31,4 +33,5 @@ IP-CIDR6,2604:c20:c00c::/47,no-resolve
 IP-CIDR6,2604:c20:c012::/47,no-resolve
 IP-CIDR6,2604:c20:c020::/46,no-resolve
 IP-CIDR6,2604:c20:c024::/47,no-resolve
+IP-CIDR6,2604:c20:c028::/47,no-resolve
 IP-CIDR6,2604:c20:c030::/46,no-resolve

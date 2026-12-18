@@ -29,6 +29,7 @@ IP-CIDR6,2406:840:841::/48,no-resolve
 IP-CIDR6,2406:840:842::/48,no-resolve
 IP-CIDR6,2406:840:860::/48,no-resolve
 IP-CIDR6,2406:840:880::/46,no-resolve
+IP-CIDR6,2406:840:9f0::/48,no-resolve
 IP-CIDR6,2406:840:a00::/48,no-resolve
 IP-CIDR6,2406:840:a10::/47,no-resolve
 IP-CIDR6,2406:840:a31::/48,no-resolve

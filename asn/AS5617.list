@@ -101,6 +101,10 @@ IP-CIDR,217.96.0.0/14,no-resolve
 IP-CIDR,217.116.96.0/20,no-resolve
 IP-CIDR6,2a00:f40::/30,no-resolve
 IP-CIDR6,2a00:f44::/31,no-resolve
+IP-CIDR6,2a00:f46:1000::/36,no-resolve
+IP-CIDR6,2a00:f46:2000::/35,no-resolve
+IP-CIDR6,2a00:f46:4000::/34,no-resolve
+IP-CIDR6,2a00:f46:8000::/33,no-resolve
 IP-CIDR6,2a00:f47::/32,no-resolve
 IP-CIDR6,2a01:1000::/24,no-resolve
 IP-CIDR6,2a01:1100::/29,no-resolve

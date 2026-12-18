@@ -24,9 +24,7 @@ IP-CIDR6,2404:3fc0:a::/48,no-resolve
 IP-CIDR6,2602:801:f000::/46,no-resolve
 IP-CIDR6,2602:801:f005::/48,no-resolve
 IP-CIDR6,2602:801:f006::/47,no-resolve
-IP-CIDR6,2602:801:f008::/46,no-resolve
-IP-CIDR6,2602:801:f00d::/48,no-resolve
-IP-CIDR6,2602:801:f00e::/48,no-resolve
+IP-CIDR6,2602:801:f008::/45,no-resolve
 IP-CIDR6,2a01:bc80::/45,no-resolve
 IP-CIDR6,2a01:bc80:8::/46,no-resolve
 IP-CIDR6,2a01:bc80:c::/48,no-resolve

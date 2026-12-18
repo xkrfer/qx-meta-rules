@@ -183,16 +183,7 @@ IP-CIDR,70.97.253.144/28,no-resolve
 IP-CIDR,70.97.253.160/27,no-resolve
 IP-CIDR,70.97.253.192/26,no-resolve
 IP-CIDR,70.97.254.0/23,no-resolve
-IP-CIDR,70.98.8.0/23,no-resolve
-IP-CIDR,70.98.10.0/25,no-resolve
-IP-CIDR,70.98.10.128/27,no-resolve
-IP-CIDR,70.98.10.160/31,no-resolve
-IP-CIDR,70.98.10.163/32,no-resolve
-IP-CIDR,70.98.10.164/30,no-resolve
-IP-CIDR,70.98.10.168/29,no-resolve
-IP-CIDR,70.98.10.176/28,no-resolve
-IP-CIDR,70.98.10.192/26,no-resolve
-IP-CIDR,70.98.11.0/24,no-resolve
+IP-CIDR,70.98.8.0/22,no-resolve
 IP-CIDR,70.98.12.0/24,no-resolve
 IP-CIDR,70.98.13.0/25,no-resolve
 IP-CIDR,70.98.13.128/27,no-resolve

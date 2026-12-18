@@ -1,1 +1,2 @@
-IP-CIDR6,240a:a027:2::/48,no-resolve
+IP-CIDR6,240a:a027:1::/48,no-resolve
+IP-CIDR6,240a:a027:2::/47,no-resolve

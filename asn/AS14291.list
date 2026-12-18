@@ -46,15 +46,7 @@ IP-CIDR,24.153.126.176/28,no-resolve
 IP-CIDR,24.153.126.192/26,no-resolve
 IP-CIDR,24.153.127.0/24,no-resolve
 IP-CIDR,24.170.224.0/22,no-resolve
-IP-CIDR,24.170.228.0/24,no-resolve
-IP-CIDR,24.170.229.0/25,no-resolve
-IP-CIDR,24.170.229.128/27,no-resolve
-IP-CIDR,24.170.229.160/30,no-resolve
-IP-CIDR,24.170.229.164/32,no-resolve
-IP-CIDR,24.170.229.166/31,no-resolve
-IP-CIDR,24.170.229.168/29,no-resolve
-IP-CIDR,24.170.229.176/28,no-resolve
-IP-CIDR,24.170.229.192/26,no-resolve
+IP-CIDR,24.170.228.0/23,no-resolve
 IP-CIDR,24.170.230.0/26,no-resolve
 IP-CIDR,24.170.230.64/27,no-resolve
 IP-CIDR,24.170.230.96/32,no-resolve

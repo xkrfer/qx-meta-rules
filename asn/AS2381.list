@@ -30,8 +30,9 @@ IP-CIDR,198.150.104.0/22,no-resolve
 IP-CIDR,198.150.108.0/24,no-resolve
 IP-CIDR,198.150.111.0/24,no-resolve
 IP-CIDR,198.150.112.0/20,no-resolve
-IP-CIDR,198.150.128.0/19,no-resolve
-IP-CIDR,198.150.160.0/21,no-resolve
+IP-CIDR,198.150.128.0/20,no-resolve
+IP-CIDR,198.150.163.0/24,no-resolve
+IP-CIDR,198.150.164.0/22,no-resolve
 IP-CIDR,198.150.168.0/22,no-resolve
 IP-CIDR,198.150.173.0/24,no-resolve
 IP-CIDR,198.150.174.0/23,no-resolve

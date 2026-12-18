@@ -25,6 +25,7 @@ IP-CIDR6,2001:678:1030::/48,no-resolve
 IP-CIDR6,2001:678:1110::/48,no-resolve
 IP-CIDR6,2400:54a0:1010::/48,no-resolve
 IP-CIDR6,2400:54a0:101a::/48,no-resolve
+IP-CIDR6,2400:54a0:101d::/48,no-resolve
 IP-CIDR6,2400:54a0:1020::/48,no-resolve
 IP-CIDR6,2400:54a0:102a::/47,no-resolve
 IP-CIDR6,2400:54a0:102c::/48,no-resolve

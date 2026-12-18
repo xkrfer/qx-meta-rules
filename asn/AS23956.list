@@ -23,4 +23,6 @@ IP-CIDR,202.4.96.0/19,no-resolve
 IP-CIDR6,2405:7600::/35,no-resolve
 IP-CIDR6,2405:7600:2000::/36,no-resolve
 IP-CIDR6,2405:7600:4000::/35,no-resolve
+IP-CIDR6,2405:7600:7000::/36,no-resolve
 IP-CIDR6,2405:7600:8000::/36,no-resolve
+IP-CIDR6,2405:7600:b000::/36,no-resolve
