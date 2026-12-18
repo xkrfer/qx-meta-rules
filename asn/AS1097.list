@@ -17,4 +17,4 @@ ip6-cidr, 2607:77c0:1000::/36, proxy, no-resolve
 ip6-cidr, 2607:77c0:2000::/35, proxy, no-resolve
 ip6-cidr, 2607:77c0:4000::/47, proxy, no-resolve
 ip6-cidr, 2607:77c0:5000::/36, proxy, no-resolve
-ip6-cidr, 2607:77c0:7000::/40, proxy, no-resolve
+ip6-cidr, 2607:77c0:7000::/36, proxy, no-resolve

@@ -29,7 +29,7 @@ ip-cidr, 116.97.128.0/19, proxy, no-resolve
 ip-cidr, 116.97.160.0/20, proxy, no-resolve
 ip-cidr, 116.97.176.0/21, proxy, no-resolve
 ip-cidr, 116.97.188.0/24, proxy, no-resolve
-ip-cidr, 116.97.190.0/23, proxy, no-resolve
+ip-cidr, 116.97.191.0/24, proxy, no-resolve
 ip-cidr, 116.97.192.0/20, proxy, no-resolve
 ip-cidr, 116.97.240.0/20, proxy, no-resolve
 ip-cidr, 116.98.0.0/22, proxy, no-resolve

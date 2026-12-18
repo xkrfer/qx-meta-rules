@@ -300,6 +300,10 @@ ip-cidr, 216.69.184.0/21, proxy, no-resolve
 ip6-cidr, 2001:df1:9c00::/48, proxy, no-resolve
 ip6-cidr, 2403:bc80::/32, proxy, no-resolve
 ip6-cidr, 2407:1c00::/32, proxy, no-resolve
+ip6-cidr, 2607:f208:4c03::/48, proxy, no-resolve
+ip6-cidr, 2607:f208:5c03::/48, proxy, no-resolve
+ip6-cidr, 2607:f208:5e02::/48, proxy, no-resolve
+ip6-cidr, 2607:f208:b300::/44, proxy, no-resolve
 ip6-cidr, 2607:f208:d200::/43, proxy, no-resolve
 ip6-cidr, 2607:f208:df01::/48, proxy, no-resolve
 ip6-cidr, 2607:f208:df04::/48, proxy, no-resolve

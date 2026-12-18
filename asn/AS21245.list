@@ -24,5 +24,5 @@ ip6-cidr, 2a03:3f00:6::/47, proxy, no-resolve
 ip6-cidr, 2a03:3f00:19::/48, proxy, no-resolve
 ip6-cidr, 2a03:3f00:d8::/48, proxy, no-resolve
 ip6-cidr, 2a03:3f00:161::/48, proxy, no-resolve
-ip6-cidr, 2a03:3f00:181::/48, proxy, no-resolve
+ip6-cidr, 2a03:3f00:180::/47, proxy, no-resolve
 ip6-cidr, 2a03:3f00:183::/48, proxy, no-resolve

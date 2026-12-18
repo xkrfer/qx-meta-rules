@@ -28,4 +28,3 @@ ip-cidr, 212.18.254.0/24, proxy, no-resolve
 ip6-cidr, 2a03:d5c0:100::/40, proxy, no-resolve
 ip6-cidr, 2a03:d5c0:400::/39, proxy, no-resolve
 ip6-cidr, 2a03:d5c0:1c00::/43, proxy, no-resolve
-ip6-cidr, 2a03:d5c0:a000::/40, proxy, no-resolve

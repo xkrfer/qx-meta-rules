@@ -1,1 +1,2 @@
-ip6-cidr, 2602:f23f::/48, proxy, no-resolve
+ip-cidr, 216.86.69.0/24, proxy, no-resolve
+ip6-cidr, 2602:f23f::/47, proxy, no-resolve

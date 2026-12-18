@@ -3,6 +3,7 @@ ip-cidr, 41.223.84.0/22, proxy, no-resolve
 ip-cidr, 102.80.0.0/14, proxy, no-resolve
 ip-cidr, 102.85.0.0/16, proxy, no-resolve
 ip-cidr, 102.86.0.0/17, proxy, no-resolve
+ip-cidr, 102.87.0.0/16, proxy, no-resolve
 ip-cidr, 102.223.88.0/22, proxy, no-resolve
 ip-cidr, 154.224.0.0/16, proxy, no-resolve
 ip-cidr, 154.225.128.0/17, proxy, no-resolve

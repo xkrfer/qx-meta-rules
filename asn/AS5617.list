@@ -101,6 +101,10 @@ ip-cidr, 217.96.0.0/14, proxy, no-resolve
 ip-cidr, 217.116.96.0/20, proxy, no-resolve
 ip6-cidr, 2a00:f40::/30, proxy, no-resolve
 ip6-cidr, 2a00:f44::/31, proxy, no-resolve
+ip6-cidr, 2a00:f46:1000::/36, proxy, no-resolve
+ip6-cidr, 2a00:f46:2000::/35, proxy, no-resolve
+ip6-cidr, 2a00:f46:4000::/34, proxy, no-resolve
+ip6-cidr, 2a00:f46:8000::/33, proxy, no-resolve
 ip6-cidr, 2a00:f47::/32, proxy, no-resolve
 ip6-cidr, 2a01:1000::/24, proxy, no-resolve
 ip6-cidr, 2a01:1100::/29, proxy, no-resolve

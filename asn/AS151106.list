@@ -31,6 +31,7 @@ ip6-cidr, 2001:df5:4980::/48, proxy, no-resolve
 ip6-cidr, 2001:df5:b340::/48, proxy, no-resolve
 ip6-cidr, 2402:7a0::/46, proxy, no-resolve
 ip6-cidr, 2402:7a0:4::/47, proxy, no-resolve
+ip6-cidr, 2402:7a0:7::/48, proxy, no-resolve
 ip6-cidr, 2402:7a0:8::/47, proxy, no-resolve
 ip6-cidr, 2402:7a0:1f4::/46, proxy, no-resolve
 ip6-cidr, 2402:7a0:1f8::/45, proxy, no-resolve

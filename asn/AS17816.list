@@ -332,8 +332,6 @@ ip-cidr, 122.13.240.0/21, proxy, no-resolve
 ip-cidr, 122.13.248.0/22, proxy, no-resolve
 ip-cidr, 122.13.252.0/23, proxy, no-resolve
 ip-cidr, 122.13.255.0/24, proxy, no-resolve
-ip-cidr, 124.240.80.0/20, proxy, no-resolve
-ip-cidr, 124.240.96.0/19, proxy, no-resolve
 ip-cidr, 157.18.0.0/16, proxy, no-resolve
 ip-cidr, 157.61.2.0/23, proxy, no-resolve
 ip-cidr, 157.61.4.0/22, proxy, no-resolve

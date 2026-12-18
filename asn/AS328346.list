@@ -1,1 +1,2 @@
 ip-cidr, 102.134.24.0/22, proxy, no-resolve
+ip6-cidr, 2c0f:ef60::/32, proxy, no-resolve

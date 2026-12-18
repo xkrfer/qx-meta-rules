@@ -260,7 +260,6 @@ ip6-cidr, 2001:559:8312::/47, proxy, no-resolve
 ip6-cidr, 2001:559:8315::/48, proxy, no-resolve
 ip6-cidr, 2001:559:8323::/48, proxy, no-resolve
 ip6-cidr, 2001:559:8327::/48, proxy, no-resolve
-ip6-cidr, 2001:559:8341::/48, proxy, no-resolve
 ip6-cidr, 2001:559:8347::/48, proxy, no-resolve
 ip6-cidr, 2001:559:8366::/47, proxy, no-resolve
 ip6-cidr, 2001:559:838a::/48, proxy, no-resolve
@@ -289,7 +288,6 @@ ip6-cidr, 2001:559:849e::/48, proxy, no-resolve
 ip6-cidr, 2001:559:84a5::/48, proxy, no-resolve
 ip6-cidr, 2001:559:84a6::/48, proxy, no-resolve
 ip6-cidr, 2001:559:84ac::/48, proxy, no-resolve
-ip6-cidr, 2001:559:84ba::/48, proxy, no-resolve
 ip6-cidr, 2001:559:84c7::/48, proxy, no-resolve
 ip6-cidr, 2001:559:84d9::/48, proxy, no-resolve
 ip6-cidr, 2001:559:84da::/48, proxy, no-resolve
@@ -317,7 +315,7 @@ ip6-cidr, 2001:559:85ef::/48, proxy, no-resolve
 ip6-cidr, 2001:559:85f9::/48, proxy, no-resolve
 ip6-cidr, 2001:559:8605::/48, proxy, no-resolve
 ip6-cidr, 2001:559:861d::/48, proxy, no-resolve
-ip6-cidr, 2001:559:863a::/47, proxy, no-resolve
+ip6-cidr, 2001:559:863b::/48, proxy, no-resolve
 ip6-cidr, 2001:559:863c::/47, proxy, no-resolve
 ip6-cidr, 2001:559:864b::/48, proxy, no-resolve
 ip6-cidr, 2001:559:8658::/48, proxy, no-resolve

@@ -1,0 +1,4 @@
+ip-cidr, 117.126.0.0/16, proxy, no-resolve
+ip6-cidr, 240a:4093::/35, proxy, no-resolve
+ip6-cidr, 240a:41d6::/31, proxy, no-resolve
+ip6-cidr, 240a:4230::/31, proxy, no-resolve

@@ -23,4 +23,6 @@ ip-cidr, 202.4.96.0/19, proxy, no-resolve
 ip6-cidr, 2405:7600::/35, proxy, no-resolve
 ip6-cidr, 2405:7600:2000::/36, proxy, no-resolve
 ip6-cidr, 2405:7600:4000::/35, proxy, no-resolve
+ip6-cidr, 2405:7600:7000::/36, proxy, no-resolve
 ip6-cidr, 2405:7600:8000::/36, proxy, no-resolve
+ip6-cidr, 2405:7600:b000::/36, proxy, no-resolve

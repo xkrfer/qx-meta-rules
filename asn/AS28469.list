@@ -58,3 +58,4 @@ ip6-cidr, 2806:288:4050::/48, proxy, no-resolve
 ip6-cidr, 2806:288:4081::/48, proxy, no-resolve
 ip6-cidr, 2806:288:4092::/48, proxy, no-resolve
 ip6-cidr, 2806:288:4097::/48, proxy, no-resolve
+ip6-cidr, 2806:288:fed0::/48, proxy, no-resolve

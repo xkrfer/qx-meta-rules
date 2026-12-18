@@ -2,8 +2,12 @@ ip-cidr, 193.193.72.0/21, proxy, no-resolve
 ip-cidr, 193.193.80.0/20, proxy, no-resolve
 ip-cidr, 194.8.45.0/24, proxy, no-resolve
 ip-cidr, 194.8.46.0/24, proxy, no-resolve
-ip-cidr, 195.150.0.0/18, proxy, no-resolve
-ip-cidr, 195.150.64.0/19, proxy, no-resolve
+ip-cidr, 195.150.0.0/19, proxy, no-resolve
+ip-cidr, 195.150.32.0/20, proxy, no-resolve
+ip-cidr, 195.150.64.0/21, proxy, no-resolve
+ip-cidr, 195.150.72.0/22, proxy, no-resolve
+ip-cidr, 195.150.78.0/23, proxy, no-resolve
+ip-cidr, 195.150.80.0/20, proxy, no-resolve
 ip-cidr, 195.150.96.0/22, proxy, no-resolve
 ip-cidr, 195.150.101.0/24, proxy, no-resolve
 ip-cidr, 195.150.102.0/23, proxy, no-resolve

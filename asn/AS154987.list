@@ -1,0 +1,2 @@
+ip-cidr, 121.50.168.0/23, proxy, no-resolve
+ip6-cidr, 2001:df7:a3c0::/48, proxy, no-resolve

@@ -12,4 +12,4 @@ ip6-cidr, 2a11:f700::/29, proxy, no-resolve
 ip6-cidr, 2a12:73c0::/32, proxy, no-resolve
 ip6-cidr, 2a12:a040::/29, proxy, no-resolve
 ip6-cidr, 2a12:a5c0::/29, proxy, no-resolve
-ip6-cidr, 2a12:a640::/29, proxy, no-resolve
+ip6-cidr, 2a12:a6c0::/29, proxy, no-resolve

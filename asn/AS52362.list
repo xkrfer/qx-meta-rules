@@ -18,13 +18,11 @@ ip-cidr, 190.106.218.0/23, proxy, no-resolve
 ip-cidr, 190.106.220.0/22, proxy, no-resolve
 ip6-cidr, 2803:7000::/36, proxy, no-resolve
 ip6-cidr, 2803:7000:6000::/35, proxy, no-resolve
-ip6-cidr, 2803:d100:9000::/44, proxy, no-resolve
 ip6-cidr, 2803:d100:90b0::/44, proxy, no-resolve
 ip6-cidr, 2803:d100:90f0::/44, proxy, no-resolve
 ip6-cidr, 2803:d100:9180::/44, proxy, no-resolve
 ip6-cidr, 2803:d100:9240::/42, proxy, no-resolve
 ip6-cidr, 2803:d100:9280::/42, proxy, no-resolve
-ip6-cidr, 2803:d100:92e0::/44, proxy, no-resolve
 ip6-cidr, 2803:d100:9350::/44, proxy, no-resolve
 ip6-cidr, 2803:d100:9460::/44, proxy, no-resolve
 ip6-cidr, 2803:d100:9480::/41, proxy, no-resolve

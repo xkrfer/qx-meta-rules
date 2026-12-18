@@ -90,6 +90,7 @@ ip-cidr, 193.84.109.0/24, proxy, no-resolve
 ip-cidr, 194.4.54.0/24, proxy, no-resolve
 ip-cidr, 194.5.66.0/24, proxy, no-resolve
 ip-cidr, 194.31.180.0/24, proxy, no-resolve
+ip-cidr, 194.77.78.0/24, proxy, no-resolve
 ip-cidr, 194.113.227.0/24, proxy, no-resolve
 ip-cidr, 194.156.175.0/24, proxy, no-resolve
 ip-cidr, 196.251.249.0/24, proxy, no-resolve

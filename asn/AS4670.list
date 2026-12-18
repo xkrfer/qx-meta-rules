@@ -292,3 +292,4 @@ ip-cidr, 211.191.160.0/19, proxy, no-resolve
 ip-cidr, 211.191.240.0/20, proxy, no-resolve
 ip-cidr, 211.236.236.0/22, proxy, no-resolve
 ip-cidr, 211.239.174.0/24, proxy, no-resolve
+ip6-cidr, 2001:cf0:8000::/36, proxy, no-resolve

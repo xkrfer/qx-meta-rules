@@ -8,4 +8,3 @@ ip-cidr, 198.51.94.0/24, proxy, no-resolve
 ip-cidr, 198.143.36.0/24, proxy, no-resolve
 ip6-cidr, 2a02:e982:1e::/48, proxy, no-resolve
 ip6-cidr, 2a02:e982:31::/48, proxy, no-resolve
-ip6-cidr, 2a03:10e0::/47, proxy, no-resolve
