@@ -1,5 +1,5 @@
 host-suffix, kik.com, proxy
-host-suffix, poskotanews.com, proxy
+host-suffix, slacker.com, proxy
 host-suffix, zzcloud.me, proxy
 host-suffix, 1000giri.net, proxy
 host-suffix, 10beasts.net, proxy
@@ -290,7 +290,7 @@ host-suffix, askstudent.com, proxy
 host-suffix, askynz.net, proxy
 host-suffix, zhangzhehan.net, proxy
 host-suffix, zhangtianliang.com, proxy
-host-suffix, assembla.com, proxy
+host-suffix, kichiku-doujinko.com, proxy
 host-suffix, zeronet.io, proxy
 host-suffix, zerohedge.com, proxy
 host-suffix, assimp.org, proxy
@@ -608,7 +608,7 @@ host-suffix, business.page, proxy
 host-suffix, businessinsider.com, proxy
 host-suffix, yobit.net, proxy
 host-suffix, busu.org, proxy
-host-suffix, kichiku-doujinko.com, proxy
+host-suffix, buygpt.pro, proxy
 host-suffix, buzzorange.com, proxy
 host-suffix, buzzsprout.com, proxy
 host-suffix, bvpn.com, proxy
@@ -1134,6 +1134,7 @@ host-suffix, eesti.ee, proxy
 host-suffix, eevpn.com, proxy
 host-suffix, efksoft.com, proxy
 host-suffix, efukt.com, proxy
+host-suffix, ehgt.org, proxy
 host-suffix, eic-av.com, proxy
 host-suffix, eireinikotaerukai.com, proxy
 host-suffix, eksisozluk.com, proxy
@@ -2146,6 +2147,7 @@ host-suffix, itch.io, proxy
 host-suffix, itemfix.com, proxy
 host-suffix, itiger.com, proxy
 host-suffix, itigerup.com, proxy
+host-suffix, itsacg.com, proxy
 host-suffix, itshidden.com, proxy
 host-suffix, itweet.net, proxy
 host-suffix, iuhrdf.org, proxy
@@ -2242,9 +2244,9 @@ host-suffix, keycdn.com, proxy
 host-suffix, kfor.com, proxy
 host-suffix, khatrimaza.org, proxy
 host-suffix, vpnsecure.me, proxy
-host-suffix, buygpt.pro, proxy
-host-suffix, 0rz.tw, proxy
-host-suffix, nytcn.me, proxy
+host-suffix, assembla.com, proxy
+host-suffix, tigerbbs.com, proxy
+host-suffix, pandora.com, proxy
 host-suffix, kimootoko.net, proxy
 host-suffix, kindle4rss.com, proxy
 host-suffix, kindleren.com, proxy
@@ -2714,6 +2716,7 @@ host-suffix, nfsc.press, proxy
 host-suffix, nfscofficial.com, proxy
 host-suffix, nftstorage.link, proxy
 host-suffix, nga.mil, proxy
+host-suffix, nhentai.com, proxy
 host-suffix, nhentai.net, proxy
 host-suffix, vid.me, proxy
 host-suffix, nic.gov, proxy
@@ -2777,7 +2780,7 @@ host-suffix, nyaa.si, proxy
 host-suffix, nybooks.com, proxy
 host-suffix, nypost.com, proxy
 host-suffix, nyt.com, proxy
-host-suffix, killwall.com, proxy
+host-suffix, nytcn.me, proxy
 host-suffix, nytco.com, proxy
 host-suffix, nyti.ms, proxy
 host-suffix, nytimes.com, proxy
@@ -2887,7 +2890,7 @@ host-suffix, pandafan.pub, proxy
 host-suffix, pandapow.co, proxy
 host-suffix, pandavpn-jp.com, proxy
 host-suffix, pandavpnpro.com, proxy
-host-suffix, pandora.com, proxy
+host-suffix, killwall.com, proxy
 host-suffix, panoramio.com, proxy
 host-suffix, pao-pao.net, proxy
 host-suffix, parkansky.com, proxy
@@ -3020,7 +3023,7 @@ host-suffix, pornsharing.com, proxy
 host-suffix, pornstarbyface.com, proxy
 host-suffix, pornstarclub.com, proxy
 host-suffix, porntvblog.com, proxy
-host-suffix, 000webhost.com, proxy
+host-suffix, poskotanews.com, proxy
 host-suffix, post76.com, proxy
 host-suffix, post852.com, proxy
 host-suffix, uyghurpen.org, proxy
@@ -3365,7 +3368,7 @@ host-suffix, skimtube.com, proxy
 host-suffix, skybet.com, proxy
 host-suffix, skyvegas.com, proxy
 host-suffix, skyxvpn.com, proxy
-host-suffix, slacker.com, proxy
+host-suffix, 0rz.tw, proxy
 host-suffix, slashine.onl, proxy
 host-suffix, sleazyfork.org, proxy
 host-suffix, slheng.com, proxy
@@ -3718,7 +3721,7 @@ host-suffix, tibettimes.net, proxy
 host-suffix, tibettruth.com, proxy
 host-suffix, tibetwrites.org, proxy
 host-suffix, tigerbbs.cn, proxy
-host-suffix, tigerbbs.com, proxy
+host-suffix, 000webhost.com, proxy
 host-suffix, tigerbrokers.com, proxy
 host-suffix, tigerbrokers.net, proxy
 host-suffix, tigerbrokers.nz, proxy
