@@ -188,6 +188,13 @@ host, tracker.zum.bi, proxy
 host, ttk2.nbaonlineservice.com, proxy
 host, udp-tracker.shittyurl.org, proxy
 host, xtremewrestlingtorrents.net, proxy
+host, dht.ftorrent.com, proxy
+host, dht.libtorrent.org, proxy
+host, dht.transmissionbt.com, proxy
+host, dht.wifi.pps.univ-paris-diderot.fr, proxy
+host, router.bittorrent.com, proxy
+host, router.bt.ouinet.work, proxy
+host, router.utorrent.com, proxy
 host-suffix, nyaatracker.com, proxy
 host-suffix, ohys.net, proxy
 host-suffix, 213891.xyz, proxy

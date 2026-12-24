@@ -96,9 +96,9 @@ host-suffix, llnwd.net, proxy
 host-suffix, llnwi.net, proxy
 host-suffix, pagecdn.com, proxy
 host-suffix, pagecdn.io, proxy
-host-suffix, quantil.com, proxy
-host-suffix, stackpath.com, proxy
-host-suffix, stackpath.dev, proxy
+host-suffix, vrcdn.cloud, proxy
+host-suffix, vrcdn.live, proxy
+host-suffix, vrcdn.video, proxy
 host-suffix, cdn77.com, proxy
 host-suffix, cdn77.org, proxy
 host-suffix, argotunnel.com, proxy
@@ -158,9 +158,9 @@ host-suffix, cf-ipfs.com, proxy
 host-suffix, cloudflare-ipfs.com, proxy
 host-suffix, imgix.com, proxy
 host-suffix, imgix.net, proxy
-host-suffix, vrcdn.cloud, proxy
-host-suffix, vrcdn.live, proxy
-host-suffix, vrcdn.video, proxy
+host-suffix, quantil.com, proxy
+host-suffix, stackpath.com, proxy
+host-suffix, stackpath.dev, proxy
 host-suffix, akamai.co.kr, proxy
 host-suffix, one.one.one, proxy
 host-suffix, accdn.com.cn, proxy
