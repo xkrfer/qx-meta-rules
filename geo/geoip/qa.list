@@ -88,6 +88,7 @@ IP-CIDR,40.123.148.0/24,no-resolve
 IP-CIDR,40.123.149.0/25,no-resolve
 IP-CIDR,40.123.149.128/27,no-resolve
 IP-CIDR,40.123.149.160/28,no-resolve
+IP-CIDR,40.123.149.176/30,no-resolve
 IP-CIDR,40.126.63.192/26,no-resolve
 IP-CIDR,45.12.176.0/24,no-resolve
 IP-CIDR,45.67.72.0/24,no-resolve
@@ -146,6 +147,8 @@ IP-CIDR,67.210.107.0/24,no-resolve
 IP-CIDR,69.15.35.96/27,no-resolve
 IP-CIDR,69.15.54.224/27,no-resolve
 IP-CIDR,69.15.55.0/27,no-resolve
+IP-CIDR,69.195.170.108/30,no-resolve
+IP-CIDR,69.195.170.112/31,no-resolve
 IP-CIDR,70.152.231.0/24,no-resolve
 IP-CIDR,72.1.93.0/24,no-resolve
 IP-CIDR,74.118.126.180/30,no-resolve
@@ -423,7 +426,6 @@ IP-CIDR,157.167.240.101/32,no-resolve
 IP-CIDR,157.167.240.102/32,no-resolve
 IP-CIDR,157.167.240.181/32,no-resolve
 IP-CIDR,157.240.29.0/24,no-resolve
-IP-CIDR,158.95.254.0/24,no-resolve
 IP-CIDR,159.26.127.132/30,no-resolve
 IP-CIDR,159.234.44.0/25,no-resolve
 IP-CIDR,159.234.66.96/28,no-resolve
@@ -431,7 +433,6 @@ IP-CIDR,159.234.142.128/25,no-resolve
 IP-CIDR,159.234.209.0/25,no-resolve
 IP-CIDR,162.10.8.101/32,no-resolve
 IP-CIDR,162.10.8.102/32,no-resolve
-IP-CIDR,162.10.42.0/24,no-resolve
 IP-CIDR,162.158.8.0/24,no-resolve
 IP-CIDR,163.116.167.95/32,no-resolve
 IP-CIDR,163.116.167.103/32,no-resolve
@@ -556,6 +557,8 @@ IP-CIDR6,2603:1049:500::/40,no-resolve
 IP-CIDR6,2603:1061:1004::/57,no-resolve
 IP-CIDR6,2603:1061:1004:80::/58,no-resolve
 IP-CIDR6,2603:1061:1004:c0::/60,no-resolve
+IP-CIDR6,2603:1061:1004:d0::/63,no-resolve
+IP-CIDR6,2603:1061:1004:d2::/64,no-resolve
 IP-CIDR6,2603:1061:1300:2800::/54,no-resolve
 IP-CIDR6,2603:1061:1310:2800::/54,no-resolve
 IP-CIDR6,2603:1061:13f0:2800::/54,no-resolve
@@ -596,6 +599,7 @@ IP-CIDR6,2604:e700:9a::/48,no-resolve
 IP-CIDR6,2605:59c0:5027::/48,no-resolve
 IP-CIDR6,2605:59c0:700c::/48,no-resolve
 IP-CIDR6,2605:59c0:700e::/48,no-resolve
+IP-CIDR6,2605:59c7:a000:16b::/64,no-resolve
 IP-CIDR6,2605:59ca:8000::/46,no-resolve
 IP-CIDR6,2605:a7c0:2a5::/48,no-resolve
 IP-CIDR6,2605:a7c0:2bf:258d::/64,no-resolve
@@ -611,6 +615,7 @@ IP-CIDR6,2a00:f0e0::/32,no-resolve
 IP-CIDR6,2a01:111:2053:5c00::/56,no-resolve
 IP-CIDR6,2a01:111:2053:6400::/56,no-resolve
 IP-CIDR6,2a01:111:f402:f116::/63,no-resolve
+IP-CIDR6,2a01:111:f403:98::/63,no-resolve
 IP-CIDR6,2a01:111:f403:834::/63,no-resolve
 IP-CIDR6,2a01:111:f403:2628::/63,no-resolve
 IP-CIDR6,2a01:111:f403:2e28::/63,no-resolve
