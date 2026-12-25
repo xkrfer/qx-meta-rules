@@ -30,9 +30,9 @@ host-suffix, imgstat.baidu.com, proxy
 host-suffix, iwanad.baidu.com, proxy
 host-suffix, miaowu.baidu.com, proxy
 host-suffix, mipcache.bdstatic.com, proxy
-host-suffix, mobads.baidu.com, proxy
 host-suffix, mobads-logs.baidu.com, proxy
 host-suffix, mobads-pre-config.cdn.bcebos.com, proxy
+host-suffix, mobads.baidu.com, proxy
 host-suffix, mountain.zhidao.baidu.com, proxy
 host-suffix, nsclick.baidu.com, proxy
 host-suffix, nsclickvideo.baidu.com, proxy

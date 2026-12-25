@@ -1,4 +1,3 @@
-host, developers.facebook.com, proxy
 host-suffix, accountkit.com, proxy
 host-suffix, atscaleconference.com, proxy
 host-suffix, botorch.org, proxy
@@ -42,3 +41,4 @@ host-suffix, rocksdb.com, proxy
 host-suffix, rocksdb.net, proxy
 host-suffix, rocksdb.org, proxy
 host-suffix, yogalayout.com, proxy
+host, developers.facebook.com, proxy

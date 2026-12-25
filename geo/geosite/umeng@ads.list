@@ -10,8 +10,8 @@ host-suffix, ccs.umeng.com, proxy
 host-suffix, cnlogs.umeng.com, proxy
 host-suffix, cnlogs.umengcloud.com, proxy
 host-suffix, log.umtrack.com, proxy
-host-suffix, new-aaid.umeng.com, proxy
 host-suffix, new-aaid.umeng.com.gds.alibabadns.com, proxy
+host-suffix, new-aaid.umeng.com, proxy
 host-suffix, oc.umeng.com, proxy
 host-suffix, plbslog.umeng.com, proxy
 host-suffix, resolve.umeng.com, proxy

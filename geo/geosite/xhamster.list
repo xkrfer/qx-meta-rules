@@ -1,4 +1,4 @@
-host, widgets.stripst.com, proxy
+host-suffix, collector.xhamster.com, proxy
 host-suffix, freexh.blog, proxy
 host-suffix, freexh.live, proxy
 host-suffix, netxh.blog, proxy
@@ -16,4 +16,4 @@ host-suffix, xhcdn.com, proxy
 host-suffix, xhnews.live, proxy
 host-suffix, xhpingcdn.com, proxy
 host-suffix, xhreal5.com, proxy
-host-suffix, collector.xhamster.com, proxy
+host, widgets.stripst.com, proxy

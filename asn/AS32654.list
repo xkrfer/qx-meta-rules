@@ -6,7 +6,10 @@ ip-cidr, 69.38.180.0/22, proxy, no-resolve
 ip-cidr, 69.38.184.0/21, proxy, no-resolve
 ip-cidr, 69.38.192.0/21, proxy, no-resolve
 ip-cidr, 69.38.200.0/22, proxy, no-resolve
-ip-cidr, 174.128.216.0/21, proxy, no-resolve
+ip-cidr, 174.128.217.0/24, proxy, no-resolve
+ip-cidr, 174.128.218.0/23, proxy, no-resolve
+ip-cidr, 174.128.220.0/23, proxy, no-resolve
+ip-cidr, 174.128.223.0/24, proxy, no-resolve
 ip-cidr, 204.16.228.0/22, proxy, no-resolve
 ip-cidr, 206.83.236.0/24, proxy, no-resolve
 ip-cidr, 208.70.16.0/22, proxy, no-resolve

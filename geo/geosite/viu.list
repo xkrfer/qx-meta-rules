@@ -1,6 +1,6 @@
+host-suffix, viu.com, proxy
+host-suffix, viu.tv, proxy
 host, api.viu.now.com, proxy
-host, dfp6rglgjqszk.cloudfront.net, proxy
 host, d1k2us671qcoau.cloudfront.net, proxy
 host, d2anahhhmp1ffz.cloudfront.net, proxy
-host-suffix, viu.tv, proxy
-host-suffix, viu.com, proxy
+host, dfp6rglgjqszk.cloudfront.net, proxy

@@ -1,3 +1,8 @@
+host-suffix, adguard-dns.com, proxy
+host-suffix, adguard-dns.io, proxy
+host-suffix, adguard-mail.com, proxy
+host-suffix, adguard-vpn.com, proxy
+host-suffix, adguard-vpn.online, proxy
 host-suffix, adguard.app, proxy
 host-suffix, adguard.com, proxy
 host-suffix, adguard.info, proxy
@@ -6,14 +11,9 @@ host-suffix, adguard.org, proxy
 host-suffix, adguardaccount.com, proxy
 host-suffix, adguardaccount.net, proxy
 host-suffix, adguardcdn.com, proxy
+host-suffix, adguardvpn.com, proxy
 host-suffix, adtidy.net, proxy
 host-suffix, adtidy.org, proxy
 host-suffix, agrd.eu, proxy
 host-suffix, agrd.io, proxy
-host-suffix, adguard-dns.com, proxy
-host-suffix, adguard-dns.io, proxy
-host-suffix, adguard-mail.com, proxy
 host-suffix, mask.me, proxy
-host-suffix, adguard-vpn.com, proxy
-host-suffix, adguard-vpn.online, proxy
-host-suffix, adguardvpn.com, proxy

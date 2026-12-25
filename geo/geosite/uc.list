@@ -1,3 +1,5 @@
+host-suffix, ads.uc.cn, proxy
+host-suffix, adslot.uc.cn, proxy
 host-suffix, open-uc.cn, proxy
 host-suffix, uc-engine.cn, proxy
 host-suffix, uc.cn, proxy
@@ -5,5 +7,3 @@ host-suffix, uc123.com, proxy
 host-suffix, ucfly.com, proxy
 host-suffix, ucweb.com, proxy
 host-suffix, uczzd.cn, proxy
-host-suffix, ads.uc.cn, proxy
-host-suffix, adslot.uc.cn, proxy

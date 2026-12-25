@@ -1,4 +1,1 @@
 ip-cidr, 23.184.104.0/24, proxy, no-resolve
-ip6-cidr, 2602:f86f:1::/48, proxy, no-resolve
-ip6-cidr, 2602:f86f:4::/47, proxy, no-resolve
-ip6-cidr, 2602:f86f:10::/46, proxy, no-resolve

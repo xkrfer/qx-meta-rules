@@ -1,3 +1,4 @@
+host-suffix, analytics.tiktok.com, proxy
 host-suffix, bytedapm.com, proxy
 host-suffix, muscdn.com, proxy
 host-suffix, musical.ly, proxy
@@ -6,7 +7,10 @@ host-suffix, tiktok-minis.com, proxy
 host-suffix, tiktok-row.net, proxy
 host-suffix, tiktok.com, proxy
 host-suffix, tiktokcdn-eu.com, proxy
+host-suffix, tiktokcdn-us.com.edgesuite.net, proxy
 host-suffix, tiktokcdn-us.com, proxy
+host-suffix, tiktokcdn.com.akamaized.net, proxy
+host-suffix, tiktokcdn.com.edgesuite.net, proxy
 host-suffix, tiktokcdn.com, proxy
 host-suffix, tiktokd.net, proxy
 host-suffix, tiktokd.org, proxy
@@ -16,6 +20,8 @@ host-suffix, tiktokminis.us, proxy
 host-suffix, tiktokrow-cdn.com, proxy
 host-suffix, tiktokshop.com, proxy
 host-suffix, tiktokstaticb.com, proxy
+host-suffix, tiktokv.com.edgekey.net, proxy
+host-suffix, tiktokv.com.edgesuite.net, proxy
 host-suffix, tiktokv.com, proxy
 host-suffix, tiktokv.eu, proxy
 host-suffix, tiktokv.us, proxy
@@ -26,15 +32,9 @@ host-suffix, ttcdn-us.com, proxy
 host-suffix, ttlivecdn.com, proxy
 host-suffix, ttoverseaus.net, proxy
 host-suffix, ttwstatic.com, proxy
-host-suffix, tiktokcdn-us.com.edgesuite.net, proxy
-host-suffix, tiktokcdn.com.akamaized.net, proxy
-host-suffix, tiktokcdn.com.edgesuite.net, proxy
-host-suffix, tiktokv.com.edgekey.net, proxy
-host-suffix, tiktokv.com.edgesuite.net, proxy
-host, p16-tiktokcdn-com.akamaized.net, proxy
 host, p16-tiktok-dm-sticker-sign-sg.ibyteimg.com, proxy
+host, p16-tiktokcdn-com.akamaized.net, proxy
 host, roovza-launches.appsflyersdk.com, proxy
 host, roovza.inapps.appsflyersdk.com, proxy
 host, roovza.launches.appsflyersdk.com, proxy
 host, roovza.skadsdk.appsflyersdk.com, proxy
-host-suffix, analytics.tiktok.com, proxy

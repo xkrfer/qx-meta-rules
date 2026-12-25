@@ -1,0 +1,2 @@
+ip-cidr, 200.189.74.0/24, proxy, no-resolve
+ip6-cidr, 2804:97f4::/32, proxy, no-resolve

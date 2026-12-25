@@ -1,5 +1,3 @@
-host, supercell.helpshift.com, proxy
-host, supercell.zendesk.com, proxy
 host-suffix, boombeach.com, proxy
 host-suffix, brawlstars.com, proxy
 host-suffix, brawlstarsgame.com, proxy
@@ -21,3 +19,5 @@ host-suffix, supercellgames.com, proxy
 host-suffix, supercellid.com, proxy
 host-suffix, supercellstore.com, proxy
 host-suffix, supr.cl, proxy
+host, supercell.helpshift.com, proxy
+host, supercell.zendesk.com, proxy

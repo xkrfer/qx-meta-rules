@@ -29,10 +29,7 @@ ip6-cidr, 2602:f864:202::/47, proxy, no-resolve
 ip6-cidr, 2602:f864:204::/46, proxy, no-resolve
 ip6-cidr, 2602:f864:208::/45, proxy, no-resolve
 ip6-cidr, 2602:f864:210::/44, proxy, no-resolve
-ip6-cidr, 2602:f864:220::/48, proxy, no-resolve
-ip6-cidr, 2602:f864:222::/48, proxy, no-resolve
-ip6-cidr, 2602:f864:227::/48, proxy, no-resolve
-ip6-cidr, 2602:f864:230::/44, proxy, no-resolve
+ip6-cidr, 2602:f864:220::/43, proxy, no-resolve
 ip6-cidr, 2602:f864:240::/47, proxy, no-resolve
 ip6-cidr, 2602:f864:243::/48, proxy, no-resolve
 ip6-cidr, 2602:f864:244::/46, proxy, no-resolve

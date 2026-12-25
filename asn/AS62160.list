@@ -24,4 +24,4 @@ ip-cidr, 104.252.65.0/24, proxy, no-resolve
 ip-cidr, 104.252.71.0/24, proxy, no-resolve
 ip-cidr, 104.253.69.0/24, proxy, no-resolve
 ip-cidr, 104.253.80.0/23, proxy, no-resolve
-ip6-cidr, 2a04:a380::/29, proxy, no-resolve
+ip6-cidr, 2a04:a380::/30, proxy, no-resolve

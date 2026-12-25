@@ -29,6 +29,10 @@ ip-cidr, 158.71.144.0/20, proxy, no-resolve
 ip-cidr, 158.71.160.0/19, proxy, no-resolve
 ip-cidr, 158.71.192.0/19, proxy, no-resolve
 ip-cidr, 158.71.225.0/24, proxy, no-resolve
+ip-cidr, 158.71.226.0/23, proxy, no-resolve
+ip-cidr, 158.71.228.0/22, proxy, no-resolve
+ip-cidr, 158.71.232.0/21, proxy, no-resolve
+ip-cidr, 158.71.240.0/20, proxy, no-resolve
 ip-cidr, 158.72.0.0/16, proxy, no-resolve
 ip-cidr, 158.74.0.0/19, proxy, no-resolve
 ip-cidr, 158.74.32.0/22, proxy, no-resolve

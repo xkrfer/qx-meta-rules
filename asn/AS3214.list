@@ -96,8 +96,9 @@ ip6-cidr, 2a09:0:11::/48, proxy, no-resolve
 ip6-cidr, 2a09:0:13::/48, proxy, no-resolve
 ip6-cidr, 2a09:0:16::/47, proxy, no-resolve
 ip6-cidr, 2a09:0:18::/48, proxy, no-resolve
-ip6-cidr, 2a09:0:8000::/47, proxy, no-resolve
-ip6-cidr, 2a09:0:8002::/48, proxy, no-resolve
+ip6-cidr, 2a09:0:8001::/48, proxy, no-resolve
+ip6-cidr, 2a09:0:8002::/47, proxy, no-resolve
+ip6-cidr, 2a09:0:8004::/48, proxy, no-resolve
 ip6-cidr, 2a09:0:9000::/40, proxy, no-resolve
 ip6-cidr, 2a0b:89c0::/32, proxy, no-resolve
 ip6-cidr, 2a0b:89c1::/47, proxy, no-resolve

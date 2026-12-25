@@ -7,5 +7,5 @@ host-suffix, myssl-uri.com, proxy
 host-suffix, myssl.com, proxy
 host-suffix, trustasia.cn, proxy
 host-suffix, trustasia.com, proxy
-host-suffix, trustasia.net, proxy
 host-suffix, trustasia.com.cn, proxy
+host-suffix, trustasia.net, proxy

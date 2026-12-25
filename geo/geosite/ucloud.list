@@ -18,6 +18,7 @@ host-suffix, ucgslb.net, proxy
 host-suffix, ucgslb.top, proxy
 host-suffix, ucloud-edm.com, proxy
 host-suffix, ucloud.cn, proxy
+host-suffix, ucloud.com.cn, proxy
 host-suffix, ucloud365.com, proxy
 host-suffix, ucloudadmin.com, proxy
 host-suffix, ucloudapi.com, proxy
@@ -48,7 +49,6 @@ host-suffix, uhasadmin.com, proxy
 host-suffix, unaming.cn, proxy
 host-suffix, unaming.info, proxy
 host-suffix, unaming.net, proxy
+host-suffix, urtc.com.cn, proxy
 host-suffix, uslk.net, proxy
 host-suffix, uucl.vip, proxy
-host-suffix, ucloud.com.cn, proxy
-host-suffix, urtc.com.cn, proxy

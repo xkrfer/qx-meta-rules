@@ -1,3 +1,4 @@
+host-suffix, cn-cdn1.skymansion.net, proxy
 host-suffix, sky, proxy
 host-suffix, sky.com, proxy
 host-suffix, skyassets.com, proxy
@@ -10,4 +11,3 @@ host-suffix, skysports.fr, proxy
 host-suffix, skysports.ie, proxy
 host-suffix, skysportsonline.com, proxy
 host-suffix, skysportsracing.com, proxy
-host-suffix, cn-cdn1.skymansion.net, proxy

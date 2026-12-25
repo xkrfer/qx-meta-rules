@@ -5,6 +5,10 @@ host-suffix, amazonwebservices.cn, proxy
 host-suffix, amazonwebservices.com.cn, proxy
 host-suffix, amazonworkdocs.cn, proxy
 host-suffix, amazonworkdocs.com.cn, proxy
+host-suffix, amzndns-cn.biz, proxy
+host-suffix, amzndns-cn.cn, proxy
+host-suffix, amzndns-cn.com, proxy
+host-suffix, amzndns-cn.net, proxy
 host-suffix, asfiovnxocqpcry.com.cn, proxy
 host-suffix, aws-border.cn, proxy
 host-suffix, aws-icp-domain-manager.cn, proxy
@@ -20,7 +24,3 @@ host-suffix, nwcddns.cn, proxy
 host-suffix, nwcdinfosec.cn, proxy
 host-suffix, route53.cn, proxy
 host-suffix, sagemaker.com.cn, proxy
-host-suffix, amzndns-cn.biz, proxy
-host-suffix, amzndns-cn.cn, proxy
-host-suffix, amzndns-cn.com, proxy
-host-suffix, amzndns-cn.net, proxy

@@ -1,6 +1,4 @@
-ip-cidr, 16.221.192.0/23, proxy, no-resolve
-ip-cidr, 16.221.194.0/24, proxy, no-resolve
-ip-cidr, 16.221.198.0/23, proxy, no-resolve
+ip-cidr, 16.221.192.0/21, proxy, no-resolve
 ip-cidr, 38.191.200.0/21, proxy, no-resolve
 ip-cidr, 109.70.134.0/24, proxy, no-resolve
 ip6-cidr, 2803:3250:eac6::/48, proxy, no-resolve

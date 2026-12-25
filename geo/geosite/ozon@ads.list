@@ -10,9 +10,9 @@ host, prodvizhenie-adv.ozon.ru, proxy
 host, questions-adv.ozon.ru, proxy
 host, sentry.ozon.ru, proxy
 host, xapi.ozon.by, proxy
-host, xapi.ozon.com, proxy
 host, xapi.ozon.com.by, proxy
 host, xapi.ozon.com.kz, proxy
+host, xapi.ozon.com, proxy
 host, xapi.ozon.kz, proxy
 host, xapi.ozon.ru, proxy
 host, xapi.ozonru.me, proxy

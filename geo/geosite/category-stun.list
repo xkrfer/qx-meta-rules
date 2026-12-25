@@ -1,3 +1,4 @@
+host-suffix, metered.live, proxy
 host, iphone-stun.strato-iphone.de, proxy
 host, numb.viagenie.ca, proxy
 host, relay.webwormhole.io, proxy
@@ -356,4 +357,3 @@ host, stun2.l.google.com, proxy
 host, stun3.l.google.com, proxy
 host, stun4.l.google.com, proxy
 host, stunserver.org, proxy
-host-suffix, metered.live, proxy

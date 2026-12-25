@@ -1,6 +1,6 @@
-host-suffix, softbank, proxy
 host-suffix, sb-mobile.jp, proxy
 host-suffix, sb-telecom.net, proxy
+host-suffix, softbank, proxy
 host-suffix, softbank-ipo.com, proxy
 host-suffix, softbank-jp.com, proxy
 host-suffix, softbank-robotics.com, proxy

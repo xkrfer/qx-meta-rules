@@ -1,4 +1,3 @@
-host-suffix, youdaoads.com, proxy
 host-suffix, a.youdao.com, proxy
 host-suffix, admusicpic.music.126.net, proxy
 host-suffix, ads.music.126.net, proxy
@@ -11,3 +10,4 @@ host-suffix, iadmatapk.nosdn.127.net, proxy
 host-suffix, iadmusicmat.music.126.net, proxy
 host-suffix, iadmusicmatvideo.music.126.net, proxy
 host-suffix, sentry.music.163.com, proxy
+host-suffix, youdaoads.com, proxy

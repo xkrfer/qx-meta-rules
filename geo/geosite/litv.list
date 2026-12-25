@@ -1,3 +1,6 @@
+host-suffix, litv.tv, proxy
+host-suffix, litvfreepc.akamaized.net, proxy
+host-suffix, ofiii.com, proxy
 host, ntdfreemobile-tgc.cdn.hinet.net, proxy
 host, ntdfreepc-tgc.cdn.hinet.net, proxy
 host, ntdfreetv-tgc.cdn.hinet.net, proxy
@@ -6,6 +9,3 @@ host, ntdofifreemobile-tgc.cdn.hinet.net, proxy
 host, ntdofifreepc-tgc.cdn.hinet.net, proxy
 host, ntdofifreetv-tgc.cdn.hinet.net, proxy
 host, ntdofifreevcpc-tgc.cdn.hinet.net, proxy
-host-suffix, litv.tv, proxy
-host-suffix, ofiii.com, proxy
-host-suffix, litvfreepc.akamaized.net, proxy

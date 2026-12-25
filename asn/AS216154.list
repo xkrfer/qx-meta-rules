@@ -21,4 +21,4 @@ ip-cidr, 157.22.176.0/21, proxy, no-resolve
 ip-cidr, 157.228.112.0/20, proxy, no-resolve
 ip-cidr, 185.200.176.0/22, proxy, no-resolve
 ip-cidr, 188.241.196.0/23, proxy, no-resolve
-ip6-cidr, 2a0c:db40::/32, proxy, no-resolve
+ip6-cidr, 2a0c:db40::/31, proxy, no-resolve

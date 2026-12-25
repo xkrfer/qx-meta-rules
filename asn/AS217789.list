@@ -1,0 +1,7 @@
+ip6-cidr, 2001:678:1470::/48, proxy, no-resolve
+ip6-cidr, 2001:678:1474::/48, proxy, no-resolve
+ip6-cidr, 2001:678:1480::/48, proxy, no-resolve
+ip6-cidr, 2001:678:1484::/48, proxy, no-resolve
+ip6-cidr, 2001:67c:c74::/48, proxy, no-resolve
+ip6-cidr, 2a12:4946:5a81::/48, proxy, no-resolve
+ip6-cidr, 2a12:4946:5a8f::/48, proxy, no-resolve

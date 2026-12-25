@@ -1,5 +1,5 @@
-host-suffix, bookshome.info, proxy
-host-suffix, 2lib.org, proxy
+host-suffix, 1lib.cloud, proxy
+host-suffix, 1lib.cz, proxy
 host-suffix, 1lib.domains, proxy
 host-suffix, 1lib.education, proxy
 host-suffix, 1lib.eu, proxy
@@ -7,8 +7,8 @@ host-suffix, 1lib.limited, proxy
 host-suffix, 1lib.pl, proxy
 host-suffix, 1lib.sk, proxy
 host-suffix, 1lib.to, proxy
-host-suffix, 1lib.cloud, proxy
-host-suffix, booksc.xyz, proxy
+host-suffix, 1lib.tw, proxy
+host-suffix, 2lib.org, proxy
 host-suffix, 3lib.net, proxy
 host-suffix, art1lib.com, proxy
 host-suffix, b-ok.africa, proxy
@@ -20,13 +20,13 @@ host-suffix, book4you.org, proxy
 host-suffix, bookfi.net, proxy
 host-suffix, booksc.eu, proxy
 host-suffix, booksc.me, proxy
-host-suffix, 1lib.cz, proxy
 host-suffix, booksc.org, proxy
-host-suffix, 1lib.tw, proxy
+host-suffix, booksc.xyz, proxy
+host-suffix, bookshome.info, proxy
 host-suffix, bookshome.net, proxy
 host-suffix, bookshome.world, proxy
 host-suffix, de1lib.org, proxy
-host-suffix, zlibcdn2.com, proxy
+host-suffix, dln1.ncdn.ec, proxy
 host-suffix, hk1lib.org, proxy
 host-suffix, libsolutions.app, proxy
 host-suffix, libsolutions.domains, proxy
@@ -41,8 +41,8 @@ host-suffix, z-lib.fm, proxy
 host-suffix, z-lib.gd, proxy
 host-suffix, z-lib.gl, proxy
 host-suffix, z-lib.org, proxy
-host-suffix, z-library.sk, proxy
 host-suffix, z-library.se, proxy
+host-suffix, z-library.sk, proxy
 host-suffix, zlib.life, proxy
 host-suffix, zlibcdn.com, proxy
-host-suffix, dln1.ncdn.ec, proxy
+host-suffix, zlibcdn2.com, proxy

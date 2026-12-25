@@ -1,3 +1,6 @@
+host-suffix, ads.service.kugou.com, proxy
+host-suffix, adserviceretry.kglink.cn, proxy
+host-suffix, adserviceretry.kugou.com, proxy
 host-suffix, fanxingliveshow.com, proxy
 host-suffix, kgimg.com, proxy
 host-suffix, kglink.cn, proxy
@@ -14,6 +17,3 @@ host-suffix, kugousenior.com, proxy
 host-suffix, kugoustore.com, proxy
 host-suffix, kugouvoice.com, proxy
 host-suffix, kugouyouth.com, proxy
-host-suffix, ads.service.kugou.com, proxy
-host-suffix, adserviceretry.kglink.cn, proxy
-host-suffix, adserviceretry.kugou.com, proxy

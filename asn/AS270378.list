@@ -1,2 +1,2 @@
 ip-cidr, 190.83.68.0/22, proxy, no-resolve
-ip6-cidr, 2804:6b1c:8000::/34, proxy, no-resolve
+ip6-cidr, 2804:6b1c:8000::/33, proxy, no-resolve

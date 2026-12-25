@@ -1,9 +1,9 @@
-host, fbcdn-a.akamaihd.net, proxy
 host-suffix, aboutfacebook.com, proxy
 host-suffix, accessfacebookfromschool.com, proxy
 host-suffix, acebooik.com, proxy
 host-suffix, acebook.com, proxy
 host-suffix, advancediddetection.com, proxy
+host-suffix, analytics.facebook.com, proxy
 host-suffix, askfacebook.net, proxy
 host-suffix, askfacebook.org, proxy
 host-suffix, atdmt2.com, proxy
@@ -110,6 +110,7 @@ host-suffix, facebook30.com, proxy
 host-suffix, facebook30.net, proxy
 host-suffix, facebook30.org, proxy
 host-suffix, facebook4business.com, proxy
+host-suffix, facebookads.com, proxy
 host-suffix, facebookadvertisingsecrets.com, proxy
 host-suffix, facebookatschool.com, proxy
 host-suffix, facebookawards.com, proxy
@@ -199,6 +200,7 @@ host-suffix, facebooktv.net, proxy
 host-suffix, facebooktv.org, proxy
 host-suffix, facebookvacation.com, proxy
 host-suffix, facebookw.com, proxy
+host-suffix, facebookwork.com, proxy
 host-suffix, facebookworld.com, proxy
 host-suffix, facebool.com, proxy
 host-suffix, facebool.info, proxy
@@ -368,7 +370,9 @@ host-suffix, newsfeed.com, proxy
 host-suffix, nextstop.com, proxy
 host-suffix, online-deals.net, proxy
 host-suffix, opencreate.org, proxy
+host-suffix, pixel.facebook.com, proxy
 host-suffix, reachtheworldonfacebook.com, proxy
+host-suffix, redkix.com, proxy
 host-suffix, shopfacebook.com, proxy
 host-suffix, sportsfacebook.com, proxy
 host-suffix, sportstream.com, proxy
@@ -381,6 +385,8 @@ host-suffix, thefind.com, proxy
 host-suffix, toplayerserver.com, proxy
 host-suffix, viewpointsfromfacebook.com, proxy
 host-suffix, whyfacebook.com, proxy
+host-suffix, workplace.com, proxy
+host-suffix, workplaceusecases.com, proxy
 host-suffix, worldhack.com, proxy
 host-suffix, www-facebook.com, proxy
 host-suffix, wwwfacebok.com, proxy
@@ -388,10 +394,4 @@ host-suffix, wwwfacebook.com, proxy
 host-suffix, wwwmfacebook.com, proxy
 host-suffix, zuckerberg.com, proxy
 host-suffix, zuckerberg.net, proxy
-host-suffix, facebookwork.com, proxy
-host-suffix, redkix.com, proxy
-host-suffix, workplace.com, proxy
-host-suffix, workplaceusecases.com, proxy
-host-suffix, analytics.facebook.com, proxy
-host-suffix, facebookads.com, proxy
-host-suffix, pixel.facebook.com, proxy
+host, fbcdn-a.akamaihd.net, proxy

@@ -21,5 +21,5 @@ ip-cidr, 204.57.31.44/30, proxy, no-resolve
 ip-cidr, 204.57.31.48/28, proxy, no-resolve
 ip-cidr, 204.57.31.64/26, proxy, no-resolve
 ip-cidr, 204.57.31.128/25, proxy, no-resolve
-ip6-cidr, 2605:ed80::/39, proxy, no-resolve
+ip6-cidr, 2605:ed80:100::/40, proxy, no-resolve
 ip6-cidr, 2605:ed80:200::/40, proxy, no-resolve

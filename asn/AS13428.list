@@ -200,7 +200,15 @@ ip-cidr, 209.71.169.232/29, proxy, no-resolve
 ip-cidr, 209.71.169.240/28, proxy, no-resolve
 ip-cidr, 209.71.170.0/23, proxy, no-resolve
 ip-cidr, 209.71.172.0/22, proxy, no-resolve
-ip-cidr, 209.71.176.0/23, proxy, no-resolve
+ip-cidr, 209.71.176.0/24, proxy, no-resolve
+ip-cidr, 209.71.177.0/28, proxy, no-resolve
+ip-cidr, 209.71.177.16/30, proxy, no-resolve
+ip-cidr, 209.71.177.21/32, proxy, no-resolve
+ip-cidr, 209.71.177.22/31, proxy, no-resolve
+ip-cidr, 209.71.177.24/29, proxy, no-resolve
+ip-cidr, 209.71.177.32/27, proxy, no-resolve
+ip-cidr, 209.71.177.64/26, proxy, no-resolve
+ip-cidr, 209.71.177.128/25, proxy, no-resolve
 ip-cidr, 209.71.178.0/24, proxy, no-resolve
 ip-cidr, 209.71.179.0/25, proxy, no-resolve
 ip-cidr, 209.71.179.128/27, proxy, no-resolve

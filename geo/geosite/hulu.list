@@ -1,4 +1,3 @@
-host, hulu.playback.edge.bamgrid.com, proxy
 host-suffix, 112263.com, proxy
 host-suffix, callhulu.com, proxy
 host-suffix, findyourlimits.com, proxy
@@ -46,3 +45,4 @@ host-suffix, payhulu.com, proxy
 host-suffix, registerhulu.com, proxy
 host-suffix, thehulubraintrust.com, proxy
 host-suffix, wwwhuluplus.com, proxy
+host, hulu.playback.edge.bamgrid.com, proxy

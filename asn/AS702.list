@@ -943,15 +943,7 @@ ip6-cidr, 2a02:2ab0:8000::/33, proxy, no-resolve
 ip6-cidr, 2a02:2ab1::/32, proxy, no-resolve
 ip6-cidr, 2a02:2ab2::/31, proxy, no-resolve
 ip6-cidr, 2a02:2ab4::/30, proxy, no-resolve
-ip6-cidr, 2a02:2ab8::/40, proxy, no-resolve
-ip6-cidr, 2a02:2ab8:100::/46, proxy, no-resolve
-ip6-cidr, 2a02:2ab8:105::/48, proxy, no-resolve
-ip6-cidr, 2a02:2ab8:106::/47, proxy, no-resolve
-ip6-cidr, 2a02:2ab8:108::/45, proxy, no-resolve
-ip6-cidr, 2a02:2ab8:110::/44, proxy, no-resolve
-ip6-cidr, 2a02:2ab8:120::/43, proxy, no-resolve
-ip6-cidr, 2a02:2ab8:140::/42, proxy, no-resolve
-ip6-cidr, 2a02:2ab8:180::/41, proxy, no-resolve
+ip6-cidr, 2a02:2ab8::/39, proxy, no-resolve
 ip6-cidr, 2a02:2ab8:200::/40, proxy, no-resolve
 ip6-cidr, 2a02:2ab8:300::/43, proxy, no-resolve
 ip6-cidr, 2a02:2ab8:320::/44, proxy, no-resolve

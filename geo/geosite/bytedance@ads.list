@@ -1,4 +1,5 @@
 host-suffix, ad.toutiao.com, proxy
+host-suffix, analytics.tiktok.com, proxy
 host-suffix, bds.snssdk.com, proxy
 host-suffix, byteadverts.com, proxy
 host-suffix, csjplatform.com, proxy
@@ -41,4 +42,3 @@ host, rtlog3-applog-hl.fqnovel.com, proxy
 host, rtlog3-applog.fqnovel.com, proxy
 host, rtlog5-applog-hl.fqnovel.com, proxy
 host, rtlog5-applog.fqnovel.com, proxy
-host-suffix, analytics.tiktok.com, proxy

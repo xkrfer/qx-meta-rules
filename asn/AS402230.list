@@ -5,5 +5,6 @@ ip6-cidr, 2602:f440:1c1::/48, proxy, no-resolve
 ip6-cidr, 2602:f440:311::/48, proxy, no-resolve
 ip6-cidr, 2602:f440:491::/48, proxy, no-resolve
 ip6-cidr, 2602:f440:65f::/48, proxy, no-resolve
+ip6-cidr, 2602:f440:81f::/48, proxy, no-resolve
 ip6-cidr, 2602:f440:851::/48, proxy, no-resolve
 ip6-cidr, 2602:f440:881::/48, proxy, no-resolve

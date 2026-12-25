@@ -1,0 +1,2 @@
+ip-cidr, 178.216.244.0/24, proxy, no-resolve
+ip6-cidr, 2a0b:bf00:53::/48, proxy, no-resolve

@@ -1,2 +1,5 @@
-ip-cidr, 103.170.64.0/24, proxy, no-resolve
+ip-cidr, 103.170.64.0/23, proxy, no-resolve
 ip-cidr, 160.30.244.0/23, proxy, no-resolve
+ip6-cidr, 2001:df4:3bc0::/48, proxy, no-resolve
+ip6-cidr, 2001:df7:1080::/48, proxy, no-resolve
+ip6-cidr, 2406:ecc0::/32, proxy, no-resolve

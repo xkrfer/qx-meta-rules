@@ -9,7 +9,13 @@ ip-cidr, 140.235.41.144/28, proxy, no-resolve
 ip-cidr, 140.235.41.160/27, proxy, no-resolve
 ip-cidr, 140.235.41.192/26, proxy, no-resolve
 ip-cidr, 140.235.42.0/24, proxy, no-resolve
-ip-cidr, 140.235.43.0/25, proxy, no-resolve
+ip-cidr, 140.235.43.0/26, proxy, no-resolve
+ip-cidr, 140.235.43.64/27, proxy, no-resolve
+ip-cidr, 140.235.43.96/29, proxy, no-resolve
+ip-cidr, 140.235.43.105/32, proxy, no-resolve
+ip-cidr, 140.235.43.106/31, proxy, no-resolve
+ip-cidr, 140.235.43.108/30, proxy, no-resolve
+ip-cidr, 140.235.43.112/28, proxy, no-resolve
 ip-cidr, 140.235.43.128/28, proxy, no-resolve
 ip-cidr, 140.235.43.144/30, proxy, no-resolve
 ip-cidr, 140.235.43.148/31, proxy, no-resolve

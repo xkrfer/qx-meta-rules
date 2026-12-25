@@ -3864,7 +3864,14 @@ ip6-cidr, 2408:8957:fc00::/40, proxy, no-resolve
 ip6-cidr, 2408:8957:fe00::/39, proxy, no-resolve
 ip6-cidr, 2408:8958::/30, proxy, no-resolve
 ip6-cidr, 2408:8a05:6000::/39, proxy, no-resolve
-ip6-cidr, 2408:8a05:6200::/40, proxy, no-resolve
+ip6-cidr, 2408:8a05:6200::/48, proxy, no-resolve
+ip6-cidr, 2408:8a05:6202::/47, proxy, no-resolve
+ip6-cidr, 2408:8a05:6204::/46, proxy, no-resolve
+ip6-cidr, 2408:8a05:6208::/45, proxy, no-resolve
+ip6-cidr, 2408:8a05:6210::/44, proxy, no-resolve
+ip6-cidr, 2408:8a05:6220::/43, proxy, no-resolve
+ip6-cidr, 2408:8a05:6240::/42, proxy, no-resolve
+ip6-cidr, 2408:8a05:6280::/41, proxy, no-resolve
 ip6-cidr, 2408:8a05:6400::/38, proxy, no-resolve
 ip6-cidr, 2408:8a05:6800::/37, proxy, no-resolve
 ip6-cidr, 2408:8a05:7000::/36, proxy, no-resolve

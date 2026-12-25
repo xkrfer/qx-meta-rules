@@ -1,5 +1,5 @@
 ip-cidr, 131.118.0.0/16, proxy, no-resolve
-ip-cidr, 136.160.64.0/18, proxy, no-resolve
+ip-cidr, 136.160.0.0/17, proxy, no-resolve
 ip-cidr, 136.160.192.0/18, proxy, no-resolve
 ip-cidr, 198.175.248.0/24, proxy, no-resolve
 ip-cidr, 198.202.0.0/21, proxy, no-resolve

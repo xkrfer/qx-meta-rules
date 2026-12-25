@@ -1,3 +1,4 @@
+ip-cidr, 44.30.106.0/24, proxy, no-resolve
 ip-cidr, 44.32.199.0/24, proxy, no-resolve
 ip6-cidr, 2602:fa86::/37, proxy, no-resolve
 ip6-cidr, 2602:fa86:800::/38, proxy, no-resolve
@@ -9,4 +10,3 @@ ip6-cidr, 2602:fa86:fc0::/43, proxy, no-resolve
 ip6-cidr, 2602:fa86:fe0::/44, proxy, no-resolve
 ip6-cidr, 2602:fa86:ff0::/45, proxy, no-resolve
 ip6-cidr, 2602:fa86:ff8::/46, proxy, no-resolve
-ip6-cidr, 2602:fa86:ffc::/48, proxy, no-resolve

@@ -1,3 +1,4 @@
+host-suffix, livestream.com, proxy
 host-suffix, vhx.tv, proxy
 host-suffix, vhxqa1.com, proxy
 host-suffix, vhxqa2.com, proxy
@@ -13,4 +14,3 @@ host-suffix, vimeocdn.com, proxy
 host-suffix, vimeogoods.com, proxy
 host-suffix, vimeoondemand.com, proxy
 host-suffix, vimeostatus.com, proxy
-host-suffix, livestream.com, proxy

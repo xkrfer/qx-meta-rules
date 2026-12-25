@@ -1,4 +1,3 @@
-host, 1password.drift.click, proxy
 host-suffix, 1infra.net, proxy
 host-suffix, 1password.ca, proxy
 host-suffix, 1password.co, proxy
@@ -13,3 +12,4 @@ host-suffix, 1passwordusercontent.com, proxy
 host-suffix, 1passwordusercontent.eu, proxy
 host-suffix, agilebits.com, proxy
 host-suffix, passage.id, proxy
+host, 1password.drift.click, proxy

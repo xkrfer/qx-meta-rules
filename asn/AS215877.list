@@ -1,1 +1,2 @@
+ip-cidr, 145.107.0.0/22, proxy, no-resolve
 ip6-cidr, 2a10:e300:fff0::/47, proxy, no-resolve

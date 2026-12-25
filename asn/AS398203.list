@@ -143,6 +143,7 @@ ip-cidr, 169.150.158.63/32, proxy, no-resolve
 ip-cidr, 169.150.158.64/26, proxy, no-resolve
 ip-cidr, 169.150.158.128/25, proxy, no-resolve
 ip-cidr, 169.150.159.0/24, proxy, no-resolve
+ip-cidr, 169.224.219.0/24, proxy, no-resolve
 ip-cidr, 170.117.176.0/21, proxy, no-resolve
 ip-cidr, 170.117.184.0/24, proxy, no-resolve
 ip-cidr, 170.117.185.0/25, proxy, no-resolve

@@ -1,7 +1,3 @@
-host-suffix, dbankcloud.ru, proxy
-host-suffix, dt.dbankcloud.ru, proxy
-host-suffix, huaweicloud-dns.net, proxy
-host-suffix, huaweicloud-dns.org, proxy
 host-suffix, ae-ad-1.myhuaweicloud.com, proxy
 host-suffix, af-east-201.myhuaweicloud.com, proxy
 host-suffix, af-north-1.myhuaweicloud.com, proxy
@@ -21,6 +17,8 @@ host-suffix, as-south-201.myhuaweicloud.com, proxy
 host-suffix, as-south-205.myhuaweicloud.com, proxy
 host-suffix, as-south-207.myhuaweicloud.com, proxy
 host-suffix, ca-east-201.myhuaweicloud.com, proxy
+host-suffix, dbankcloud.ru, proxy
+host-suffix, dt.dbankcloud.ru, proxy
 host-suffix, eu-central-201.myhuaweicloud.com, proxy
 host-suffix, eu-central-202.myhuaweicloud.com, proxy
 host-suffix, eu-north-201.myhuaweicloud.com, proxy
@@ -28,6 +26,8 @@ host-suffix, eu-west-0.myhuaweicloud.com, proxy
 host-suffix, eu-west-1.myhuaweicloud.com, proxy
 host-suffix, eu-west-101.myhuaweicloud.com, proxy
 host-suffix, eu-west-201.myhuaweicloud.com, proxy
+host-suffix, huaweicloud-dns.net, proxy
+host-suffix, huaweicloud-dns.org, proxy
 host-suffix, la-north-2.myhuaweicloud.com, proxy
 host-suffix, la-north-205.myhuaweicloud.com, proxy
 host-suffix, la-south-2.myhuaweicloud.com, proxy

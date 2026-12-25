@@ -1,10 +1,13 @@
-host-suffix, bloomberg, proxy
 host-suffix, bbgevent.com, proxy
 host-suffix, bbhub.io, proxy
 host-suffix, bbthat.com, proxy
 host-suffix, bgov.com, proxy
+host-suffix, bloomberg, proxy
 host-suffix, bloomberg.cn, proxy
+host-suffix, bloomberg.co.jp, proxy
+host-suffix, bloomberg.co.kr, proxy
 host-suffix, bloomberg.com, proxy
+host-suffix, bloomberg.com.br, proxy
 host-suffix, bloomberg.fm, proxy
 host-suffix, bloomberg.tv, proxy
 host-suffix, bloombergapps.com, proxy
@@ -56,6 +59,3 @@ host-suffix, newenergyfinance.com, proxy
 host-suffix, quicktake.video, proxy
 host-suffix, techatbloomberg.com, proxy
 host-suffix, tictoc.video, proxy
-host-suffix, bloomberg.co.jp, proxy
-host-suffix, bloomberg.co.kr, proxy
-host-suffix, bloomberg.com.br, proxy

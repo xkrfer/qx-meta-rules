@@ -1,9 +1,7 @@
-host-suffix, a-bank.jp, proxy
-host-suffix, smtb.jp, proxy
-host-suffix, sonybank.jp, proxy
 host-suffix, 114bank.co.jp, proxy
 host-suffix, 77bank.co.jp, proxy
 host-suffix, 82bank.co.jp, proxy
+host-suffix, a-bank.jp, proxy
 host-suffix, akita-bank.co.jp, proxy
 host-suffix, aozorabank.co.jp, proxy
 host-suffix, ashikagabank.co.jp, proxy
@@ -69,6 +67,8 @@ host-suffix, shokochukin.co.jp, proxy
 host-suffix, shonai.co.jp, proxy
 host-suffix, smbc.co.jp, proxy
 host-suffix, smbctb.co.jp, proxy
+host-suffix, smtb.jp, proxy
+host-suffix, sonybank.jp, proxy
 host-suffix, surugabank.co.jp, proxy
 host-suffix, tajimabank.co.jp, proxy
 host-suffix, tochigibank.co.jp, proxy

@@ -50,5 +50,6 @@ ip-cidr, 193.37.215.0/24, proxy, no-resolve
 ip-cidr, 193.135.174.0/24, proxy, no-resolve
 ip-cidr, 212.73.150.0/24, proxy, no-resolve
 ip6-cidr, 2a07:5740::/31, proxy, no-resolve
+ip6-cidr, 2a07:5743::/32, proxy, no-resolve
 ip6-cidr, 2a09:be80::/32, proxy, no-resolve
 ip6-cidr, 2a14:640::/48, proxy, no-resolve

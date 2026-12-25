@@ -1,4 +1,4 @@
-host-suffix, rust-lang.org, proxy
-host-suffix, rustup.rs, proxy
 host-suffix, crates.io, proxy
 host-suffix, docs.rs, proxy
+host-suffix, rust-lang.org, proxy
+host-suffix, rustup.rs, proxy

@@ -1,4 +1,4 @@
-host-suffix, duckduckgo.in, proxy
+host-suffix, cispaletter.com, proxy
 host-suffix, cispaletter.org, proxy
 host-suffix, cometotheduckside.com, proxy
 host-suffix, ddg.co, proxy
@@ -14,13 +14,13 @@ host-suffix, duckduckco.com, proxy
 host-suffix, duckduckco.de, proxy
 host-suffix, duckduckgo.ca, proxy
 host-suffix, duckduckgo.co, proxy
-host-suffix, spreadprivacy.com, proxy
+host-suffix, duckduckgo.co.uk, proxy
 host-suffix, duckduckgo.com, proxy
-host-suffix, privatebrowsingmyths.com, proxy
-host-suffix, privacysimplified.com, proxy
-host-suffix, cispaletter.com, proxy
+host-suffix, duckduckgo.com.mx, proxy
+host-suffix, duckduckgo.com.tw, proxy
 host-suffix, duckduckgo.de, proxy
 host-suffix, duckduckgo.dk, proxy
+host-suffix, duckduckgo.in, proxy
 host-suffix, duckduckgo.jp, proxy
 host-suffix, duckduckgo.ke, proxy
 host-suffix, duckduckgo.mx, proxy
@@ -39,6 +39,6 @@ host-suffix, fixtracking.com, proxy
 host-suffix, goduckgo.com, proxy
 host-suffix, hacksear.ch, proxy
 host-suffix, justduckit.com, proxy
-host-suffix, duckduckgo.com.tw, proxy
-host-suffix, duckduckgo.com.mx, proxy
-host-suffix, duckduckgo.co.uk, proxy
+host-suffix, privacysimplified.com, proxy
+host-suffix, privatebrowsingmyths.com, proxy
+host-suffix, spreadprivacy.com, proxy

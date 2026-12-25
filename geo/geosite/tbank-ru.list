@@ -1,9 +1,3 @@
-host, edu.tinkoff.ru, proxy
-host, education.tbank.ru, proxy
-host-suffix, xn----7sbhmncai5a0arm7c1e.xn--p1ai, proxy
-host-suffix, xn----8sbkfzespdwig.xn--p1ai, proxy
-host-suffix, xn----8sbwjbxyd.xn--p1ai, proxy
-host-suffix, xn--90aifd0azb.xn--p1acf, proxy
 host-suffix, 2w.ru, proxy
 host-suffix, 4c.ru, proxy
 host-suffix, 4epenaxa.com, proxy
@@ -15,7 +9,9 @@ host-suffix, booking-tec.ru, proxy
 host-suffix, capitalt.ru, proxy
 host-suffix, cardsmobile.ru, proxy
 host-suffix, cdn-tinkoff.ru, proxy
+host-suffix, centraluniversity.ru, proxy
 host-suffix, codeseason.by, proxy
+host-suffix, cu.ru, proxy
 host-suffix, custody.ru, proxy
 host-suffix, data-tscbank.ru, proxy
 host-suffix, deltacredit.ru, proxy
@@ -44,6 +40,7 @@ host-suffix, mfk-t-finance.ru, proxy
 host-suffix, my-tbank.ru, proxy
 host-suffix, phoenix-ca.ru, proxy
 host-suffix, private-banking.ru, proxy
+host-suffix, prodcontest.com, proxy
 host-suffix, rbcollect.ru, proxy
 host-suffix, rbcredit.ru, proxy
 host-suffix, rf-sim-mobile.ru, proxy
@@ -90,6 +87,7 @@ host-suffix, tconf.ru, proxy
 host-suffix, tcsbank.ru, proxy
 host-suffix, tdev.by, proxy
 host-suffix, time-messenger.ru, proxy
+host-suffix, tinkoff-edu.ru, proxy
 host-suffix, tinkoff-group.com, proxy
 host-suffix, tinkoff.ai, proxy
 host-suffix, tinkoff.ru, proxy
@@ -104,11 +102,11 @@ host-suffix, tmiaf.ru, proxy
 host-suffix, tpension.ru, proxy
 host-suffix, travel-tec.ru, proxy
 host-suffix, unidraw.io, proxy
+host-suffix, xn----7sbhmncai5a0arm7c1e.xn--p1ai, proxy
+host-suffix, xn----8sbkfzespdwig.xn--p1ai, proxy
+host-suffix, xn----8sbwjbxyd.xn--p1ai, proxy
 host-suffix, xn--90aifd0az.shop, proxy
+host-suffix, xn--90aifd0azb.xn--p1acf, proxy
 host-suffix, xn--b1aechhj6bof8g5a.site, proxy
 host-suffix, xn--d1abkf4ap.fun, proxy
 host-suffix, xn--h1ao.site, proxy
-host-suffix, centraluniversity.ru, proxy
-host-suffix, cu.ru, proxy
-host-suffix, prodcontest.com, proxy
-host-suffix, tinkoff-edu.ru, proxy

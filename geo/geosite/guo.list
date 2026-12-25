@@ -1,4 +1,3 @@
-host, himalaya-exchange.zendesk.com, proxy
 host-suffix, g-tvapp.com, proxy
 host-suffix, gclubs.com, proxy
 host-suffix, gettr.com, proxy
@@ -16,6 +15,7 @@ host-suffix, nfsc.global, proxy
 host-suffix, nfscdict.com, proxy
 host-suffix, nfscofficial.com, proxy
 host-suffix, rexcha.com, proxy
-host-suffix, yiqiedoushiganggangkaishi.org, proxy
 host-suffix, rolfoundation.org, proxy
 host-suffix, rolsociety.org, proxy
+host-suffix, yiqiedoushiganggangkaishi.org, proxy
+host, himalaya-exchange.zendesk.com, proxy

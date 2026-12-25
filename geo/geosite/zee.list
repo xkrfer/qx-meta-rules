@@ -1,4 +1,3 @@
-host, zeenews-fonts.s3.amazonaws.com, proxy
 host-suffix, bgr.in, proxy
 host-suffix, bollywoodlife.com, proxy
 host-suffix, careerfundas.com, proxy
@@ -20,3 +19,4 @@ host-suffix, zee.com, proxy
 host-suffix, zeebiz.com, proxy
 host-suffix, zeeentertainment.com, proxy
 host-suffix, zeenews.com, proxy
+host, zeenews-fonts.s3.amazonaws.com, proxy

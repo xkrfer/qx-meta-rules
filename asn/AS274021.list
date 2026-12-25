@@ -1,3 +1,7 @@
+ip6-cidr, 2001:13b0:8010::/48, proxy, no-resolve
+ip6-cidr, 2001:13b0:801f::/48, proxy, no-resolve
+ip6-cidr, 2001:13b0:802a::/48, proxy, no-resolve
 ip6-cidr, 2001:13b2:9004::/47, proxy, no-resolve
 ip6-cidr, 2803:8cd0:3642::/47, proxy, no-resolve
 ip6-cidr, 2803:8cd0:3644::/47, proxy, no-resolve
+ip6-cidr, 2803:8cd0:3650::/48, proxy, no-resolve

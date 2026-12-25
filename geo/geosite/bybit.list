@@ -1,5 +1,3 @@
-host, bybit-exchange.github.io, proxy
-host, bybit.ada.support, proxy
 host-suffix, byabcde.com, proxy
 host-suffix, byapis.com, proxy
 host-suffix, byapps.net, proxy
@@ -17,6 +15,8 @@ host-suffix, bycsi.com, proxy
 host-suffix, byd3c3.com, proxy
 host-suffix, bymj.io, proxy
 host-suffix, bytick.com, proxy
-host-suffix, wsot2022.com, proxy
 host-suffix, ffbbbdc6d3c353211fe2ba39c9f744cd.com, proxy
 host-suffix, ffe390afd658c19dcbf707e0597b846d.de, proxy
+host-suffix, wsot2022.com, proxy
+host, bybit-exchange.github.io, proxy
+host, bybit.ada.support, proxy

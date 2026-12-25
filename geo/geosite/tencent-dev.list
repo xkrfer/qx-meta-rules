@@ -1,3 +1,8 @@
+host-suffix, badjs.weixinbridge.com, proxy
+host-suffix, cnb.cool, proxy
+host-suffix, cnb.space, proxy
+host-suffix, coding.me, proxy
+host-suffix, coding.net, proxy
 host-suffix, openmidas.com, proxy
 host-suffix, qq.design, proxy
 host-suffix, qqgamedesign.com, proxy
@@ -9,8 +14,3 @@ host-suffix, tjstats.com, proxy
 host-suffix, wegamedeveloper.com, proxy
 host-suffix, weixinbridge.com, proxy
 host-suffix, weui.io, proxy
-host-suffix, cnb.cool, proxy
-host-suffix, cnb.space, proxy
-host-suffix, coding.me, proxy
-host-suffix, coding.net, proxy
-host-suffix, badjs.weixinbridge.com, proxy

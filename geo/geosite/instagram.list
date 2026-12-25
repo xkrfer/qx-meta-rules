@@ -6,6 +6,8 @@ host-suffix, bookstagram.com, proxy
 host-suffix, carstagram.com, proxy
 host-suffix, cdninstagram.com, proxy
 host-suffix, chickstagram.com, proxy
+host-suffix, graph-fallback.instagram.com, proxy
+host-suffix, graph.instagram.com, proxy
 host-suffix, ig.me, proxy
 host-suffix, igcdn.com, proxy
 host-suffix, igsonar.com, proxy
@@ -64,11 +66,9 @@ host-suffix, intagrm.com, proxy
 host-suffix, intgram.com, proxy
 host-suffix, kingstagram.com, proxy
 host-suffix, lnstagram-help.com, proxy
-host-suffix, theinstagramhack.com, proxy
 host-suffix, oninstagram.com, proxy
 host-suffix, online-instagram.com, proxy
 host-suffix, onlineinstagram.com, proxy
+host-suffix, theinstagramhack.com, proxy
 host-suffix, web-instagram.net, proxy
 host-suffix, wwwinstagram.com, proxy
-host-suffix, graph.instagram.com, proxy
-host-suffix, graph-fallback.instagram.com, proxy

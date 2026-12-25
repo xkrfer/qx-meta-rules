@@ -1,11 +1,11 @@
 host, ads-gate.wildberries.ru, proxy
 host, ads-media.wildberries.ru, proxy
 host, ads.wildberries.ru, proxy
-host, advert-api.wb.ru, proxy
 host, advert-api-sandbox.wb.ru, proxy
-host, advert-media-api.wb.ru, proxy
-host, advert-api.wildberries.ru, proxy
 host, advert-api-sandbox.wildberries.ru, proxy
+host, advert-api.wb.ru, proxy
+host, advert-api.wildberries.ru, proxy
+host, advert-media-api.wb.ru, proxy
 host, advert-media-api.wildberries.ru, proxy
 host, analytics-stage.wildberries.ru, proxy
 host, analytics.wildberries.ru, proxy

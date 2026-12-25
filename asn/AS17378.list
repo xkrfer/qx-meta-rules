@@ -303,11 +303,7 @@ ip-cidr, 209.55.32.0/22, proxy, no-resolve
 ip-cidr, 209.55.48.0/22, proxy, no-resolve
 ip-cidr, 209.55.54.0/24, proxy, no-resolve
 ip-cidr, 209.55.60.0/24, proxy, no-resolve
-ip-cidr, 209.59.0.0/20, proxy, no-resolve
-ip-cidr, 209.59.16.0/21, proxy, no-resolve
-ip-cidr, 209.59.24.0/22, proxy, no-resolve
-ip-cidr, 209.59.28.0/23, proxy, no-resolve
-ip-cidr, 209.59.30.0/24, proxy, no-resolve
+ip-cidr, 209.59.0.0/19, proxy, no-resolve
 ip-cidr, 209.92.7.0/24, proxy, no-resolve
 ip-cidr, 209.92.39.0/24, proxy, no-resolve
 ip-cidr, 209.92.44.0/24, proxy, no-resolve

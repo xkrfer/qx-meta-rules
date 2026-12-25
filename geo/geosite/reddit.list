@@ -1,5 +1,7 @@
 host-suffix, redd.it, proxy
+host-suffix, reddit.app.link, proxy
 host-suffix, reddit.com, proxy
+host-suffix, reddit.map.fastly.net, proxy
 host-suffix, redditblog.com, proxy
 host-suffix, reddithelp.com, proxy
 host-suffix, redditinc.com, proxy
@@ -8,5 +10,4 @@ host-suffix, redditmedia.com, proxy
 host-suffix, redditspace.com, proxy
 host-suffix, redditstatic.com, proxy
 host-suffix, redditstatus.com, proxy
-host-suffix, reddit.app.link, proxy
-host-suffix, reddit.map.fastly.net, proxy
+host-suffix, reddituploads.com, proxy

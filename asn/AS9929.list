@@ -266,6 +266,7 @@ ip6-cidr, 2408:8a00:e000::/35, proxy, no-resolve
 ip6-cidr, 2408:8a01::/36, proxy, no-resolve
 ip6-cidr, 2408:8a02:b110::/44, proxy, no-resolve
 ip6-cidr, 2408:8a02:b120::/44, proxy, no-resolve
+ip6-cidr, 2408:8a03:ef00::/40, proxy, no-resolve
 ip6-cidr, 2408:8a04:8000::/36, proxy, no-resolve
 ip6-cidr, 2408:8a04:e000::/40, proxy, no-resolve
 ip6-cidr, 2408:8a06::/47, proxy, no-resolve

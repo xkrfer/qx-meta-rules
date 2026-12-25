@@ -1,5 +1,2 @@
 ip-cidr, 138.117.228.0/22, proxy, no-resolve
-ip6-cidr, 2803:bee0::/36, proxy, no-resolve
-ip6-cidr, 2803:bee0:8100::/40, proxy, no-resolve
-ip6-cidr, 2803:bee0:8400::/41, proxy, no-resolve
-ip6-cidr, 2803:bee0:8480::/42, proxy, no-resolve
+ip6-cidr, 2803:bee0::/32, proxy, no-resolve

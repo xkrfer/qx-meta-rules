@@ -1,12 +1,11 @@
-host, api-p.videomarket.jp, proxy
-host-suffix, dmm.com, proxy
+host-suffix, ad.games.dmm.com, proxy
+host-suffix, bluekai.com, proxy
 host-suffix, dmm-extension.com, proxy
+host-suffix, dmm.co.jp, proxy
+host-suffix, dmm.com, proxy
 host-suffix, dmmapis.com, proxy
 host-suffix, dmmrex.com, proxy
 host-suffix, fanza.jp, proxy
-host-suffix, dmm.co.jp, proxy
-host-suffix, ad.games.dmm.com, proxy
-host-suffix, bluekai.com, proxy
 host-suffix, fout.jp, proxy
 host-suffix, gmossp-sp.jp, proxy
 host-suffix, i-mobile.co.jp, proxy
@@ -16,3 +15,4 @@ host-suffix, ladsp.com, proxy
 host-suffix, microad.co.jp, proxy
 host-suffix, microad.jp, proxy
 host-suffix, socdm.com, proxy
+host, api-p.videomarket.jp, proxy

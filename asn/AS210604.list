@@ -1,1 +1,2 @@
 ip-cidr, 185.136.110.0/23, proxy, no-resolve
+ip6-cidr, 2a06:fb40:8000::/33, proxy, no-resolve

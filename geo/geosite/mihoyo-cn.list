@@ -1,3 +1,8 @@
+host-suffix, benghuai.com, proxy
+host-suffix, bh3.com, proxy
+host-suffix, bhsr.com, proxy
+host-suffix, juequling.com, proxy
+host-suffix, log-upload.mihoyo.com, proxy
 host-suffix, mhystatic.com, proxy
 host-suffix, mhyurl.cn, proxy
 host-suffix, mihayo.com, proxy
@@ -7,10 +12,5 @@ host-suffix, mihoyocg.com, proxy
 host-suffix, mihoyogift.com, proxy
 host-suffix, mihoyomall.com, proxy
 host-suffix, miyoushe.com, proxy
-host-suffix, benghuai.com, proxy
-host-suffix, bh3.com, proxy
-host-suffix, bhsr.com, proxy
 host-suffix, themisweeps.com, proxy
 host-suffix, yuanshen.com, proxy
-host-suffix, juequling.com, proxy
-host-suffix, log-upload.mihoyo.com, proxy

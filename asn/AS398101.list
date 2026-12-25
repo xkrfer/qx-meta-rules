@@ -215,6 +215,3 @@ ip-cidr, 216.70.96.0/20, proxy, no-resolve
 ip-cidr, 216.70.112.0/21, proxy, no-resolve
 ip6-cidr, 2603:3:6100::/40, proxy, no-resolve
 ip6-cidr, 2607:f208:d000::/43, proxy, no-resolve
-ip6-cidr, 2607:f208:df00::/48, proxy, no-resolve
-ip6-cidr, 2607:f208:df0a::/48, proxy, no-resolve
-ip6-cidr, 2607:f208:df10::/48, proxy, no-resolve
