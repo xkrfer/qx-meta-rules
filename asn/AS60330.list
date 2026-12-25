@@ -11,6 +11,7 @@ IP-CIDR,195.50.20.0/23,no-resolve
 IP-CIDR,195.50.22.0/24,no-resolve
 IP-CIDR,195.50.25.0/24,no-resolve
 IP-CIDR,195.50.26.0/23,no-resolve
+IP-CIDR,195.50.28.0/24,no-resolve
 IP-CIDR6,2a00:c820::/32,no-resolve
 IP-CIDR6,2a00:c827::/32,no-resolve
 IP-CIDR6,2a0a:eac2::/48,no-resolve

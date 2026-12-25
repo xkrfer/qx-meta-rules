@@ -1,5 +1,7 @@
 IP-CIDR,45.228.172.0/22,no-resolve
-IP-CIDR6,2803:2920:2000::/35,no-resolve
+IP-CIDR6,2803:2920:2010::/44,no-resolve
+IP-CIDR6,2803:2920:2020::/44,no-resolve
+IP-CIDR6,2803:2920:3000::/36,no-resolve
 IP-CIDR6,2803:2920:4010::/44,no-resolve
 IP-CIDR6,2803:2920:4020::/43,no-resolve
 IP-CIDR6,2803:2920:4040::/43,no-resolve

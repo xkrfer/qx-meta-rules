@@ -23,7 +23,8 @@ IP-CIDR,185.247.224.0/23,no-resolve
 IP-CIDR,185.247.226.0/24,no-resolve
 IP-CIDR,188.240.231.0/24,no-resolve
 IP-CIDR,188.241.54.0/24,no-resolve
+IP-CIDR,213.193.235.0/24,no-resolve
 IP-CIDR,213.218.160.0/23,no-resolve
 IP-CIDR6,2a06:1700::/46,no-resolve
-IP-CIDR6,2a06:1700:4::/48,no-resolve
+IP-CIDR6,2a06:1700:4::/47,no-resolve
 IP-CIDR6,2a06:1700:100::/48,no-resolve

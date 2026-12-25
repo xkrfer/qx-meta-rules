@@ -18,7 +18,6 @@ IP-CIDR,45.197.70.0/23,no-resolve
 IP-CIDR,45.197.72.0/21,no-resolve
 IP-CIDR,45.197.80.0/20,no-resolve
 IP-CIDR,45.197.96.0/19,no-resolve
-IP-CIDR,87.84.44.0/23,no-resolve
 IP-CIDR,103.84.109.0/24,no-resolve
 IP-CIDR,149.104.64.0/23,no-resolve
 IP-CIDR,149.104.67.0/24,no-resolve
@@ -116,5 +115,3 @@ IP-CIDR6,2602:fa80:35::/48,no-resolve
 IP-CIDR6,2602:fa80:36::/47,no-resolve
 IP-CIDR6,2602:fa80:38::/47,no-resolve
 IP-CIDR6,2602:fa80:3a::/48,no-resolve
-IP-CIDR6,2602:fa80:47::/48,no-resolve
-IP-CIDR6,2602:fa80:48::/48,no-resolve

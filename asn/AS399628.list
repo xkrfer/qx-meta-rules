@@ -5,6 +5,3 @@ IP-CIDR,64.95.9.0/24,no-resolve
 IP-CIDR,64.95.14.0/24,no-resolve
 IP-CIDR,209.188.108.0/24,no-resolve
 IP-CIDR,209.237.154.0/24,no-resolve
-IP-CIDR6,2620:96:a000::/46,no-resolve
-IP-CIDR6,2620:96:a004::/47,no-resolve
-IP-CIDR6,2620:96:a006::/48,no-resolve

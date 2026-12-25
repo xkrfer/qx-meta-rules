@@ -51,7 +51,6 @@ IP-CIDR6,2602:ffc5::/48,no-resolve
 IP-CIDR6,2602:ffc5:10::/44,no-resolve
 IP-CIDR6,2602:ffc5:20::/48,no-resolve
 IP-CIDR6,2602:ffc5:30::/44,no-resolve
-IP-CIDR6,2602:ffc5:40::/44,no-resolve
 IP-CIDR6,2602:ffc5:50::/48,no-resolve
 IP-CIDR6,2602:ffc5:60::/43,no-resolve
 IP-CIDR6,2602:ffc5:103::/48,no-resolve

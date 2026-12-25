@@ -8,7 +8,8 @@ IP-CIDR6,2a09:3f00:3c30::/44,no-resolve
 IP-CIDR6,2a09:3f00:3c40::/42,no-resolve
 IP-CIDR6,2a09:3f00:3c80::/44,no-resolve
 IP-CIDR6,2a09:3f00:3ca0::/43,no-resolve
-IP-CIDR6,2a09:3f00:3cc0::/42,no-resolve
+IP-CIDR6,2a09:3f00:3cd0::/44,no-resolve
+IP-CIDR6,2a09:3f00:3ce0::/43,no-resolve
 IP-CIDR6,2a0d:d904::/33,no-resolve
 IP-CIDR6,2a0d:d904:8000::/34,no-resolve
 IP-CIDR6,2a0d:d904:c000::/40,no-resolve

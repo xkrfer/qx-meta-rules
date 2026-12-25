@@ -4,3 +4,4 @@ IP-CIDR6,2a12:4946:1500::/48,no-resolve
 IP-CIDR6,2a12:4946:1800::/48,no-resolve
 IP-CIDR6,2a12:4946:1900::/48,no-resolve
 IP-CIDR6,2a12:4946:8030::/48,no-resolve
+IP-CIDR6,2a12:4946:f000::/40,no-resolve

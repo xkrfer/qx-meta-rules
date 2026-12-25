@@ -1,4 +1,15 @@
-IP-CIDR,69.168.112.0/20,no-resolve
+IP-CIDR,69.168.112.0/21,no-resolve
+IP-CIDR,69.168.120.0/22,no-resolve
+IP-CIDR,69.168.124.0/23,no-resolve
+IP-CIDR,69.168.126.0/27,no-resolve
+IP-CIDR,69.168.126.32/28,no-resolve
+IP-CIDR,69.168.126.49/32,no-resolve
+IP-CIDR,69.168.126.50/31,no-resolve
+IP-CIDR,69.168.126.52/30,no-resolve
+IP-CIDR,69.168.126.56/29,no-resolve
+IP-CIDR,69.168.126.64/26,no-resolve
+IP-CIDR,69.168.126.128/25,no-resolve
+IP-CIDR,69.168.127.0/24,no-resolve
 IP-CIDR,144.86.148.0/22,no-resolve
 IP-CIDR,187.40.128.0/21,no-resolve
 IP-CIDR,199.66.196.0/22,no-resolve

@@ -11,6 +11,7 @@ IP-CIDR,208.88.28.0/23,no-resolve
 IP-CIDR,208.216.80.0/21,no-resolve
 IP-CIDR,208.222.120.0/21,no-resolve
 IP-CIDR,209.195.0.0/18,no-resolve
+IP-CIDR6,2602:f211::/40,no-resolve
 IP-CIDR6,2606:6680:43::/48,no-resolve
 IP-CIDR6,2606:6680:44::/48,no-resolve
 IP-CIDR6,2607:f948::/32,no-resolve

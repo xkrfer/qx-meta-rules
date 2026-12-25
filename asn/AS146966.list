@@ -121,6 +121,7 @@ IP-CIDR6,240e:982:db61::/48,no-resolve
 IP-CIDR6,240e:982:db66::/48,no-resolve
 IP-CIDR6,240e:982:db7d::/48,no-resolve
 IP-CIDR6,240e:982:db98::/48,no-resolve
+IP-CIDR6,240e:982:db9c::/48,no-resolve
 IP-CIDR6,240e:982:dbb1::/48,no-resolve
 IP-CIDR6,240e:982:dbba::/48,no-resolve
 IP-CIDR6,240e:982:dbbf::/48,no-resolve

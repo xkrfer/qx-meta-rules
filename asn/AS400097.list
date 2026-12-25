@@ -2,13 +2,13 @@ IP-CIDR,103.123.220.0/22,no-resolve
 IP-CIDR,207.207.193.0/24,no-resolve
 IP-CIDR6,2606:3d40:2::/47,no-resolve
 IP-CIDR6,2606:3d40:6::/47,no-resolve
-IP-CIDR6,2606:3d40:8::/47,no-resolve
+IP-CIDR6,2606:3d40:8::/48,no-resolve
 IP-CIDR6,2606:3d40:a::/48,no-resolve
 IP-CIDR6,2606:3d40:d::/48,no-resolve
 IP-CIDR6,2606:3d40:f::/48,no-resolve
 IP-CIDR6,2606:3d40:10::/48,no-resolve
 IP-CIDR6,2606:3d40:13::/48,no-resolve
-IP-CIDR6,2606:3d40:14::/47,no-resolve
+IP-CIDR6,2606:3d40:15::/48,no-resolve
 IP-CIDR6,2606:3d40:16::/48,no-resolve
 IP-CIDR6,2606:3d40:1a::/48,no-resolve
 IP-CIDR6,2606:3d40:3400::/48,no-resolve
@@ -35,6 +35,7 @@ IP-CIDR6,2606:3d40:3b02::/48,no-resolve
 IP-CIDR6,2606:3d40:3b05::/48,no-resolve
 IP-CIDR6,2606:3d40:3b09::/48,no-resolve
 IP-CIDR6,2606:3d40:3c00::/48,no-resolve
+IP-CIDR6,2606:3d40:3c02::/48,no-resolve
 IP-CIDR6,2606:3d40:4000::/48,no-resolve
 IP-CIDR6,2606:3d40:4d01::/48,no-resolve
 IP-CIDR6,2606:3d40:4d03::/48,no-resolve

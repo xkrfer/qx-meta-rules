@@ -3864,7 +3864,14 @@ IP-CIDR6,2408:8957:fc00::/40,no-resolve
 IP-CIDR6,2408:8957:fe00::/39,no-resolve
 IP-CIDR6,2408:8958::/30,no-resolve
 IP-CIDR6,2408:8a05:6000::/39,no-resolve
-IP-CIDR6,2408:8a05:6200::/40,no-resolve
+IP-CIDR6,2408:8a05:6200::/48,no-resolve
+IP-CIDR6,2408:8a05:6202::/47,no-resolve
+IP-CIDR6,2408:8a05:6204::/46,no-resolve
+IP-CIDR6,2408:8a05:6208::/45,no-resolve
+IP-CIDR6,2408:8a05:6210::/44,no-resolve
+IP-CIDR6,2408:8a05:6220::/43,no-resolve
+IP-CIDR6,2408:8a05:6240::/42,no-resolve
+IP-CIDR6,2408:8a05:6280::/41,no-resolve
 IP-CIDR6,2408:8a05:6400::/38,no-resolve
 IP-CIDR6,2408:8a05:6800::/37,no-resolve
 IP-CIDR6,2408:8a05:7000::/36,no-resolve

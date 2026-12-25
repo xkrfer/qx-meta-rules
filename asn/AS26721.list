@@ -15,16 +15,5 @@ IP-CIDR,162.218.233.96/27,no-resolve
 IP-CIDR,162.218.233.128/25,no-resolve
 IP-CIDR,162.218.234.0/23,no-resolve
 IP-CIDR,162.218.236.0/22,no-resolve
-IP-CIDR,209.40.64.0/23,no-resolve
-IP-CIDR,209.40.66.0/28,no-resolve
-IP-CIDR,209.40.66.16/29,no-resolve
-IP-CIDR,209.40.66.24/31,no-resolve
-IP-CIDR,209.40.66.27/32,no-resolve
-IP-CIDR,209.40.66.28/30,no-resolve
-IP-CIDR,209.40.66.32/27,no-resolve
-IP-CIDR,209.40.66.64/26,no-resolve
-IP-CIDR,209.40.66.128/25,no-resolve
-IP-CIDR,209.40.67.0/24,no-resolve
-IP-CIDR,209.40.68.0/22,no-resolve
-IP-CIDR,209.40.72.0/21,no-resolve
+IP-CIDR,209.40.64.0/20,no-resolve
 IP-CIDR6,2606:6380::/32,no-resolve

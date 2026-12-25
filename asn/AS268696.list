@@ -1,6 +1,6 @@
 IP-CIDR,38.250.240.0/22,no-resolve
 IP-CIDR,45.165.244.0/22,no-resolve
-IP-CIDR,201.159.164.0/23,no-resolve
+IP-CIDR,201.159.164.0/22,no-resolve
 IP-CIDR6,2804:5534::/37,no-resolve
 IP-CIDR6,2804:5534:1001::/48,no-resolve
 IP-CIDR6,2804:5534:1002::/47,no-resolve

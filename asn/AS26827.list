@@ -1,5 +1,6 @@
 IP-CIDR,23.251.64.0/19,no-resolve
-IP-CIDR,45.43.96.0/22,no-resolve
+IP-CIDR,45.43.96.0/23,no-resolve
+IP-CIDR,45.43.99.0/24,no-resolve
 IP-CIDR,45.43.100.0/24,no-resolve
 IP-CIDR,45.43.102.0/23,no-resolve
 IP-CIDR,45.43.104.0/21,no-resolve

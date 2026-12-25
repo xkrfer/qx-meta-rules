@@ -141,16 +141,7 @@ IP-CIDR6,2601:b081:ff00:f060::/59,no-resolve
 IP-CIDR6,2601:b081:ff00:f080::/57,no-resolve
 IP-CIDR6,2601:b081:ff00:f100::/56,no-resolve
 IP-CIDR6,2601:b081:ff00:f200::/55,no-resolve
-IP-CIDR6,2601:b081:ff00:f400::/55,no-resolve
-IP-CIDR6,2601:b081:ff00:f600::/56,no-resolve
-IP-CIDR6,2601:b081:ff00:f700::/58,no-resolve
-IP-CIDR6,2601:b081:ff00:f740::/59,no-resolve
-IP-CIDR6,2601:b081:ff00:f760::/60,no-resolve
-IP-CIDR6,2601:b081:ff00:f770::/61,no-resolve
-IP-CIDR6,2601:b081:ff00:f778::/64,no-resolve
-IP-CIDR6,2601:b081:ff00:f77a::/63,no-resolve
-IP-CIDR6,2601:b081:ff00:f77c::/62,no-resolve
-IP-CIDR6,2601:b081:ff00:f780::/57,no-resolve
+IP-CIDR6,2601:b081:ff00:f400::/54,no-resolve
 IP-CIDR6,2601:b081:ff00:f800::/53,no-resolve
 IP-CIDR6,2601:b081:ff01::/48,no-resolve
 IP-CIDR6,2601:b081:ff02::/47,no-resolve

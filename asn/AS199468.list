@@ -1,6 +1,4 @@
-IP-CIDR,5.133.40.0/22,no-resolve
-IP-CIDR,5.133.44.0/23,no-resolve
-IP-CIDR,5.133.47.0/24,no-resolve
+IP-CIDR,5.133.40.0/21,no-resolve
 IP-CIDR,46.254.111.0/24,no-resolve
 IP-CIDR,144.124.128.0/18,no-resolve
 IP-CIDR,185.173.8.0/22,no-resolve

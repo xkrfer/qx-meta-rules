@@ -7,7 +7,8 @@ IP-CIDR,129.177.0.0/16,no-resolve
 IP-CIDR,129.240.0.0/15,no-resolve
 IP-CIDR,129.242.0.0/16,no-resolve
 IP-CIDR,144.164.0.0/16,no-resolve
-IP-CIDR,151.157.0.0/16,no-resolve
+IP-CIDR,151.157.64.0/18,no-resolve
+IP-CIDR,151.157.128.0/17,no-resolve
 IP-CIDR,152.94.0.0/16,no-resolve
 IP-CIDR,157.249.0.0/16,no-resolve
 IP-CIDR,158.36.0.0/14,no-resolve

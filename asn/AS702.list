@@ -943,15 +943,7 @@ IP-CIDR6,2a02:2ab0:8000::/33,no-resolve
 IP-CIDR6,2a02:2ab1::/32,no-resolve
 IP-CIDR6,2a02:2ab2::/31,no-resolve
 IP-CIDR6,2a02:2ab4::/30,no-resolve
-IP-CIDR6,2a02:2ab8::/40,no-resolve
-IP-CIDR6,2a02:2ab8:100::/46,no-resolve
-IP-CIDR6,2a02:2ab8:105::/48,no-resolve
-IP-CIDR6,2a02:2ab8:106::/47,no-resolve
-IP-CIDR6,2a02:2ab8:108::/45,no-resolve
-IP-CIDR6,2a02:2ab8:110::/44,no-resolve
-IP-CIDR6,2a02:2ab8:120::/43,no-resolve
-IP-CIDR6,2a02:2ab8:140::/42,no-resolve
-IP-CIDR6,2a02:2ab8:180::/41,no-resolve
+IP-CIDR6,2a02:2ab8::/39,no-resolve
 IP-CIDR6,2a02:2ab8:200::/40,no-resolve
 IP-CIDR6,2a02:2ab8:300::/43,no-resolve
 IP-CIDR6,2a02:2ab8:320::/44,no-resolve

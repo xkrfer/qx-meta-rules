@@ -1,3 +1,4 @@
+IP-CIDR,12.72.80.0/24,no-resolve
 IP-CIDR,107.72.96.0/23,no-resolve
 IP-CIDR,107.80.6.0/24,no-resolve
 IP-CIDR,107.84.152.0/24,no-resolve
@@ -37,4 +38,4 @@ IP-CIDR6,2600:381:420::/44,no-resolve
 IP-CIDR6,2600:381:430::/45,no-resolve
 IP-CIDR6,2600:381:438::/46,no-resolve
 IP-CIDR6,2600:381:440::/43,no-resolve
-IP-CIDR6,2600:381:478::/46,no-resolve
+IP-CIDR6,2600:381:478::/45,no-resolve

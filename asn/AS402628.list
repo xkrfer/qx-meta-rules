@@ -29,10 +29,7 @@ IP-CIDR6,2602:f864:202::/47,no-resolve
 IP-CIDR6,2602:f864:204::/46,no-resolve
 IP-CIDR6,2602:f864:208::/45,no-resolve
 IP-CIDR6,2602:f864:210::/44,no-resolve
-IP-CIDR6,2602:f864:220::/48,no-resolve
-IP-CIDR6,2602:f864:222::/48,no-resolve
-IP-CIDR6,2602:f864:227::/48,no-resolve
-IP-CIDR6,2602:f864:230::/44,no-resolve
+IP-CIDR6,2602:f864:220::/43,no-resolve
 IP-CIDR6,2602:f864:240::/47,no-resolve
 IP-CIDR6,2602:f864:243::/48,no-resolve
 IP-CIDR6,2602:f864:244::/46,no-resolve

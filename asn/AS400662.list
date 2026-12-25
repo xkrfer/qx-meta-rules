@@ -1,7 +1,6 @@
 IP-CIDR,57.138.1.0/24,no-resolve
 IP-CIDR,57.138.2.0/23,no-resolve
-IP-CIDR,57.138.4.0/24,no-resolve
-IP-CIDR,57.138.6.0/23,no-resolve
+IP-CIDR,57.138.4.0/22,no-resolve
 IP-CIDR,57.138.8.0/21,no-resolve
 IP-CIDR,57.138.16.0/22,no-resolve
 IP-CIDR,57.138.21.0/24,no-resolve

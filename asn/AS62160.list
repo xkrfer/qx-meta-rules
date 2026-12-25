@@ -24,4 +24,4 @@ IP-CIDR,104.252.65.0/24,no-resolve
 IP-CIDR,104.252.71.0/24,no-resolve
 IP-CIDR,104.253.69.0/24,no-resolve
 IP-CIDR,104.253.80.0/23,no-resolve
-IP-CIDR6,2a04:a380::/29,no-resolve
+IP-CIDR6,2a04:a380::/30,no-resolve

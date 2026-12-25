@@ -436,6 +436,7 @@ IP-CIDR6,2a00:4802:2240::/42,no-resolve
 IP-CIDR6,2a00:4802:2280::/41,no-resolve
 IP-CIDR6,2a00:4802:2300::/40,no-resolve
 IP-CIDR6,2a00:4802:2400::/39,no-resolve
+IP-CIDR6,2a00:4802:2600::/44,no-resolve
 IP-CIDR6,2a00:4802:2620::/43,no-resolve
 IP-CIDR6,2a00:4802:2640::/42,no-resolve
 IP-CIDR6,2a00:4802:2680::/41,no-resolve

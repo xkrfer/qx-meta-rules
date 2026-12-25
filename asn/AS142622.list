@@ -13,3 +13,4 @@ IP-CIDR,207.145.9.0/24,no-resolve
 IP-CIDR,207.145.48.0/24,no-resolve
 IP-CIDR,216.254.2.0/23,no-resolve
 IP-CIDR,216.254.92.0/24,no-resolve
+IP-CIDR6,2001:3380::/29,no-resolve

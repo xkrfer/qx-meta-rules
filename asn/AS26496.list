@@ -305,9 +305,6 @@ IP-CIDR6,2607:f208:5c03::/48,no-resolve
 IP-CIDR6,2607:f208:5e02::/48,no-resolve
 IP-CIDR6,2607:f208:b300::/44,no-resolve
 IP-CIDR6,2607:f208:d200::/43,no-resolve
-IP-CIDR6,2607:f208:df01::/48,no-resolve
-IP-CIDR6,2607:f208:df04::/48,no-resolve
-IP-CIDR6,2607:f208:df0c::/48,no-resolve
 IP-CIDR6,2a01:488:bb04::/48,no-resolve
 IP-CIDR6,2a01:488:bb08::/46,no-resolve
 IP-CIDR6,2a01:488:bb0c::/47,no-resolve
