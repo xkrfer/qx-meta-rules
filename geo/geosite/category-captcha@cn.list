@@ -1,0 +1,3 @@
+host-suffix, challenges.cloudflare-cn.com, proxy
+host-suffix, recaptcha-cn.net, proxy
+host-suffix, recaptcha.net, proxy
