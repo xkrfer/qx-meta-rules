@@ -26,3 +26,4 @@ host-suffix, twvid.com, proxy
 host-suffix, vine.co, proxy
 host-suffix, x.ai, proxy
 host-suffix, x.com, proxy
+host, o30969.ingest.us.sentry.io, proxy

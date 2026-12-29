@@ -1,3 +1,4 @@
 host-suffix, reg.cloud, proxy
 host-suffix, reg.com, proxy
 host-suffix, reg.ru, proxy
+host-suffix, regprivate.ru, proxy
