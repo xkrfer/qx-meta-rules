@@ -1,3 +1,7 @@
+host-suffix, ads-api.tiktok.com, proxy
+host-suffix, ads-sg.tiktok.com, proxy
+host-suffix, ads.tiktok.com, proxy
+host-suffix, analytics-sg.tiktok.com, proxy
 host-suffix, analytics.tiktok.com, proxy
 host-suffix, bytedapm.com, proxy
 host-suffix, muscdn.com, proxy

@@ -1,3 +1,5 @@
+host-suffix, analytics-sg.tiktok.com, proxy
+host-suffix, analytics.tiktok.com, proxy
 host-suffix, applogcdn.com, proxy
 host-suffix, extlog.snssdk.com, proxy
 host-suffix, log.zijieapi.com, proxy

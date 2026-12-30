@@ -22,4 +22,5 @@ host-suffix, twttr.net, proxy
 host-suffix, twvid.com, proxy
 host-suffix, vine.co, proxy
 host-suffix, x.com, proxy
+host, ads-api.twitter.com, proxy
 host, o30969.ingest.us.sentry.io, proxy

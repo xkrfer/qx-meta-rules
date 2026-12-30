@@ -11,4 +11,6 @@ host, firebase-settings.crashlytics.com, proxy
 host, firebaselogging-pa.googleapis.com, proxy
 host, firebaselogging.googleapis.com, proxy
 host, rt.services.visualstudio.com, proxy
+host, stats.wordpress.com, proxy
+host, stats.wp.com, proxy
 host, update.crashlytics.com, proxy

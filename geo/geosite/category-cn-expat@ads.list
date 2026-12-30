@@ -1,3 +1,5 @@
-host-suffix, analytics.tiktok.com, proxy
+host-suffix, ads-api.tiktok.com, proxy
+host-suffix, ads-sg.tiktok.com, proxy
+host-suffix, ads.tiktok.com, proxy
 host-suffix, dt.dbankcloud.ru, proxy
 host-suffix, htrace.wetvinfo.com, proxy

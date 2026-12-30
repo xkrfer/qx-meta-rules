@@ -1,6 +1,8 @@
+host-suffix, ads-api.tiktok.com, proxy
 host-suffix, ads-pixiv.net, proxy
+host-suffix, ads-sg.tiktok.com, proxy
+host-suffix, ads.tiktok.com, proxy
 host-suffix, ads.youtube.com, proxy
-host-suffix, analytics.tiktok.com, proxy
 host-suffix, insights-collector.gog.com, proxy
 host-suffix, log-upload-os.hoyoverse.com, proxy
 host, adeventtracker.spotify.com, proxy

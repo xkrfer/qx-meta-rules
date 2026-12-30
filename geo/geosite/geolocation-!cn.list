@@ -921,10 +921,13 @@ host-suffix, adpl.org.hk, proxy
 host-suffix, adporn.cc, proxy
 host-suffix, adpornu.xyz, proxy
 host-suffix, ads-api.duolingo.com, proxy
+host-suffix, ads-api.tiktok.com, proxy
 host-suffix, ads-pixiv.net, proxy
+host-suffix, ads-sg.tiktok.com, proxy
 host-suffix, ads-twitter.com, proxy
 host-suffix, ads-twitter.com, proxy
 host-suffix, ads.sber.ru, proxy
+host-suffix, ads.tiktok.com, proxy
 host-suffix, ads.viqeo.tv, proxy
 host-suffix, ads.yahoo.com, proxy
 host-suffix, ads.yandex.ru, proxy
@@ -1736,6 +1739,7 @@ host-suffix, analscreen.com, proxy
 host-suffix, analtime.org, proxy
 host-suffix, analvids.com, proxy
 host-suffix, analytics-alv.google.com, proxy
+host-suffix, analytics-sg.tiktok.com, proxy
 host-suffix, analytics.cloud.unity3d.com, proxy
 host-suffix, analytics.facebook.com, proxy
 host-suffix, analytics.tiktok.com, proxy
@@ -2247,6 +2251,7 @@ host-suffix, applexpo.net, proxy
 host-suffix, applezh.com, proxy
 host-suffix, applf.com, proxy
 host-suffix, applfe.com, proxy
+host-suffix, applicationinsights.azure.com, proxy
 host-suffix, applicationinsights.io, proxy
 host-suffix, applicationinsights.net, proxy
 host-suffix, applle.com, proxy
@@ -12407,7 +12412,6 @@ host-suffix, imtagram.com, proxy
 host-suffix, imtintl.com, proxy
 host-suffix, imzog.com, proxy
 host-suffix, in-bank.ru, proxy
-host-suffix, in.applicationinsights.azure.com, proxy
 host-suffix, inaporn.com, proxy
 host-suffix, inasian.club, proxy
 host-suffix, inbox.ru, proxy
@@ -12570,6 +12574,7 @@ host-suffix, instgram.com, proxy
 host-suffix, institut-tibetain.org, proxy
 host-suffix, instituteofwar.org, proxy
 host-suffix, insuyo.xyz, proxy
+host-suffix, int-azure-api.net, proxy
 host-suffix, intagram.com, proxy
 host-suffix, intagrm.com, proxy
 host-suffix, intc.com, proxy
@@ -16428,6 +16433,7 @@ host-suffix, namethatporn.com, proxy
 host-suffix, namethatpornad.com, proxy
 host-suffix, namu.wiki, proxy
 host-suffix, nan-net.com, proxy
+host-suffix, nano.org, proxy
 host-suffix, nanopool.org, proxy
 host-suffix, nantobank.co.jp, proxy
 host-suffix, nanyang.com, proxy
@@ -21625,6 +21631,7 @@ host-suffix, starlink.com, proxy
 host-suffix, starott.com, proxy
 host-suffix, starp2p.com, proxy
 host-suffix, starplus.com, proxy
+host-suffix, starrails.com, proxy
 host-suffix, starship-ent.com, proxy
 host-suffix, starsze.icu, proxy
 host-suffix, start.com, proxy
@@ -23525,6 +23532,7 @@ host-suffix, ustream.tv, proxy
 host-suffix, usvimosquito.com, proxy
 host-suffix, usvimosquitoproject.com, proxy
 host-suffix, utdstc.com, proxy
+host-suffix, utopia.cool, proxy
 host-suffix, utopianpal.com, proxy
 host-suffix, uug22.com, proxy
 host-suffix, uug23.com, proxy
@@ -24241,6 +24249,7 @@ host-suffix, vmwsalesrewards.com, proxy
 host-suffix, vmwservices.com, proxy
 host-suffix, vmwxw.com, proxy
 host-suffix, vnanchoi.ca, proxy
+host-suffix, vneshtbank.ru, proxy
 host-suffix, vnet.link, proxy
 host-suffix, vnware.net, proxy
 host-suffix, voa.gov, proxy
@@ -25005,6 +25014,7 @@ host-suffix, wilsoncenter.org, proxy
 host-suffix, wimpmusic.com, proxy
 host-suffix, windows, proxy
 host-suffix, windows-int.net, proxy
+host-suffix, windows-ppe.net, proxy
 host-suffix, windows.com, proxy
 host-suffix, windows.net, proxy
 host-suffix, windows.nl, proxy
@@ -26760,6 +26770,7 @@ host, adblogger.vk.ru, proxy
 host, adeventtracker.spotify.com, proxy
 host, adfstat.yandex.ru, proxy
 host, adobeereg.com, proxy
+host, ads-api.twitter.com, proxy
 host, ads-gate.wildberries.ru, proxy
 host, ads-img.mozilla.org, proxy
 host, ads-integration.rustore.ru, proxy
@@ -26849,7 +26860,6 @@ host, courses.myecnu.org, proxy
 host, crl.versign.net, proxy
 host, databank.worldbank.org, proxy
 host, datarouter.apps.netherrealm.com, proxy
-host, dc.applicationinsights.azure.com, proxy
 host, dc.services.visualstudio.com, proxy
 host, deribit.cdn.prismic.io, proxy
 host, deutschewelle.h-cdn.com, proxy
@@ -26878,7 +26888,6 @@ host, informer.yandex.ru, proxy
 host, licdn.cn.cdn20.com, proxy
 host, link.theplatform.com, proxy
 host, live-patreon-marketing.pantheonsite.io, proxy
-host, live.applicationinsights.azure.com, proxy
 host, log.strm.yandex.ru, proxy
 host, loyalnost-adv.ozon.ru, proxy
 host, marketing-info.wildberries.ru, proxy
@@ -26970,6 +26979,8 @@ host, stats.dev.telega.info, proxy
 host, stats.rustore.ru, proxy
 host, stats.telega.info, proxy
 host, stats.vk-portal.net, proxy
+host, stats.wordpress.com, proxy
+host, stats.wp.com, proxy
 host, stdtime.gov.hk, proxy
 host, straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com, proxy
 host, supercell.helpshift.com, proxy

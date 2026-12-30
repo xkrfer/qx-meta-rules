@@ -1,3 +1,4 @@
+host-suffix, azurecr.cn, proxy
 host-suffix, azurecr.io, proxy
 host-suffix, docker.io, proxy
 host-suffix, ecr.aws, proxy
