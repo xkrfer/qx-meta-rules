@@ -72,6 +72,7 @@ IP-CIDR,104.28.254.168/31,no-resolve
 IP-CIDR,104.28.254.170/32,no-resolve
 IP-CIDR,104.29.207.89/32,no-resolve
 IP-CIDR,104.29.207.90/31,no-resolve
+IP-CIDR,120.181.225.0/24,no-resolve
 IP-CIDR,128.77.119.128/27,no-resolve
 IP-CIDR,130.41.27.128/25,no-resolve
 IP-CIDR,130.41.77.192/26,no-resolve

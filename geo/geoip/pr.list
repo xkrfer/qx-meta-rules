@@ -950,7 +950,10 @@ IP-CIDR6,2605:ba00:3108::/45,no-resolve
 IP-CIDR6,2605:ba00:3110::/44,no-resolve
 IP-CIDR6,2605:ba00:3120::/43,no-resolve
 IP-CIDR6,2605:ba00:3200::/44,no-resolve
-IP-CIDR6,2605:ba00:3210::/48,no-resolve
+IP-CIDR6,2605:ba00:3210::/52,no-resolve
+IP-CIDR6,2605:ba00:3210:1000::/53,no-resolve
+IP-CIDR6,2605:ba00:3210:1800::/54,no-resolve
+IP-CIDR6,2605:ba00:3210:1c00::/55,no-resolve
 IP-CIDR6,2605:ba00:3218::/45,no-resolve
 IP-CIDR6,2605:ba00:3220::/43,no-resolve
 IP-CIDR6,2605:ba00:4100::/44,no-resolve

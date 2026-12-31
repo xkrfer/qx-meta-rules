@@ -97,6 +97,7 @@ IP-CIDR,41.212.0.0/20,no-resolve
 IP-CIDR,41.212.16.0/21,no-resolve
 IP-CIDR,41.212.24.0/23,no-resolve
 IP-CIDR,41.212.26.0/24,no-resolve
+IP-CIDR,41.212.27.5/32,no-resolve
 IP-CIDR,41.212.28.0/22,no-resolve
 IP-CIDR,41.212.32.0/23,no-resolve
 IP-CIDR,41.212.34.0/24,no-resolve
