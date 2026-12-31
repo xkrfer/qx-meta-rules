@@ -131,9 +131,6 @@ ip6-cidr, 2a01:cb20:c400::/38, proxy, no-resolve
 ip6-cidr, 2a01:cb20:c800::/37, proxy, no-resolve
 ip6-cidr, 2a01:cb20:d000::/36, proxy, no-resolve
 ip6-cidr, 2a01:cb20:e000::/35, proxy, no-resolve
-ip6-cidr, 2a01:cde0:10a::/50, proxy, no-resolve
-ip6-cidr, 2a01:cde0:10a:4000::/51, proxy, no-resolve
-ip6-cidr, 2a01:cde0:10a:8000::/49, proxy, no-resolve
 ip6-cidr, 2a01:cde0:10b::/48, proxy, no-resolve
 ip6-cidr, 2a02:26f7:e980:4000::/64, proxy, no-resolve
 ip6-cidr, 2a02:26f7:e980:c280::/64, proxy, no-resolve

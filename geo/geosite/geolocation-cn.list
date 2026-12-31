@@ -1511,6 +1511,7 @@ host-suffix, cardbaobao.com, proxy
 host-suffix, carnoc.com, proxy
 host-suffix, cas.cn, proxy
 host-suffix, casarte.com, proxy
+host-suffix, cass.cn, proxy
 host-suffix, cb.baidu.com, proxy
 host-suffix, cbern.com.cn, proxy
 host-suffix, cbinews.com, proxy
@@ -2839,6 +2840,7 @@ host-suffix, eefcdn.com, proxy
 host-suffix, eefocus.com, proxy
 host-suffix, eeo.com.cn, proxy
 host-suffix, eeyy.com, proxy
+host-suffix, effirst.com, proxy
 host-suffix, eflycloud.com, proxy
 host-suffix, efunds.com.cn, proxy
 host-suffix, egsea.com, proxy
@@ -5508,6 +5510,7 @@ host-suffix, nfpeople.com, proxy
 host-suffix, nga.cn, proxy
 host-suffix, ngabbs.com, proxy
 host-suffix, ngacn.cc, proxy
+host-suffix, ngarihealth.com, proxy
 host-suffix, nia-teams.com, proxy
 host-suffix, nic.xin, proxy
 host-suffix, nicaifu.com, proxy
@@ -5663,6 +5666,7 @@ host-suffix, originalimg.com, proxy
 host-suffix, originalstatic.com, proxy
 host-suffix, originalvod.com, proxy
 host-suffix, osbdf.com, proxy
+host-suffix, oschina.cn, proxy
 host-suffix, oschina.net, proxy
 host-suffix, oshwhub.com, proxy
 host-suffix, oss-cn-beijing.aliyuncs.com, proxy
