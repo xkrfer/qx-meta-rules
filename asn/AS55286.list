@@ -262,5 +262,4 @@ IP-CIDR6,2a0f:5581::/32,no-resolve
 IP-CIDR6,2a0f:63c0::/29,no-resolve
 IP-CIDR6,2a10:fa80:7000::/36,no-resolve
 IP-CIDR6,2a14:4381::/32,no-resolve
-IP-CIDR6,2a14:4382::/31,no-resolve
 IP-CIDR6,2a14:4384::/30,no-resolve

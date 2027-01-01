@@ -15,7 +15,6 @@ IP-CIDR,79.172.255.0/24,no-resolve
 IP-CIDR,84.21.5.0/24,no-resolve
 IP-CIDR,84.21.6.0/23,no-resolve
 IP-CIDR,84.21.8.0/24,no-resolve
-IP-CIDR,84.21.10.0/23,no-resolve
 IP-CIDR,84.21.12.0/23,no-resolve
 IP-CIDR,84.21.16.0/24,no-resolve
 IP-CIDR,84.21.18.0/23,no-resolve
@@ -123,4 +122,18 @@ IP-CIDR6,2a02:730:7100::/40,no-resolve
 IP-CIDR6,2a02:730:7200::/39,no-resolve
 IP-CIDR6,2a02:730:7400::/38,no-resolve
 IP-CIDR6,2a02:730:7800::/37,no-resolve
-IP-CIDR6,2a02:730:8000::/33,no-resolve
+IP-CIDR6,2a02:730:8000::/35,no-resolve
+IP-CIDR6,2a02:730:a001::/48,no-resolve
+IP-CIDR6,2a02:730:a002::/47,no-resolve
+IP-CIDR6,2a02:730:a004::/46,no-resolve
+IP-CIDR6,2a02:730:a008::/45,no-resolve
+IP-CIDR6,2a02:730:a010::/44,no-resolve
+IP-CIDR6,2a02:730:a020::/43,no-resolve
+IP-CIDR6,2a02:730:a040::/42,no-resolve
+IP-CIDR6,2a02:730:a080::/41,no-resolve
+IP-CIDR6,2a02:730:a100::/40,no-resolve
+IP-CIDR6,2a02:730:a200::/39,no-resolve
+IP-CIDR6,2a02:730:a400::/38,no-resolve
+IP-CIDR6,2a02:730:a800::/37,no-resolve
+IP-CIDR6,2a02:730:b000::/36,no-resolve
+IP-CIDR6,2a02:730:c000::/34,no-resolve

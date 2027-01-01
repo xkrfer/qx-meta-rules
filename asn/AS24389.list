@@ -27,8 +27,6 @@ IP-CIDR6,2400:c600:1441::/48,no-resolve
 IP-CIDR6,2400:c600:1531::/48,no-resolve
 IP-CIDR6,2400:c600:1533::/48,no-resolve
 IP-CIDR6,2400:c600:1534::/47,no-resolve
-IP-CIDR6,2400:c600:1551::/48,no-resolve
-IP-CIDR6,2400:c600:1552::/48,no-resolve
 IP-CIDR6,2400:c600:1631::/48,no-resolve
 IP-CIDR6,2400:c600:1633::/48,no-resolve
 IP-CIDR6,2400:c600:1634::/47,no-resolve

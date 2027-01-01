@@ -41,4 +41,3 @@ IP-CIDR6,2a06:9f41:aa00::/39,no-resolve
 IP-CIDR6,2a06:9f41:ac00::/38,no-resolve
 IP-CIDR6,2a06:9f41:b000::/36,no-resolve
 IP-CIDR6,2a06:9f41:c000::/34,no-resolve
-IP-CIDR6,2a06:9f46::/32,no-resolve

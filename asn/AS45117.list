@@ -146,7 +146,11 @@ IP-CIDR6,2405:f600:6b::/48,no-resolve
 IP-CIDR6,2405:f600:6c::/48,no-resolve
 IP-CIDR6,2405:f600:6e::/47,no-resolve
 IP-CIDR6,2405:f600:70::/44,no-resolve
-IP-CIDR6,2405:f600:80::/43,no-resolve
+IP-CIDR6,2405:f600:80::/44,no-resolve
+IP-CIDR6,2405:f600:90::/45,no-resolve
+IP-CIDR6,2405:f600:98::/46,no-resolve
+IP-CIDR6,2405:f600:9c::/47,no-resolve
+IP-CIDR6,2405:f600:9e::/48,no-resolve
 IP-CIDR6,2405:f600:a0::/45,no-resolve
 IP-CIDR6,2405:f600:a8::/46,no-resolve
 IP-CIDR6,2405:f600:ac::/47,no-resolve

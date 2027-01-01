@@ -60,3 +60,4 @@ IP-CIDR6,2a03:7380:5c00::/42,no-resolve
 IP-CIDR6,2a03:7380:5c80::/42,no-resolve
 IP-CIDR6,2a03:7380:6400::/42,no-resolve
 IP-CIDR6,2a03:7380:7380::/42,no-resolve
+IP-CIDR6,2a03:7380:7400::/42,no-resolve

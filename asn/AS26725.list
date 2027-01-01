@@ -10,7 +10,6 @@ IP-CIDR,38.93.190.64/26,no-resolve
 IP-CIDR,38.93.190.128/25,no-resolve
 IP-CIDR,38.93.191.0/24,no-resolve
 IP-CIDR,63.170.122.0/24,no-resolve
-IP-CIDR,65.160.50.0/24,no-resolve
 IP-CIDR,149.120.0.0/22,no-resolve
 IP-CIDR,149.120.4.0/24,no-resolve
 IP-CIDR,149.120.8.0/21,no-resolve

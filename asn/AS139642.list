@@ -8,6 +8,5 @@ IP-CIDR,87.86.209.0/24,no-resolve
 IP-CIDR,103.141.200.0/23,no-resolve
 IP-CIDR,142.248.62.0/24,no-resolve
 IP-CIDR,143.203.217.0/24,no-resolve
-IP-CIDR,185.179.217.0/24,no-resolve
 IP-CIDR,194.34.175.0/24,no-resolve
 IP-CIDR6,2602:f34c:a000::/36,no-resolve

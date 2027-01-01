@@ -533,7 +533,8 @@ IP-CIDR,142.56.9.200/29,no-resolve
 IP-CIDR,142.56.9.208/28,no-resolve
 IP-CIDR,142.56.9.224/27,no-resolve
 IP-CIDR,142.56.10.0/28,no-resolve
-IP-CIDR,142.56.10.16/30,no-resolve
+IP-CIDR,142.56.10.16/31,no-resolve
+IP-CIDR,142.56.10.19/32,no-resolve
 IP-CIDR,142.56.10.21/32,no-resolve
 IP-CIDR,142.56.10.22/31,no-resolve
 IP-CIDR,142.56.10.24/29,no-resolve

@@ -13,4 +13,5 @@ IP-CIDR6,2a0d:3dc1:bfda::/48,no-resolve
 IP-CIDR6,2a0d:3dc1:c069::/48,no-resolve
 IP-CIDR6,2a0d:3dc1:c3cd::/48,no-resolve
 IP-CIDR6,2a0d:3dc1:c3ce::/47,no-resolve
-IP-CIDR6,2a0d:3dc1:c7df::/48,no-resolve
+IP-CIDR6,2a0d:3dc1:cbcd::/48,no-resolve
+IP-CIDR6,2a0d:3dc1:cbcf::/48,no-resolve

@@ -8,3 +8,4 @@ IP-CIDR,185.59.28.0/24,no-resolve
 IP-CIDR,185.59.30.0/23,no-resolve
 IP-CIDR,185.114.193.0/24,no-resolve
 IP-CIDR,185.114.195.0/24,no-resolve
+IP-CIDR6,2a00:4260::/32,no-resolve

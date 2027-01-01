@@ -15,11 +15,10 @@ IP-CIDR6,2602:fd37:2::/48,no-resolve
 IP-CIDR6,2602:fd37:4::/48,no-resolve
 IP-CIDR6,2602:fd37:100::/40,no-resolve
 IP-CIDR6,2602:fd37:200::/40,no-resolve
-IP-CIDR6,2602:fd37:300::/45,no-resolve
-IP-CIDR6,2602:fd37:308::/47,no-resolve
+IP-CIDR6,2602:fd37:300::/46,no-resolve
 IP-CIDR6,2602:fd37:30a::/48,no-resolve
-IP-CIDR6,2602:fd37:310::/46,no-resolve
-IP-CIDR6,2602:fd37:314::/47,no-resolve
+IP-CIDR6,2602:fd37:311::/48,no-resolve
+IP-CIDR6,2602:fd37:312::/47,no-resolve
 IP-CIDR6,2602:fd37:316::/48,no-resolve
 IP-CIDR6,2602:fd37:400::/39,no-resolve
 IP-CIDR6,2602:fd37:fff::/48,no-resolve

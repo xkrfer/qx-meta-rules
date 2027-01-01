@@ -1,6 +1,15 @@
 IP-CIDR,24.49.32.0/19,no-resolve
 IP-CIDR,24.89.0.0/21,no-resolve
-IP-CIDR,24.89.8.0/22,no-resolve
+IP-CIDR,24.89.8.0/23,no-resolve
+IP-CIDR,24.89.10.0/26,no-resolve
+IP-CIDR,24.89.10.64/30,no-resolve
+IP-CIDR,24.89.10.68/32,no-resolve
+IP-CIDR,24.89.10.70/31,no-resolve
+IP-CIDR,24.89.10.72/29,no-resolve
+IP-CIDR,24.89.10.80/28,no-resolve
+IP-CIDR,24.89.10.96/27,no-resolve
+IP-CIDR,24.89.10.128/25,no-resolve
+IP-CIDR,24.89.11.0/24,no-resolve
 IP-CIDR,24.89.12.0/23,no-resolve
 IP-CIDR,24.89.14.0/27,no-resolve
 IP-CIDR,24.89.14.32/28,no-resolve

@@ -109,5 +109,6 @@ IP-CIDR6,240e:438:ae20::/43,no-resolve
 IP-CIDR6,240e:438:b020::/43,no-resolve
 IP-CIDR6,240e:438:b340::/43,no-resolve
 IP-CIDR6,240e:438:c000::/40,no-resolve
-IP-CIDR6,240e:838::/44,no-resolve
+IP-CIDR6,240e:838::/43,no-resolve
 IP-CIDR6,240e:838:40::/44,no-resolve
+IP-CIDR6,240e:839::/43,no-resolve

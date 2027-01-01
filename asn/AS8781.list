@@ -323,7 +323,8 @@ IP-CIDR6,2001:1a11:40f::/48,no-resolve
 IP-CIDR6,2001:1a11:413::/48,no-resolve
 IP-CIDR6,2001:1a11:415::/48,no-resolve
 IP-CIDR6,2001:1a11:419::/48,no-resolve
-IP-CIDR6,2001:1a11:420::/46,no-resolve
+IP-CIDR6,2001:1a11:421::/48,no-resolve
+IP-CIDR6,2001:1a11:422::/47,no-resolve
 IP-CIDR6,2001:1a11:425::/48,no-resolve
 IP-CIDR6,2001:1a11:427::/48,no-resolve
 IP-CIDR6,2001:1a11:429::/48,no-resolve

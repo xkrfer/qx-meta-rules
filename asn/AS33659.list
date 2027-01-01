@@ -56,12 +56,10 @@ IP-CIDR6,2001:559:20c::/48,no-resolve
 IP-CIDR6,2001:559:24e::/48,no-resolve
 IP-CIDR6,2001:559:260::/48,no-resolve
 IP-CIDR6,2001:559:28f::/48,no-resolve
-IP-CIDR6,2001:559:2ce::/48,no-resolve
 IP-CIDR6,2001:559:2d3::/48,no-resolve
 IP-CIDR6,2001:559:359::/48,no-resolve
 IP-CIDR6,2001:559:3a9::/48,no-resolve
 IP-CIDR6,2001:559:40b::/48,no-resolve
-IP-CIDR6,2001:559:40e::/48,no-resolve
 IP-CIDR6,2001:559:410::/47,no-resolve
 IP-CIDR6,2001:559:44a::/48,no-resolve
 IP-CIDR6,2001:559:452::/47,no-resolve
