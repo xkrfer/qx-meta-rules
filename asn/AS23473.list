@@ -256,6 +256,7 @@ ip-cidr, 173.230.68.0/23, proxy, no-resolve
 ip-cidr, 173.230.72.0/21, proxy, no-resolve
 ip-cidr, 173.230.80.0/22, proxy, no-resolve
 ip-cidr, 173.230.86.0/23, proxy, no-resolve
+ip-cidr, 173.230.88.0/24, proxy, no-resolve
 ip-cidr, 173.230.91.0/24, proxy, no-resolve
 ip-cidr, 173.230.92.0/22, proxy, no-resolve
 ip-cidr, 173.230.96.0/21, proxy, no-resolve

@@ -7,7 +7,6 @@ ip-cidr, 84.54.80.0/20, proxy, no-resolve
 ip-cidr, 84.54.96.0/22, proxy, no-resolve
 ip-cidr, 84.54.103.0/24, proxy, no-resolve
 ip-cidr, 84.54.104.0/24, proxy, no-resolve
-ip-cidr, 84.54.109.0/24, proxy, no-resolve
 ip-cidr, 84.54.110.0/23, proxy, no-resolve
 ip-cidr, 84.54.112.0/24, proxy, no-resolve
 ip-cidr, 84.54.115.0/24, proxy, no-resolve

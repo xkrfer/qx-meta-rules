@@ -50,7 +50,7 @@ ip-cidr, 67.227.76.0/23, proxy, no-resolve
 ip-cidr, 67.227.80.0/24, proxy, no-resolve
 ip-cidr, 67.227.82.0/23, proxy, no-resolve
 ip-cidr, 67.227.84.0/22, proxy, no-resolve
-ip-cidr, 67.227.88.0/23, proxy, no-resolve
+ip-cidr, 67.227.88.0/24, proxy, no-resolve
 ip-cidr, 67.227.92.0/23, proxy, no-resolve
 ip-cidr, 67.227.107.0/24, proxy, no-resolve
 ip-cidr, 67.227.111.0/24, proxy, no-resolve

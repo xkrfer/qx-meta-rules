@@ -367,6 +367,7 @@ ip6-cidr, 2a02:11f8:64::/47, proxy, no-resolve
 ip6-cidr, 2a02:11f8:81::/48, proxy, no-resolve
 ip6-cidr, 2a02:11f8:100::/47, proxy, no-resolve
 ip6-cidr, 2a02:11f8:102::/48, proxy, no-resolve
+ip6-cidr, 2a02:11f8:210::/48, proxy, no-resolve
 ip6-cidr, 2a02:c6a0::/30, proxy, no-resolve
 ip6-cidr, 2a02:d480::/39, proxy, no-resolve
 ip6-cidr, 2a02:d480:200::/42, proxy, no-resolve

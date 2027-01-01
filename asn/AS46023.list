@@ -5,4 +5,3 @@ ip-cidr, 103.106.76.0/22, proxy, no-resolve
 ip-cidr, 103.245.16.0/22, proxy, no-resolve
 ip-cidr, 175.106.8.0/21, proxy, no-resolve
 ip-cidr, 203.145.62.0/23, proxy, no-resolve
-ip6-cidr, 2406:b900::/32, proxy, no-resolve

@@ -3,5 +3,8 @@ ip-cidr, 66.80.6.0/23, proxy, no-resolve
 ip-cidr, 198.178.138.0/24, proxy, no-resolve
 ip6-cidr, 2602:81c:1000::/44, proxy, no-resolve
 ip6-cidr, 2602:81c:1300::/47, proxy, no-resolve
+ip6-cidr, 2602:81c:1303::/48, proxy, no-resolve
+ip6-cidr, 2602:81c:1305::/48, proxy, no-resolve
+ip6-cidr, 2602:81c:1306::/48, proxy, no-resolve
 ip6-cidr, 2602:81c:1400::/38, proxy, no-resolve
 ip6-cidr, 2602:81c:1ff1::/48, proxy, no-resolve

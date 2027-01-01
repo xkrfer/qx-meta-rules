@@ -175,7 +175,6 @@ ip-cidr, 101.95.250.0/23, proxy, no-resolve
 ip-cidr, 101.96.10.0/23, proxy, no-resolve
 ip-cidr, 101.224.0.0/15, proxy, no-resolve
 ip-cidr, 101.226.15.0/24, proxy, no-resolve
-ip-cidr, 101.226.43.0/24, proxy, no-resolve
 ip-cidr, 101.226.53.0/24, proxy, no-resolve
 ip-cidr, 101.226.54.0/23, proxy, no-resolve
 ip-cidr, 101.226.75.0/24, proxy, no-resolve

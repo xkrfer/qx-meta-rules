@@ -53,14 +53,12 @@ ip-cidr, 203.112.138.0/23, proxy, no-resolve
 ip-cidr, 203.112.141.0/24, proxy, no-resolve
 ip-cidr, 203.112.142.0/23, proxy, no-resolve
 ip-cidr, 203.112.144.0/21, proxy, no-resolve
-ip6-cidr, 2400:11e0:1::/48, proxy, no-resolve
 ip6-cidr, 2401:8800::/40, proxy, no-resolve
 ip6-cidr, 2401:8800:200::/40, proxy, no-resolve
 ip6-cidr, 2401:8800:400::/40, proxy, no-resolve
 ip6-cidr, 2401:8800:600::/40, proxy, no-resolve
 ip6-cidr, 2401:8800:800::/40, proxy, no-resolve
 ip6-cidr, 2401:8800:a00::/40, proxy, no-resolve
-ip6-cidr, 2401:8800:c00::/40, proxy, no-resolve
 ip6-cidr, 2401:8800:e00::/40, proxy, no-resolve
 ip6-cidr, 2401:8800:1000::/39, proxy, no-resolve
 ip6-cidr, 2401:8800:1200::/40, proxy, no-resolve

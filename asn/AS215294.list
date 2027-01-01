@@ -210,7 +210,7 @@ ip-cidr, 194.152.144.0/24, proxy, no-resolve
 ip-cidr, 195.88.213.0/24, proxy, no-resolve
 ip-cidr, 200.165.20.0/22, proxy, no-resolve
 ip-cidr, 212.110.70.0/23, proxy, no-resolve
-ip-cidr, 212.110.74.0/23, proxy, no-resolve
+ip-cidr, 212.110.72.0/22, proxy, no-resolve
 ip-cidr, 213.220.3.0/24, proxy, no-resolve
 ip6-cidr, 2602:fad4:2a::/47, proxy, no-resolve
 ip6-cidr, 2602:fad4:2c::/48, proxy, no-resolve

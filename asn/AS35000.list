@@ -37,7 +37,7 @@ ip-cidr, 212.116.113.0/24, proxy, no-resolve
 ip-cidr, 212.116.114.0/24, proxy, no-resolve
 ip6-cidr, 2a01:a280::/46, proxy, no-resolve
 ip6-cidr, 2a01:a280:4::/48, proxy, no-resolve
-ip6-cidr, 2a01:a280:6::/48, proxy, no-resolve
+ip6-cidr, 2a01:a280:6::/47, proxy, no-resolve
 ip6-cidr, 2a01:a280:8::/45, proxy, no-resolve
 ip6-cidr, 2a01:a280:10::/44, proxy, no-resolve
 ip6-cidr, 2a01:a280:20::/43, proxy, no-resolve
